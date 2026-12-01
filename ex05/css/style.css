@@ -5,42 +5,48 @@
 }
 
 body {
-    font-family: "Times New Roman", serif;
+    font-family: "Times New Roman", Times, serif;
+    background-color: #FFFFFF;
     color: #222222;
     padding: 28px 16px;
 }
 
-.khung {
+.trang-gioi-thieu {
     max-width: 780px;
     margin: 0 auto;
 }
 
 h1 {
-    color: #c2185b;
+    color: #C2185B;
     font-size: 26px;
     text-align: center;
-    margin-bottom: 22px;
+    margin: 0 0 22px;
 }
 
-.noi-dung {
-    display: flex;
+.bo-cuc-2-cot {
+    display: grid;
+    grid-template-columns: 220px 1fr;
     gap: 24px;
-    align-items: flex-start;
+    align-items: start;
 }
 
 .anh-hoa {
-    width: 220px;
+    width: 100%;
+    display: block;
 }
 
-.nhan {
-    background-color: #ffc0cb;
+.nhan-muc {
+    background-color: #FFC0CB;
+    color: #000000;
+    font-weight: bold;
     display: inline-block;
     padding: 4px 10px;
     font-size: 16px;
     margin-bottom: 10px;
 }
 
-ul {
+.ds-vuong,
+.ds-tron {
     padding-left: 24px;
     line-height: 1.9;
     margin-bottom: 18px;
@@ -55,8 +61,8 @@ ul {
 }
 
 .ban-quyen {
-    color: #0000ee;
+    color: #0000EE;
     text-decoration: underline;
     text-align: center;
-    margin-top: 20px;
+    margin-top: 22px;
 }

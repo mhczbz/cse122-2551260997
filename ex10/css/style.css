@@ -5,47 +5,52 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
-    background-color: #eef2f5;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #EEF2F5;
     color: #222222;
-    padding: 32px 16px;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
 }
 
-.khung {
-    max-width: 620px;
-    margin: 0 auto;
-    background-color: #ffffff;
-    border-radius: 10px;
+.khung-lien-he {
+    width: 100%;
+    max-width: 640px;
+    background-color: #FFFFFF;
+    border-radius: 12px;
     overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
 }
 
-header {
-    background-color: #00796b;
-    color: #ffffff;
-    padding: 22px 26px;
+.dau-bieu-mau {
+    background-color: #00796B;
+    color: #FFFFFF;
+    padding: 24px 28px;
 }
 
-header h1 {
+.dau-bieu-mau h1 {
     font-size: 24px;
     margin-bottom: 6px;
 }
 
-header p {
+.dau-bieu-mau p {
     font-size: 14px;
-    color: #e0f2f1;
+    color: #E0F2F1;
 }
 
-form {
-    padding: 24px 26px;
+.bieu-mau {
+    padding: 26px 28px;
 }
 
-.nhom {
-    margin-bottom: 16px;
-    flex: 1;
+.nhom-truong {
+    margin-bottom: 18px;
 }
 
 .hang-2-cot {
-    display: flex;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
     gap: 16px;
 }
 
@@ -57,18 +62,25 @@ label {
 }
 
 .bat-buoc {
-    color: #d32f2f;
+    color: #D32F2F;
 }
 
 input,
 select,
 textarea {
     width: 100%;
-    font-family: Arial, sans-serif;
+    font-family: inherit;
     font-size: 14px;
-    padding: 10px;
-    border: 1px solid #cbd5e1;
+    padding: 10px 12px;
+    border: 1px solid #CBD5E1;
     border-radius: 6px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+    outline: none;
+    border-color: #00796B;
 }
 
 .nhom-nut {
@@ -76,21 +88,21 @@ textarea {
     gap: 12px;
 }
 
-button {
+.nut {
     font-size: 14px;
     font-weight: bold;
-    padding: 10px 20px;
+    padding: 11px 22px;
     border: none;
     border-radius: 6px;
     cursor: pointer;
 }
 
 .nut-gui {
-    background-color: #00796b;
-    color: #ffffff;
+    background-color: #00796B;
+    color: #FFFFFF;
 }
 
 .nut-nhap-lai {
-    background-color: #e2e8f0;
+    background-color: #E2E8F0;
     color: #334155;
 }

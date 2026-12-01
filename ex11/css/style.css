@@ -5,28 +5,30 @@
 }
 
 body {
-    font-family: Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background-color: #0f172a;
     color: #e2e8f0;
-    padding: 32px 16px;
+    padding: 36px 16px;
 }
 
 .thu-vien {
-    max-width: 960px;
+    max-width: 1000px;
     margin: 0 auto;
 }
 
-h1 {
+.tieu-de {
     text-align: center;
+    margin-bottom: 28px;
+}
+
+.tieu-de h1 {
     font-size: 26px;
     margin-bottom: 8px;
 }
 
 .mo-ta {
-    text-align: center;
     font-size: 14px;
     color: #94a3b8;
-    margin-bottom: 24px;
 }
 
 .luoi-anh {
@@ -37,7 +39,8 @@ h1 {
 
 figure {
     background-color: #1e293b;
-    border-radius: 8px;
+    border-radius: 10px;
+    margin: 0;
     overflow: hidden;
 }
 
@@ -49,6 +52,6 @@ figure img {
 }
 
 figcaption {
-    padding: 12px;
+    padding: 12px 14px;
     font-size: 14px;
 }
