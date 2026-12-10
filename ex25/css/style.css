@@ -1,4 +1,22 @@
+body {
+  background-color: #f8f9fa;
+}
+
+.hero-banner {
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
 .card-img-top {
-  height: 180px;
-  object-fit: cover;
+  width: 100%;
+  height: auto;
+}
+
+.card-title {
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #333333;
 }
