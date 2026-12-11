@@ -1,3 +1,12 @@
+:root {
+    --color-bg: #ffffff;
+    --color-text: #222222;
+    --color-heading: #c2185b;
+    --color-label-bg: #ffc0cb;
+    --color-label-text: #000000;
+    --color-copyright: #0000ee;
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,63 +15,80 @@
 
 body {
     font-family: "Times New Roman", Times, serif;
-    background-color: #FFFFFF;
-    color: #222222;
+    background-color: var(--color-bg);
+    color: var(--color-text);
     padding: 28px 16px;
 }
 
-.trang-gioi-thieu {
+.intro-page {
     max-width: 780px;
     margin: 0 auto;
 }
 
 h1 {
-    color: #C2185B;
+    color: var(--color-heading);
     font-size: 26px;
     text-align: center;
     margin: 0 0 22px;
 }
 
-.bo-cuc-2-cot {
+.two-col-layout {
     display: grid;
     grid-template-columns: 220px 1fr;
     gap: 24px;
     align-items: start;
 }
 
-.anh-hoa {
+.flower-img {
     width: 100%;
+    height: auto;
     display: block;
 }
 
-.nhan-muc {
-    background-color: #FFC0CB;
-    color: #000000;
+.section-title {
+    background-color: var(--color-label-bg);
+    color: var(--color-label-text);
     font-weight: bold;
-    display: inline-block;
-    padding: 4px 10px;
+    display: block;
+    width: 100%;
+    padding: 5px 12px;
     font-size: 16px;
     margin-bottom: 10px;
+    border-radius: 3px;
 }
 
-.ds-vuong,
-.ds-tron {
+.list-square,
+.list-circle {
     padding-left: 24px;
     line-height: 1.9;
     margin-bottom: 18px;
 }
 
-.ds-vuong {
+.list-square {
     list-style-type: square;
 }
 
-.ds-tron {
+.list-circle {
     list-style-type: circle;
 }
 
-.ban-quyen {
-    color: #0000EE;
+.page-footer {
+    margin-top: 22px;
+}
+
+.copyright {
+    color: var(--color-copyright);
     text-decoration: underline;
     text-align: center;
-    margin-top: 22px;
+}
+
+@media (max-width: 640px) {
+    .two-col-layout {
+        grid-template-columns: 1fr;
+    }
+
+    .flower-img {
+        max-width: 220px;
+        margin: 0 auto;
+    }
 }
