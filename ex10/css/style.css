@@ -1,3 +1,18 @@
+:root {
+    --color-primary: #0f766e;
+    --color-primary-hover: #115e59;
+    --color-header-sub: #ccfbf1;
+    --color-bg-page: #eef2f5;
+    --color-surface: #ffffff;
+    --color-text: #222222;
+    --color-border: #cbd5e1;
+    --color-danger: #d32f2f;
+    --color-reset-bg: #e2e8f0;
+    --color-reset-hover: #cbd5e1;
+    --color-reset-text: #334155;
+    --shadow-card: 0 12px 30px rgba(0, 0, 0, 0.12);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,8 +21,8 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #EEF2F5;
-    color: #222222;
+    background-color: var(--color-bg-page);
+    color: var(--color-text);
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -15,40 +30,40 @@ body {
     padding: 28px 16px;
 }
 
-.khung-lien-he {
+.contact-card {
     width: 100%;
     max-width: 640px;
-    background-color: #FFFFFF;
+    background-color: var(--color-surface);
     border-radius: 12px;
     overflow: hidden;
-    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+    box-shadow: var(--shadow-card);
 }
 
-.dau-bieu-mau {
-    background-color: #00796B;
-    color: #FFFFFF;
+.form-header {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
     padding: 24px 28px;
 }
 
-.dau-bieu-mau h1 {
+.form-header h1 {
     font-size: 24px;
     margin-bottom: 6px;
 }
 
-.dau-bieu-mau p {
+.form-header p {
     font-size: 14px;
-    color: #E0F2F1;
+    color: var(--color-header-sub);
 }
 
-.bieu-mau {
+.contact-form {
     padding: 26px 28px;
 }
 
-.nhom-truong {
+.form-group {
     margin-bottom: 18px;
 }
 
-.hang-2-cot {
+.two-col-row {
     display: grid;
     grid-template-columns: 1fr 1fr;
     gap: 16px;
@@ -61,48 +76,113 @@ label {
     margin-bottom: 6px;
 }
 
-.bat-buoc {
-    color: #D32F2F;
+.required-mark {
+    color: var(--color-danger);
 }
 
-input,
+input:not([type="checkbox"]),
 select,
 textarea {
     width: 100%;
     font-family: inherit;
     font-size: 14px;
     padding: 10px 12px;
-    border: 1px solid #CBD5E1;
+    border: 1px solid var(--color-border);
     border-radius: 6px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
-input:focus,
+input:not([type="checkbox"]):focus,
 select:focus,
 textarea:focus {
     outline: none;
-    border-color: #00796B;
+    border-color: var(--color-primary);
+    box-shadow: 0 0 0 3px rgba(15, 118, 110, 0.15);
 }
 
-.nhom-nut {
+.checkbox-group {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.checkbox-group input[type="checkbox"] {
+    width: 17px;
+    height: 17px;
+    accent-color: var(--color-primary);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.checkbox-group label {
+    margin-bottom: 0;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+.button-group {
     display: flex;
     gap: 12px;
 }
 
-.nut {
+.btn {
     font-size: 14px;
     font-weight: bold;
     padding: 11px 22px;
     border: none;
     border-radius: 6px;
     cursor: pointer;
+    transition: background-color 0.15s ease, transform 0.1s ease;
 }
 
-.nut-gui {
-    background-color: #00796B;
-    color: #FFFFFF;
+.btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
 }
 
-.nut-nhap-lai {
-    background-color: #E2E8F0;
-    color: #334155;
+.btn-submit {
+    background-color: var(--color-primary);
+    color: var(--color-surface);
+}
+
+.btn-submit:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn-reset {
+    background-color: var(--color-reset-bg);
+    color: var(--color-reset-text);
+}
+
+.btn-reset:hover {
+    background-color: var(--color-reset-hover);
+}
+
+@media (max-width: 600px) {
+    .form-header,
+    .contact-form {
+        padding: 20px 18px;
+    }
+
+    .two-col-row {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
 }
