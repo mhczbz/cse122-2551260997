@@ -1,0 +1,159 @@
+:root {
+    --color-red: #c62828;
+    --color-blue: #1565c0;
+    --color-card-bg: rgba(255, 255, 255, 0.94);
+    --color-sheet-bg: #ffffff;
+    --color-sheet-border: #cccccc;
+    --color-input-border: #cbd5e1;
+    --color-btn-bg: #475b6b;
+    --color-btn-hover: #334155;
+    --color-text: #1e293b;
+    --shadow-app: 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Georgia, "Times New Roman", Times, serif;
+    background-color: #f5f1e8;
+    background-image: url("../images/Nen.gif");
+    background-repeat: repeat;
+    color: var(--color-text);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+}
+
+.calendar-app {
+    width: 100%;
+    max-width: 420px;
+    background-color: var(--color-card-bg);
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: var(--shadow-app);
+    text-align: center;
+}
+
+.calendar-sheet {
+    background-color: var(--color-sheet-bg);
+    border: 1px solid var(--color-sheet-border);
+    border-radius: 8px;
+    padding: 22px 16px;
+}
+
+.calendar-year {
+    color: var(--color-red);
+    font-size: 14px;
+    font-weight: bold;
+    margin-bottom: 4px;
+}
+
+.calendar-month {
+    color: var(--color-blue);
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 6px;
+}
+
+.calendar-day {
+    color: var(--color-red);
+    font-size: 52px;
+    font-weight: bold;
+    line-height: 1.1;
+    margin-bottom: 6px;
+}
+
+.calendar-weekday {
+    color: var(--color-blue);
+    font-size: 18px;
+}
+
+.greeting {
+    color: var(--color-red);
+    font-size: 17px;
+    font-style: italic;
+    margin: 16px 0;
+}
+
+.calendar-form {
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid var(--color-blue);
+    border-radius: 8px;
+    padding: 14px 16px;
+    background-color: var(--color-sheet-bg);
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    justify-content: center;
+}
+
+.field-group {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.field-group label {
+    font-size: 14px;
+    color: var(--color-text);
+}
+
+.field-group input {
+    width: 72px;
+    padding: 6px 8px;
+    font-size: 15px;
+    text-align: center;
+    border: 1px solid var(--color-input-border);
+    border-radius: 5px;
+}
+
+.field-group input:focus {
+    outline: none;
+    border-color: var(--color-blue);
+}
+
+.btn-print {
+    width: 58px;
+    padding: 8px 10px;
+    font-size: 14px;
+    line-height: 1.25;
+    color: #ffffff;
+    background-color: var(--color-btn-bg);
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.btn-print:hover {
+    background-color: var(--color-btn-hover);
+}
+
+.error-msg {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--color-red);
+    font-size: 13px;
+    margin-top: 10px;
+}
+
+@media (max-width: 440px) {
+    .calendar-app {
+        padding: 18px 14px;
+    }
+
+    .calendar-form {
+        flex-wrap: wrap;
+    }
+
+    .btn-print {
+        width: 100%;
+        padding: 10px;
+    }
+}
