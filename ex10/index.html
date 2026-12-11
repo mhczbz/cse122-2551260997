@@ -7,49 +7,93 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="khung-lien-he">
-        <header class="dau-bieu-mau">
+    <main class="contact-card">
+        <header class="form-header">
             <h1>Liên hệ với chúng tôi</h1>
-            <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong thời gian sớm nhất.</p>
+            <p>Vui lòng điền thông tin bên dưới, chúng tôi sẽ phản hồi trong 24 giờ.</p>
         </header>
 
-        <form class="bieu-mau" action="#" method="post">
-            <div class="nhom-truong">
-                <label for="ho-ten">Họ và tên <span class="bat-buoc">*</span></label>
-                <input type="text" id="ho-ten" name="ho-ten" placeholder="Nhập họ và tên của bạn" required>
-            </div>
-
-            <div class="hang-2-cot">
-                <div class="nhom-truong">
-                    <label for="email">Email <span class="bat-buoc">*</span></label>
-                    <input type="email" id="email" name="email" placeholder="example@email.com" required>
+        <form class="contact-form" action="#" method="post">
+            <!-- Hàng 1: Họ và tên + Email -->
+            <div class="two-col-row">
+                <div class="form-group">
+                    <label for="full-name">Họ và tên <span class="required-mark" aria-hidden="true">*</span></label>
+                    <input
+                        type="text"
+                        id="full-name"
+                        name="full-name"
+                        placeholder="Nhập họ và tên của bạn"
+                        required
+                        aria-required="true"
+                    >
                 </div>
 
-                <div class="nhom-truong">
-                    <label for="dien-thoai">Số điện thoại</label>
-                    <input type="tel" id="dien-thoai" name="dien-thoai" placeholder="09xx xxx xxx">
+                <div class="form-group">
+                    <label for="email">Email <span class="required-mark" aria-hidden="true">*</span></label>
+                    <input
+                        type="email"
+                        id="email"
+                        name="email"
+                        placeholder="example@email.com"
+                        required
+                        aria-required="true"
+                    >
                 </div>
             </div>
 
-            <div class="nhom-truong">
-                <label for="chu-de">Chủ đề liên hệ</label>
-                <select id="chu-de" name="chu-de">
-                    <option value="tu-van">Tư vấn sản phẩm / dịch vụ</option>
-                    <option value="ho-tro">Hỗ trợ kỹ thuật</option>
-                    <option value="gop-y">Góp ý / Khiếu nại</option>
-                    <option value="hop-tac">Hợp tác kinh doanh</option>
-                    <option value="khac">Chủ đề khác</option>
-                </select>
+            <!-- Hàng 2: Số điện thoại + Chủ đề -->
+            <div class="two-col-row">
+                <div class="form-group">
+                    <label for="phone">Số điện thoại</label>
+                    <input
+                        type="tel"
+                        id="phone"
+                        name="phone"
+                        placeholder="09xx xxx xxx"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="topic">Chủ đề</label>
+                    <select id="topic" name="topic">
+                        <option value="course">Hỏi về khoá học</option>
+                        <option value="support">Hỗ trợ kỹ thuật</option>
+                        <option value="other">Khác</option>
+                    </select>
+                </div>
             </div>
 
-            <div class="nhom-truong">
-                <label for="noi-dung">Nội dung tin nhắn <span class="bat-buoc">*</span></label>
-                <textarea id="noi-dung" name="noi-dung" rows="5" placeholder="Nhập nội dung bạn muốn gửi..." required></textarea>
+            <!-- Hàng 3: Nội dung toàn chiều rộng -->
+            <div class="form-group">
+                <label for="message">Nội dung <span class="required-mark" aria-hidden="true">*</span></label>
+                <textarea
+                    id="message"
+                    name="message"
+                    rows="4"
+                    placeholder="Nhập nội dung bạn muốn gửi..."
+                    required
+                    aria-required="true"
+                ></textarea>
             </div>
 
-            <div class="nhom-nut">
-                <button type="submit" class="nut nut-gui">Gửi liên hệ</button>
-                <button type="reset" class="nut nut-nhap-lai">Nhập lại</button>
+            <!-- Hàng 4: Hộp kiểm đồng ý nhận email phản hồi -->
+            <div class="form-group checkbox-group">
+                <input
+                    type="checkbox"
+                    id="agree-email"
+                    name="agree-email"
+                    required
+                    aria-required="true"
+                >
+                <label for="agree-email">Tôi đồng ý nhận email phản hồi.</label>
+            </div>
+
+            <p id="form-feedback" class="sr-only" role="status" aria-live="polite"></p>
+
+            <!-- Hàng 5: Nhóm nút bấm -->
+            <div class="button-group">
+                <button type="submit" class="btn btn-submit">Gửi liên hệ</button>
+                <button type="reset" class="btn btn-reset">Nhập lại</button>
             </div>
         </form>
     </main>
