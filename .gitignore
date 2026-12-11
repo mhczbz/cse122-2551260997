@@ -17,3 +17,7 @@ Desktop.ini
 *.log
 *.tmp
 node_modules/
+
+# Temporary source image folders (keep repo strictly English exNN/)
+Bai*/
+bai*/
