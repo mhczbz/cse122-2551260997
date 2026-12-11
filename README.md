@@ -1,0 +1,67 @@
+# Bài tập thực hành Nền tảng Phát triển Web (CSE122)
+
+## Mô tả dự án
+
+Repository lưu trữ toàn bộ bài tập thực hành môn **Nền tảng Phát triển Web (CSE122)** — Trường Đại học Thủy lợi (TLU), bao gồm các bài thực hành HTML5, CSS3, Responsive Layout, Lập trình tương tác JavaScript và Bootstrap 5.
+
+## Công nghệ sử dụng
+
+- **HTML5** (Semantic HTML, Tables, Forms, Figure/Figcaption, ARIA Accessibility)
+- **CSS3** (CSS Variables, Flexbox, CSS Grid, Float Layout, Pseudo-elements, Responsive `@media` queries)
+- **JavaScript (ES6+)** (DOM Manipulation, Event Handling, `Intl.DateTimeFormat`, `setInterval`, Safe Expression Parser, Client-side Form Validation)
+- **Bootstrap 5.3** (Responsive 12-Column Grid System, Navbar, Cards, Utility Classes)
+
+## Cấu trúc thư mục
+
+Mỗi bài tập được tổ chức trong một thư mục riêng theo chuẩn `exNN/`:
+
+```text
+cse122-2551260997/
+├── .gitignore
+├── README.md
+├── ex01/               # Bài 01: Định dạng văn bản thơ "Bốn mùa"
+├── ex02/               # Bài 02: Quảng cáo tour du lịch "Hành trình Trung Hoa"
+├── ex03/               # Bài 03: Vịnh Hạ Long – Kỳ quan thiên nhiên thế giới
+├── ex04/               # Bài 04: Đà Nẵng – Thành phố đáng sống
+├── ex05/               # Bài 05: Công ty Hoa tươi Nhân Ái
+├── ex06/               # Bài 06: Các món ngon Hà Nội
+├── ex07/               # Bài 07: Chương trình khuyến mãi dầu gội Double Rich
+├── ex08/               # Bài 08: Trang tin chuyên mục "Ai? Cái gì? Ở đâu?"
+├── ex09/               # Bài 09: Hồ sơ cá nhân (CV) – Nguyễn Văn An
+├── ex10/               # Bài 10: Biểu mẫu "Liên hệ với chúng tôi"
+├── ex11/               # Bài 11: Thư viện ảnh danh thắng Việt Nam
+├── ex12/               # Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm
+├── ex13/               # Bài 13: Đồng hồ số điện tử thời gian thực (setInterval)
+├── ex14/               # Bài 14: Trang chuyên đề "6 Kỳ quan thiên nhiên Việt Nam"
+├── ex15/               # Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator)
+├── ex16/               # Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List)
+├── ex17/               # Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
+└── ex25/               # Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 5)
+```
+
+Trong mỗi thư mục bài tập:
+
+- `index.html`: Trang HTML chính của bài.
+- `css/style.css`: Tệp định dạng CSS riêng của bài.
+- `js/script.js`: Tệp mã nguồn JavaScript (đối với các bài tương tác JS).
+- `images/`: Thư mục chứa hình ảnh sử dụng trong bài (nếu có).
+- `README.md`: Tài liệu giới thiệu, cấu trúc và hướng dẫn chạy của từng bài.
+
+## Hướng dẫn cài đặt & cách chạy
+
+1. Clone repository về máy:
+   ```bash
+   git clone https://github.com/mhczbz/cse122-2551260997.git
+   cd cse122-2551260997
+   ```
+2. Mở trực tiếp tệp `exNN/index.html` (ví dụ `ex12/index.html`, `ex17/index.html`) bằng trình duyệt web, dùng **Live Server** trên VS Code, hoặc chạy qua HTTP server cục bộ:
+   ```bash
+   python -m http.server 8000
+   ```
+   rồi mở `http://localhost:8000/ex12/` (hoặc bài tương ứng) trên trình duyệt.
+
+## Thông tin tác giả
+
+- **Họ và tên:** Nguyễn Mạnh Cường
+- **Lớp:** 67ANM2
+- **Mã sinh viên:** 2551260997
