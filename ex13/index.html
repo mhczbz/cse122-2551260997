@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bài 13: Đồng hồ số điện tử thời gian thực</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="clock-widget">
+        <!-- 1. Khung đồng hồ nền đen hiển thị hh:mm:ss bằng ảnh GIF -->
+        <section class="clock-display" aria-label="Đồng hồ điện tử thời gian thực">
+            <img id="hour-tens" src="images/00.gif" alt="Chữ số hàng chục của giờ" width="16" height="21">
+            <img id="hour-ones" src="images/00.gif" alt="Chữ số hàng đơn vị của giờ" width="16" height="21">
+            <img class="colon-sep" src="images/haicham.gif" alt=":" width="16" height="21">
+            <img id="min-tens" src="images/00.gif" alt="Chữ số hàng chục của phút" width="16" height="21">
+            <img id="min-ones" src="images/00.gif" alt="Chữ số hàng đơn vị của phút" width="16" height="21">
+            <img class="colon-sep" src="images/haicham.gif" alt=":" width="16" height="21">
+            <img id="sec-tens" src="images/00.gif" alt="Chữ số hàng chục của giây" width="16" height="21">
+            <img id="sec-ones" src="images/00.gif" alt="Chữ số hàng đơn vị của giây" width="16" height="21">
+        </section>
+
+        <!-- 2. Khung lời chào theo giờ hệ thống -->
+        <div class="greeting-panel">
+            <p class="greeting-box" id="clock-greeting" aria-live="polite">Chào buổi sáng</p>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
