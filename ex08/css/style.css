@@ -1,3 +1,15 @@
+:root {
+    --color-primary: #1668c1;
+    --color-bg-page: #edf2f7;
+    --color-surface: #ffffff;
+    --color-sidebar-bg: #f4f7fb;
+    --color-sidebar-border: #dce6f2;
+    --color-sidebar-label: #6b7c93;
+    --color-post-border: #e5ecf3;
+    --color-text: #222222;
+    --shadow-page: 0 6px 20px rgba(0, 0, 0, 0.08);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -10,69 +22,69 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #EDF2F7;
-    color: #222222;
+    background-color: var(--color-bg-page);
+    color: var(--color-text);
     padding: 20px 16px;
 }
 
-.khung-trang {
+.page {
     max-width: 980px;
     margin: 0 auto;
-    background-color: #FFFFFF;
-    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    background-color: var(--color-surface);
+    box-shadow: var(--shadow-page);
     border-radius: 4px;
     overflow: hidden;
 }
 
-.dau-trang {
+.header {
     padding: 16px 22px;
-    border-bottom: 2px solid #1668C1;
+    border-bottom: 2px solid var(--color-primary);
 }
 
-.dau-trang h1 {
-    color: #1668C1;
+.header h1 {
+    color: var(--color-primary);
     font-size: 24px;
 }
 
-.bo-cuc {
+.layout {
     display: grid;
     grid-template-columns: 210px 1fr;
 }
 
-.menu-trai {
-    background-color: #F4F7FB;
-    border-right: 1px solid #DCE6F2;
+.sidebar {
+    background-color: var(--color-sidebar-bg);
+    border-right: 1px solid var(--color-sidebar-border);
     padding: 18px 16px;
 }
 
-.tieu-de-menu {
+.sidebar-title {
     font-size: 12px;
     font-weight: bold;
     text-transform: uppercase;
-    color: #6B7C93;
+    color: var(--color-sidebar-label);
     margin-bottom: 12px;
 }
 
-.menu-trai ul {
+.sidebar ul {
     list-style: none;
 }
 
-.menu-trai li {
+.sidebar li {
     margin-bottom: 10px;
 }
 
-.menu-trai a {
-    color: #1668C1;
+.sidebar a {
+    color: var(--color-primary);
     text-decoration: none;
     font-size: 14px;
     font-weight: bold;
 }
 
-.menu-trai a:hover {
+.sidebar a:hover {
     text-decoration: underline;
 }
 
-.noi-dung {
+.content {
     padding: 20px 24px;
 }
 
@@ -80,53 +92,103 @@ section {
     margin-bottom: 24px;
 }
 
+section:last-child {
+    margin-bottom: 0;
+}
+
 h2 {
-    background-color: #1668C1;
-    color: #FFFFFF;
+    background-color: var(--color-primary);
+    color: var(--color-surface);
     font-size: 16px;
     padding: 8px 14px;
     border-radius: 3px;
     margin-bottom: 6px;
 }
 
-.bai-viet {
+.post {
     display: grid;
-    grid-template-columns: 1fr 140px;
+    grid-template-columns: 1fr 120px;
     gap: 18px;
+    align-items: center;
     padding: 14px 0;
-    border-bottom: 1px solid #E5ECF3;
+    border-bottom: 1px solid var(--color-post-border);
 }
 
-.bai-viet h3 {
-    color: #1668C1;
+.post--text-only {
+    grid-template-columns: 1fr;
+}
+
+.post h3 {
+    color: var(--color-primary);
     font-size: 15px;
     margin-bottom: 6px;
 }
 
-.bai-viet p {
+.post p {
     font-size: 14px;
     line-height: 1.6;
 }
 
-.bai-viet img {
-    width: 140px;
-    height: 95px;
-    object-fit: cover;
+.post img {
+    width: 120px;
+    max-width: 100%;
+    height: auto;
     border-radius: 4px;
     display: block;
+    justify-self: end;
 }
 
-.ve-dau-trang {
+.back-to-top {
     text-align: right;
     padding-top: 6px;
 }
 
-.ve-dau-trang a {
-    color: #1668C1;
+.back-to-top a {
+    color: var(--color-primary);
     font-size: 13px;
     text-decoration: none;
 }
 
-.ve-dau-trang a:hover {
+.back-to-top a:hover {
     text-decoration: underline;
+}
+
+@media (max-width: 720px) {
+    .layout {
+        grid-template-columns: 1fr;
+    }
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid var(--color-sidebar-border);
+    }
+
+    .sidebar ul {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+    }
+
+    .sidebar li {
+        margin-bottom: 0;
+    }
+
+    .content {
+        padding: 18px 16px;
+    }
+}
+
+@media (max-width: 480px) {
+    .header h1 {
+        font-size: 20px;
+    }
+
+    .post {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .post img {
+        justify-self: start;
+    }
 }
