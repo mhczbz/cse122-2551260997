@@ -1,3 +1,13 @@
+:root {
+    --color-primary-dark: #0b3d5c;
+    --color-sky-light: #7ec8e3;
+    --color-sea-blue: #0a5c8a;
+    --color-card-bg: rgba(255, 255, 255, 0.95);
+    --color-text-white: #ffffff;
+    --color-text-body: #222222;
+    --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.25);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,7 +16,7 @@
 
 body {
     font-family: "Times New Roman", Times, serif;
-    background: linear-gradient(180deg, #7ec8e3, #0a5c8a);
+    background: linear-gradient(180deg, var(--color-sky-light), var(--color-sea-blue));
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -17,23 +27,23 @@ body {
 .bai-viet {
     width: 100%;
     max-width: 820px;
-    background-color: rgba(255, 255, 255, 0.95);
+    background-color: var(--color-card-bg);
     border-radius: 10px;
     padding: 28px;
-    box-shadow: 0 12px 32px rgba(0, 0, 0, 0.25);
+    box-shadow: var(--shadow-card);
     overflow: hidden;
 }
 
 .bai-viet h1 {
-    color: #0b3d5c;
+    color: var(--color-primary-dark);
     text-align: center;
     font-size: 26px;
     margin-bottom: 18px;
 }
 
 .sapo {
-    background-color: #0b3d5c;
-    color: #FFFFFF;
+    background-color: var(--color-primary-dark);
+    color: var(--color-text-white);
     font-style: italic;
     padding: 14px 18px;
     border-radius: 6px;
@@ -44,6 +54,8 @@ body {
 .anh-minh-hoa {
     float: right;
     width: 280px;
+    height: auto;
+    display: block;
     margin: 4px 0 12px 20px;
     border-radius: 8px;
 }
@@ -52,15 +64,40 @@ p.than-bai {
     text-align: justify;
     font-size: 16px;
     line-height: 1.7;
-    color: #222222;
+    color: var(--color-text-body);
     margin-bottom: 14px;
 }
 
+p.than-bai:last-child {
+    margin-bottom: 0;
+}
+
 p.than-bai::first-letter {
-    color: #0b3d5c;
+    color: var(--color-primary-dark);
     font-size: 3rem;
     font-weight: bold;
     float: left;
     line-height: 0.85;
     padding: 0.1rem 0.4rem 0 0;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .bai-viet {
+        padding: 18px;
+    }
+
+    .bai-viet h1 {
+        font-size: 21px;
+    }
+
+    .anh-minh-hoa {
+        float: none;
+        width: 100%;
+        height: auto;
+        margin: 0 0 12px 0;
+    }
 }
