@@ -1,0 +1,211 @@
+:root {
+    --color-page-bg: #f3f4f8;
+    --color-surface: #ffffff;
+    --color-purple: #6320ee;
+    --color-purple-hover: #5215d8;
+    --color-purple-sub: #ede9fe;
+    --color-border: #e2e8f0;
+    --color-row-border: #f1f5f9;
+    --color-text: #1e293b;
+    --color-muted: #94a3b8;
+    --color-danger: #dc2626;
+    --color-danger-bg: #fef2f2;
+    --shadow-card: 0 14px 36px rgba(30, 41, 59, 0.1);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+}
+
+.todo-card {
+    width: 100%;
+    max-width: 560px;
+    background-color: var(--color-surface);
+    border-radius: 14px;
+    overflow: hidden;
+    box-shadow: var(--shadow-card);
+}
+
+.todo-header {
+    background-color: var(--color-purple);
+    color: var(--color-surface);
+    padding: 24px 28px;
+}
+
+.todo-header h1 {
+    font-size: 24px;
+    margin-bottom: 6px;
+}
+
+.todo-header p {
+    font-size: 14px;
+    color: var(--color-purple-sub);
+}
+
+.todo-form {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--color-border);
+    background-color: #fafafe;
+}
+
+.todo-form input {
+    flex: 1;
+    font-family: inherit;
+    font-size: 15px;
+    padding: 11px 14px;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+}
+
+.todo-form input:focus {
+    outline: none;
+    border-color: var(--color-purple);
+    box-shadow: 0 0 0 3px rgba(99, 32, 238, 0.15);
+}
+
+.btn-add {
+    background-color: var(--color-purple);
+    color: var(--color-surface);
+    border: none;
+    border-radius: 8px;
+    padding: 11px 20px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+.btn-add:hover {
+    background-color: var(--color-purple-hover);
+}
+
+.todo-list {
+    list-style: none;
+}
+
+.todo-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 15px 24px;
+    border-bottom: 1px solid var(--color-row-border);
+    transition: background-color 0.15s ease;
+}
+
+.todo-item:hover {
+    background-color: #faf9ff;
+}
+
+.todo-label {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    flex: 1;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+.todo-checkbox {
+    width: 20px;
+    height: 20px;
+    accent-color: var(--color-purple);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.todo-item.is-completed .todo-text {
+    color: var(--color-muted);
+    text-decoration: line-through;
+}
+
+.btn-delete {
+    background-color: transparent;
+    color: var(--color-danger);
+    border: 1px solid transparent;
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.btn-delete:hover {
+    background-color: var(--color-danger-bg);
+    border-color: #fecaca;
+}
+
+.todo-empty {
+    padding: 28px 24px;
+    text-align: center;
+    color: var(--color-muted);
+    font-size: 14px;
+}
+
+.todo-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px 24px;
+    background-color: #f8fafc;
+    font-size: 13px;
+    color: #64748b;
+}
+
+.btn-clear-done {
+    background: none;
+    border: none;
+    color: var(--color-purple);
+    font-size: 13px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-clear-done:hover {
+    text-decoration: underline;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+    .todo-header,
+    .todo-form,
+    .todo-item,
+    .todo-footer {
+        padding-left: 16px;
+        padding-right: 16px;
+    }
+
+    .todo-form {
+        flex-direction: column;
+    }
+
+    .btn-add {
+        width: 100%;
+    }
+}
