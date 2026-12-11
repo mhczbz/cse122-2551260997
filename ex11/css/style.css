@@ -1,3 +1,11 @@
+:root {
+    --color-bg-page: #0f172a;
+    --color-card-bg: #1e293b;
+    --color-text-primary: #e2e8f0;
+    --color-text-muted: #94a3b8;
+    --shadow-hover: 0 8px 20px rgba(0, 0, 0, 0.35);
+}
+
 * {
     box-sizing: border-box;
     margin: 0;
@@ -6,42 +14,48 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #0f172a;
-    color: #e2e8f0;
+    background-color: var(--color-bg-page);
+    color: var(--color-text-primary);
     padding: 36px 16px;
 }
 
-.thu-vien {
+.gallery-container {
     max-width: 1000px;
     margin: 0 auto;
 }
 
-.tieu-de {
+.gallery-header {
     text-align: center;
     margin-bottom: 28px;
 }
 
-.tieu-de h1 {
+.gallery-header h1 {
     font-size: 26px;
     margin-bottom: 8px;
 }
 
-.mo-ta {
+.gallery-subtitle {
     font-size: 14px;
-    color: #94a3b8;
+    color: var(--color-text-muted);
 }
 
-.luoi-anh {
+.photo-grid {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 18px;
 }
 
 figure {
-    background-color: #1e293b;
+    background-color: var(--color-card-bg);
     border-radius: 10px;
     margin: 0;
     overflow: hidden;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+figure:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-hover);
 }
 
 figure img {
@@ -54,4 +68,24 @@ figure img {
 figcaption {
     padding: 12px 14px;
     font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .photo-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 24px 12px;
+    }
+
+    .gallery-header h1 {
+        font-size: 22px;
+    }
+
+    .photo-grid {
+        grid-template-columns: 1fr;
+    }
 }
