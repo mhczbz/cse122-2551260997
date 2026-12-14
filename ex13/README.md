@@ -4,14 +4,18 @@
 
 Bài thực hành số 13 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng **đồng hồ điện tử LED 7 thanh thời gian thực** hiển thị định dạng `hh:mm:ss` bằng bộ ảnh `00.gif` → `09.gif` và dấu hai chấm nhấp nháy `haicham.gif`, kết hợp lời chào tự động theo giờ hệ thống.
 
+## Minh họa giao diện
+
+![Giao diện Đồng hồ số điện tử](images/preview.png)
+
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `img` khai báo rõ `width`/`height`, `aria-live`).
-- **CSS3:** Biến CSS (`:root`), khung nền đen `#000000`, hiệu ứng nhấp nháy `@keyframes`, bố cục Flexbox và responsive `@media (max-width: 480px)`.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `img` khai báo rõ `width`/`height`, `aria-live`, `<script defer>`).
+- **CSS3:** Biến CSS (`:root`), màu lời chào chuẩn `#c62828`, khung nền đen `#000000`, hiệu ứng nhấp nháy `@keyframes` (hỗ trợ `prefers-reduced-motion`), chế độ tối `prefers-color-scheme: dark`, bố cục Flexbox và responsive `@media (max-width: 480px)`.
 - **JavaScript (ES6+):**
-  - Tách chữ số hàng chục `Math.floor(n / 10)` và hàng đơn vị `n % 10` để gán ảnh `images/00.gif`…`images/09.gif`.
+  - Sử dụng Arrow Functions hiện đại để tách chữ số hàng chục `Math.floor(n / 10)` và hàng đơn vị `n % 10`, gán ảnh `images/00.gif`…`images/09.gif`.
   - Cập nhật thời gian thực mỗi giây với `setInterval(updateClock, 1000)`.
-  - Tự động hiển thị lời chào theo buổi dựa trên `new Date().getHours()`.
+  - Tự động hiển thị lời chào theo buổi (`"Chào buổi sáng!"`, `"Chào buổi chiều!"`, `"Chào buổi tối!"`) dựa trên `new Date().getHours()`.
 
 ## Cấu trúc thư mục
 
@@ -25,7 +29,8 @@ ex13/
 │   └── script.js
 └── images/
     ├── 00.gif ... 09.gif
-    └── haicham.gif
+    ├── haicham.gif
+    └── preview.png
 ```
 
 ## Hướng dẫn cài đặt & cách chạy
