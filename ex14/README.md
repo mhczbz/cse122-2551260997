@@ -4,13 +4,15 @@
 
 Bài thực hành số 14 học phần **Nền tảng Phát triển Web (CSE122)** — thiết kế trang chuyên đề giới thiệu **6 kỳ quan thiên nhiên Việt Nam** với dải tiêu đề xanh lá – chữ vàng nổi bật, đoạn dẫn nhập in nghiêng và lưới 6 thẻ kỳ quan được kết xuất động từ mảng đối tượng JavaScript.
 
-![Vịnh Hạ Long](images/1-vinh-ha-long.jpg)
+## Minh họa giao diện
+
+![Giao diện trang 6 Kỳ quan thiên nhiên Việt Nam](images/preview.png)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc trang ngữ nghĩa (`main`, `header`, `section`, `article`).
-- **CSS3:** Biến CSS (`:root`), lưới CSS Grid 3 cột (`repeat(3, 1fr)`), viền nhấn dưới chân ảnh `3px solid #2e7d32`, `object-fit: cover` và responsive `768px` / `480px`.
-- **JavaScript (ES6+):** Tổ chức dữ liệu bằng mảng đối tượng (`wonders`) và kết xuất DOM an toàn qua `DocumentFragment` và `document.createElement`.
+- **HTML5:** Cấu trúc trang ngữ nghĩa (`header` cấp trang tách ngoài `main`, `section`, `article`, nội dung dự phòng `<noscript>`, `<script defer>`).
+- **CSS3:** Biến CSS (`:root`), chế độ tối `prefers-color-scheme: dark`, lưới CSS Grid 3 cột (`repeat(3, 1fr)`), viền nhấn dưới chân ảnh `3px solid #2e7d32`, `object-fit: cover` và responsive `768px` / `480px`.
+- **JavaScript (ES6+):** Tổ chức dữ liệu bằng mảng đối tượng (`wonders`), tách hàm `createWonderCard(item)` tái sử dụng và kết xuất DOM an toàn qua `DocumentFragment`.
 
 ## Cấu trúc thư mục
 
@@ -28,7 +30,8 @@ ex14/
     ├── 3-thac-ban-gioc.jpg
     ├── 4-fansipan.jpg
     ├── 5-mekong.jpg
-    └── 6-phong-nha.jpg
+    ├── 6-phong-nha.jpg
+    └── preview.png
 ```
 
 ## Hướng dẫn cài đặt & cách chạy
