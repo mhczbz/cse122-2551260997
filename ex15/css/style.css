@@ -6,6 +6,7 @@
     --color-screen-sub: #86efac;
     --color-btn-num: #25313f;
     --color-btn-num-hover: #334155;
+    --color-btn-num-text: #ffffff;
     --color-btn-op: #0d6efd;
     --color-btn-op-hover: #0b5ed7;
     --color-btn-clear: #dc2626;
@@ -41,7 +42,7 @@ body {
     box-shadow: var(--shadow-shell);
 }
 
-.calc-screen {
+.man-hinh {
     background-color: var(--color-screen-bg);
     color: var(--color-screen-text);
     font-family: "Courier New", Consolas, monospace;
@@ -52,7 +53,7 @@ body {
     overflow: hidden;
 }
 
-.calc-expression {
+.phep-tinh {
     color: var(--color-screen-sub);
     font-size: 14px;
     min-height: 20px;
@@ -61,7 +62,7 @@ body {
     overflow-x: auto;
 }
 
-.calc-result {
+.ket-qua {
     font-size: 34px;
     font-weight: bold;
     line-height: 1.2;
@@ -96,6 +97,7 @@ body {
 
 .btn-number {
     background-color: var(--color-btn-num);
+    color: var(--color-btn-num-text);
 }
 
 .btn-number:hover {
@@ -126,10 +128,6 @@ body {
     background-color: var(--color-btn-equal-hover);
 }
 
-.btn-zero {
-    grid-column: span 2;
-}
-
 @media (max-width: 360px) {
     .calculator {
         padding: 16px;
@@ -140,7 +138,21 @@ body {
         font-size: 16px;
     }
 
-    .calc-result {
+    .ket-qua {
         font-size: 28px;
+    }
+}
+
+@media (prefers-color-scheme: light) {
+    :root {
+        --color-page-bg: #f1f5f9;
+        --color-shell-bg: #ffffff;
+        --color-screen-bg: #ecfdf5;
+        --color-screen-text: #065f46;
+        --color-screen-sub: #047857;
+        --color-btn-num: #e2e8f0;
+        --color-btn-num-hover: #cbd5e1;
+        --color-btn-num-text: #0f172a;
+        --shadow-shell: 0 16px 40px rgba(15, 23, 42, 0.12);
     }
 }

@@ -1,5 +1,5 @@
-const expressionEl = document.getElementById("calc-expression");
-const resultEl = document.getElementById("calc-result");
+const expressionEl = document.querySelector(".phep-tinh");
+const resultEl = document.querySelector(".ket-qua");
 const keypad = document.querySelector(".calc-keypad");
 
 let expression = "";
@@ -251,25 +251,6 @@ function appendValue(val) {
     updateScreen(expression ? undefined : "0");
 }
 
-function toggleParenthesis() {
-    if (justEvaluated) {
-        expression = "";
-        justEvaluated = false;
-    }
-
-    const openCount = (expression.match(/\(/g) || []).length;
-    const closeCount = (expression.match(/\)/g) || []).length;
-    const lastChar = expression.slice(-1);
-
-    if (openCount > closeCount && /[\d)%]/.test(lastChar)) {
-        expression += ")";
-    } else {
-        expression += "(";
-    }
-
-    updateScreen();
-}
-
 function clearAll() {
     expression = "";
     justEvaluated = false;
@@ -305,8 +286,6 @@ keypad.addEventListener("click", (event) => {
 
     if (action === "clear") {
         clearAll();
-    } else if (action === "paren") {
-        toggleParenthesis();
     } else if (action === "equals") {
         calculateResult();
     } else if (value) {
@@ -327,12 +306,7 @@ document.addEventListener("keydown", (event) => {
         event.preventDefault();
         appendValue("÷");
     } else if (key === "(" || key === ")") {
-        if (justEvaluated) {
-            expression = "";
-            justEvaluated = false;
-        }
-        expression += key;
-        updateScreen();
+        appendValue(key);
     } else if (key === "Enter" || key === "=") {
         event.preventDefault();
         calculateResult();
