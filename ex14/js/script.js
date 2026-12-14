@@ -53,35 +53,41 @@ const wonders = [
 
 const wondersGrid = document.getElementById("wonders-grid");
 
-function renderWonders() {
+const createWonderCard = (item) => {
+    const card = document.createElement("article");
+    card.className = "wonder-card";
+
+    const img = document.createElement("img");
+    img.src = item.image;
+    img.alt = item.name;
+    img.width = item.width;
+    img.height = item.height;
+    img.loading = "lazy";
+
+    const body = document.createElement("div");
+    body.className = "wonder-body";
+
+    const title = document.createElement("h2");
+    title.textContent = `${item.id}. ${item.name}`;
+
+    const desc = document.createElement("p");
+    desc.textContent = item.description;
+
+    body.append(title, desc);
+    card.append(img, body);
+
+    return card;
+};
+
+const renderWonders = () => {
     const fragment = document.createDocumentFragment();
 
     wonders.forEach((item) => {
-        const card = document.createElement("article");
-        card.className = "wonder-card";
-
-        const img = document.createElement("img");
-        img.src = item.image;
-        img.alt = item.name;
-        img.width = item.width;
-        img.height = item.height;
-        img.loading = "lazy";
-
-        const body = document.createElement("div");
-        body.className = "wonder-body";
-
-        const title = document.createElement("h2");
-        title.textContent = `${item.id}. ${item.name}`;
-
-        const desc = document.createElement("p");
-        desc.textContent = item.description;
-
-        body.append(title, desc);
-        card.append(img, body);
-        fragment.appendChild(card);
+        fragment.appendChild(createWonderCard(item));
     });
 
+    wondersGrid.textContent = "";
     wondersGrid.appendChild(fragment);
-}
+};
 
 renderWonders();
