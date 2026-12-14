@@ -2,13 +2,18 @@
 
 ## Giới thiệu bài tập
 
-Bài thực hành số 17 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng biểu mẫu **Đăng ký tài khoản** kèm cơ chế kiểm tra dữ liệu phía trình duyệt (**Client-side Validation**) theo thời gian thực khi người dùng gõ (`input` event) và khi bấm nút gửi (`submit` event), hiển thị phản hồi trực quan bằng viền xanh `#16a34a` / viền đỏ `#dc2626`.
+Bài thực hành số 17 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng biểu mẫu **Đăng ký tài khoản** kèm cơ chế kiểm tra dữ liệu phía trình duyệt (**Client-side Validation**) theo thời gian thực khi người dùng gõ (`input` event) và khi bấm nút gửi (`submit` event), hiển thị phản hồi trực quan bằng viền xanh `#16a34a` (nền `#f0fdf4`) / viền đỏ `#dc2626` (nền `#fef2f2`).
+
+## Minh họa giao diện
+
+![Giao diện Biểu mẫu Đăng ký – Trạng thái hợp lệ và báo lỗi](images/preview.png)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Biểu mẫu ngữ nghĩa (`main`, `form[novalidate]`, `header`, `label`, `input`, `aria-describedby`, `aria-live`).
-- **CSS3:** Biến CSS (`:root`), tông nền kem cam `#fff7ed`, viền thẻ `#fed7aa`, trạng thái hợp lệ (`#16a34a`) / lỗi (`#dc2626` trên nền `#fef2f2`) và responsive cho màn hình nhỏ.
+- **HTML5:** Biểu mẫu ngữ nghĩa (`main`, `form[novalidate]`, `header`, `label`, `input`, `aria-describedby`, `aria-live`, `<script defer>`).
+- **CSS3:** Biến CSS (`:root`), tông nền kem cam `#fff7ed`, viền thẻ `#fed7aa`, trạng thái hợp lệ (`#16a34a` trên nền `#f0fdf4`) / lỗi (`#dc2626` trên nền `#fef2f2`), chế độ tối `prefers-color-scheme: dark` và responsive cho màn hình nhỏ.
 - **JavaScript (ES6+):**
+  - Tổ chức cấu hình trường bằng mảng đối tượng kết hợp `forEach`, `map`, `every` gọn gàng.
   - Kiểm tra Họ và tên tối thiểu 2 ký tự.
   - Kiểm tra Email chuẩn bằng Biểu thức chính quy (`EMAIL_REGEX`) kèm phân loại lỗi chi tiết (rỗng, thiếu `@`, thiếu tên miền, sai định dạng).
   - Kiểm tra độ dài Mật khẩu (`>= 6` ký tự) và tự động đối chiếu khớp chính xác với ô Xác nhận mật khẩu.
@@ -21,8 +26,10 @@ ex17/
 ├── README.md
 ├── css/
 │   └── style.css
-└── js/
-    └── script.js
+├── js/
+│   └── script.js
+└── images/
+    └── preview.png
 ```
 
 ## Hướng dẫn cài đặt & cách chạy

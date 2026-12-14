@@ -136,42 +136,52 @@ function validateConfirmPassword() {
     return setFieldState(confirmPasswordInput, feedbackConfirmPassword, null);
 }
 
-fullNameInput.addEventListener("input", () => {
-    submitSuccess.hidden = true;
-    validateFullName();
-});
+const fields = [
+    {
+        input: fullNameInput,
+        validate: validateFullName,
+    },
+    {
+        input: emailInput,
+        validate: validateEmail,
+    },
+    {
+        input: passwordInput,
+        validate: validatePassword,
+        afterValidate: () => {
+            if (
+                confirmPasswordInput.value.length > 0 ||
+                confirmPasswordInput.classList.contains("is-valid") ||
+                confirmPasswordInput.classList.contains("is-invalid")
+            ) {
+                validateConfirmPassword();
+            }
+        },
+    },
+    {
+        input: confirmPasswordInput,
+        validate: validateConfirmPassword,
+    },
+];
 
-emailInput.addEventListener("input", () => {
-    submitSuccess.hidden = true;
-    validateEmail();
-});
-
-passwordInput.addEventListener("input", () => {
-    submitSuccess.hidden = true;
-    validatePassword();
-    if (
-        confirmPasswordInput.value.length > 0 ||
-        confirmPasswordInput.classList.contains("is-valid") ||
-        confirmPasswordInput.classList.contains("is-invalid")
-    ) {
-        validateConfirmPassword();
-    }
-});
-
-confirmPasswordInput.addEventListener("input", () => {
-    submitSuccess.hidden = true;
-    validateConfirmPassword();
+fields.forEach(({ input, validate, afterValidate }) => {
+    input.addEventListener("input", () => {
+        submitSuccess.hidden = true;
+        validate();
+        if (afterValidate) {
+            afterValidate();
+        }
+    });
 });
 
 registerForm.addEventListener("submit", (event) => {
     event.preventDefault();
 
-    const isNameOk = validateFullName();
-    const isEmailOk = validateEmail();
-    const isPasswordOk = validatePassword();
-    const isConfirmOk = validateConfirmPassword();
+    const isFormValid = fields
+        .map(({ validate }) => validate())
+        .every(Boolean);
 
-    if (isNameOk && isEmailOk && isPasswordOk && isConfirmOk) {
+    if (isFormValid) {
         submitSuccess.textContent = `✓ Đăng ký tài khoản thành công cho ${fullNameInput.value.trim()}!`;
         submitSuccess.hidden = false;
     } else {
