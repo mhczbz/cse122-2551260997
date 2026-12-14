@@ -4,25 +4,14 @@ const todoList = document.getElementById("todo-list");
 const todoCount = document.getElementById("todo-count");
 const btnClearDone = document.getElementById("btn-clear-done");
 
-let nextId = 4;
-let tasks = [
-    { id: 1, title: "Đọc chương HTML5 cơ bản", completed: true },
-    { id: 2, title: "Làm bài tập CSS Grid", completed: false },
-    { id: 3, title: "Quay video OBS nộp bài", completed: false },
-];
+let nextId = 1;
+let tasks = [];
 
 function updateCounter() {
     const remaining = tasks.filter((task) => !task.completed).length;
     const completedCount = tasks.length - remaining;
 
-    if (tasks.length === 0) {
-        todoCount.textContent = "Chưa có công việc nào";
-    } else if (remaining === 0) {
-        todoCount.textContent = "Đã hoàn thành tất cả công việc!";
-    } else {
-        todoCount.textContent = `Còn ${remaining} việc chưa hoàn thành`;
-    }
-
+    todoCount.textContent = `Còn ${remaining} việc chưa hoàn thành`;
     btnClearDone.hidden = completedCount === 0;
 }
 
@@ -30,10 +19,6 @@ function renderTasks() {
     todoList.textContent = "";
 
     if (tasks.length === 0) {
-        const emptyItem = document.createElement("li");
-        emptyItem.className = "todo-empty";
-        emptyItem.textContent = "Danh sách trống. Hãy thêm một công việc mới!";
-        todoList.appendChild(emptyItem);
         updateCounter();
         return;
     }
@@ -50,7 +35,7 @@ function renderTasks() {
 
         const checkbox = document.createElement("input");
         checkbox.type = "checkbox";
-        checkbox.className = "todo-checkbox";
+        checkbox.className = "o-kiem";
         checkbox.checked = task.completed;
         checkbox.dataset.action = "toggle";
 
