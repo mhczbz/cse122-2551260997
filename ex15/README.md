@@ -2,14 +2,18 @@
 
 ## Giới thiệu bài tập
 
-Bài thực hành số 15 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng ứng dụng **Máy tính bỏ túi (Calculator)** với màn hình LCD 2 dòng (biểu thức đang nhập + kết quả cỡ lớn), bàn phím lưới `4 cột × 5 hàng` (nút `0` kéo dài 2 cột `grid-column: span 2`) và bộ phân tích biểu thức toán học an toàn bằng JavaScript (không dùng `eval`).
+Bài thực hành số 15 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng ứng dụng **Máy tính bỏ túi (Calculator)** với màn hình LCD 2 dòng (`.man-hinh`, `.phep-tinh`, `.ket-qua`), bàn phím lưới `4 cột × 5 hàng` gồm đủ **20 nút** (hai nút ngoặc đơn `(` và `)` riêng biệt) và bộ phân tích biểu thức toán học an toàn bằng JavaScript (không dùng `eval`).
+
+## Minh họa giao diện
+
+![Giao diện Máy tính bỏ túi](images/preview.png)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `button[type="button"]`, `aria-live`).
-- **CSS3:** Biến CSS (`:root`), CSS Grid `grid-template-columns: repeat(4, 1fr)`, `grid-column: span 2`, đổ bóng sâu `0 20px 50px rgba(0,0,0,0.5)` và responsive cho màn hình nhỏ.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section.man-hinh`, `button[type="button"]`, `aria-live`, `<script defer>`).
+- **CSS3:** Biến CSS (`:root`), hỗ trợ tự động chế độ sáng `@media (prefers-color-scheme: light)`, CSS Grid `grid-template-columns: repeat(4, 1fr)` (20 phím 4×5), đổ bóng sâu và responsive cho màn hình nhỏ.
 - **JavaScript (ES6+):**
-  - Bộ phân tích cú pháp đệ quy (**Recursive-Descent Parser**) tính toán an toàn `+`, `−`, `×`, `÷`, `%`, dấu ngoặc `( )` mà không sử dụng `eval()`.
+  - Bộ phân tích cú pháp đệ quy (**Recursive-Descent Parser**) tính toán an toàn `+`, `−`, `×`, `÷`, `%`, dấu ngoặc `(` và `)` mà không sử dụng `eval()`.
   - Kiểm soát lỗi chia cho `0`, lỗi cú pháp và hỗ trợ nhập trực tiếp từ bàn phím máy tính.
 
 ## Cấu trúc thư mục
@@ -20,8 +24,10 @@ ex15/
 ├── README.md
 ├── css/
 │   └── style.css
-└── js/
-    └── script.js
+├── js/
+│   └── script.js
+└── images/
+    └── preview.png
 ```
 
 ## Hướng dẫn cài đặt & cách chạy
