@@ -5,12 +5,14 @@
     --color-brand: #c2410c;
     --color-brand-hover: #9a3412;
     --color-text: #1e293b;
+    --color-label: #334155;
     --color-muted: #64748b;
     --color-input-border: #cbd5e1;
     --color-valid: #16a34a;
     --color-invalid: #dc2626;
     --color-invalid-bg: #fef2f2;
     --color-success-bg: #f0fdf4;
+    --color-success-border: #bbf7d0;
     --shadow-card: 0 12px 32px rgba(194, 65, 12, 0.08);
 }
 
@@ -68,7 +70,7 @@ body {
     display: block;
     font-size: 14px;
     font-weight: bold;
-    color: #334155;
+    color: var(--color-label);
     margin-bottom: 6px;
 }
 
@@ -96,7 +98,7 @@ body {
 
 .field-group input.is-valid {
     border: 2px solid var(--color-valid);
-    background-color: var(--color-card-bg);
+    background-color: var(--color-success-bg);
 }
 
 .feedback-msg {
@@ -141,7 +143,7 @@ body {
     padding: 12px 14px;
     border-radius: 8px;
     background-color: var(--color-success-bg);
-    border: 1px solid #bbf7d0;
+    border: 1px solid var(--color-success-border);
     color: var(--color-valid);
     font-size: 14px;
     font-weight: bold;
@@ -155,5 +157,25 @@ body {
 
     .form-header h1 {
         font-size: 21px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-card-bg: #1e293b;
+        --color-card-border: #334155;
+        --color-brand: #fb923c;
+        --color-brand-hover: #f97316;
+        --color-text: #f1f5f9;
+        --color-label: #e2e8f0;
+        --color-muted: #94a3b8;
+        --color-input-border: #475569;
+        --color-valid: #4ade80;
+        --color-invalid: #f87171;
+        --color-invalid-bg: rgba(248, 113, 113, 0.12);
+        --color-success-bg: rgba(74, 222, 128, 0.12);
+        --color-success-border: rgba(74, 222, 128, 0.35);
+        --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
     }
 }
