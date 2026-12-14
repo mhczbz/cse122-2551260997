@@ -13,11 +13,12 @@ Repository lưu trữ toàn bộ bài tập thực hành môn **Nền tảng Ph�
 
 ## Cấu trúc thư mục
 
-Mỗi bài tập được tổ chức trong một thư mục riêng theo chuẩn `exNN/`:
+Mỗi bài tập đã hoàn thành trong repository (`ex01`–`ex17` và `ex25`; các bài `ex18`–`ex24` sẽ được bổ sung theo tiến độ học phần) được tổ chức trong một thư mục riêng theo chuẩn `exNN/`:
 
 ```text
 cse122-2551260997/
 ├── .gitignore
+├── package.json
 ├── README.md
 ├── ex01/               # Bài 01: Định dạng văn bản thơ "Bốn mùa"
 ├── ex02/               # Bài 02: Quảng cáo tour du lịch "Hành trình Trung Hoa"
@@ -44,8 +45,14 @@ Trong mỗi thư mục bài tập:
 - `index.html`: Trang HTML chính của bài.
 - `css/style.css`: Tệp định dạng CSS riêng của bài.
 - `js/script.js`: Tệp mã nguồn JavaScript (đối với các bài tương tác JS).
-- `images/`: Thư mục chứa hình ảnh sử dụng trong bài (nếu có).
-- `README.md`: Tài liệu giới thiệu, cấu trúc và hướng dẫn chạy của từng bài.
+- `images/`: Thư mục chứa hình ảnh và ảnh chụp giao diện (`preview.png`) của bài.
+- `README.md`: Tài liệu giới thiệu, ảnh minh họa giao diện, cấu trúc và hướng dẫn chạy của từng bài.
+
+### Minh họa nhanh một số bài tương tác JavaScript
+
+| Bài 15 – Máy tính bỏ túi | Bài 16 – To-do List | Bài 17 – Form Validation |
+| :---: | :---: | :---: |
+| ![Bài 15](ex15/images/preview.png) | ![Bài 16](ex16/images/preview.png) | ![Bài 17](ex17/images/preview.png) |
 
 ## Hướng dẫn cài đặt & cách chạy
 

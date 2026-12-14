@@ -1,0 +1,19 @@
+{
+  "name": "cse122-2551260997",
+  "version": "1.0.0",
+  "description": "Bài tập thực hành Nền tảng Phát triển Web (CSE122) - Nguyễn Mạnh Cường (2551260997)",
+  "private": true,
+  "scripts": {
+    "start": "python -m http.server 8000"
+  },
+  "keywords": [
+    "cse122",
+    "html5",
+    "css3",
+    "javascript",
+    "bootstrap5",
+    "tlu"
+  ],
+  "author": "Nguyễn Mạnh Cường (2551260997 - 67ANM2)",
+  "license": "MIT"
+}
