@@ -3,7 +3,7 @@
     --color-clock-bg: #000000;
     --color-panel-bg: #eef2f6;
     --color-greeting-bg: #ffffff;
-    --color-greeting-text: #b91c1c;
+    --color-greeting-text: #c62828;
     --shadow-widget: 0 16px 36px rgba(15, 23, 42, 0.12);
 }
 
@@ -85,5 +85,21 @@ body {
     .greeting-box {
         font-size: 28px;
         padding: 14px 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .colon-sep {
+        animation: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-panel-bg: #1e293b;
+        --color-greeting-bg: #0f172a;
+        --color-greeting-text: #f87171;
+        --shadow-widget: 0 16px 36px rgba(0, 0, 0, 0.45);
     }
 }

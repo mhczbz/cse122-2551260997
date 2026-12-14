@@ -6,11 +6,9 @@ const secTens = document.getElementById("sec-tens");
 const secOnes = document.getElementById("sec-ones");
 const clockGreeting = document.getElementById("clock-greeting");
 
-function digitImagePath(digit) {
-    return `images/0${digit}.gif`;
-}
+const digitImagePath = (digit) => `images/0${digit}.gif`;
 
-function setDigitPair(tensEl, onesEl, value) {
+const setDigitPair = (tensEl, onesEl, value) => {
     const tens = Math.floor(value / 10);
     const ones = value % 10;
 
@@ -18,9 +16,9 @@ function setDigitPair(tensEl, onesEl, value) {
     tensEl.alt = String(tens);
     onesEl.src = digitImagePath(ones);
     onesEl.alt = String(ones);
-}
+};
 
-function updateClock() {
+const updateClock = () => {
     const now = new Date();
     const hours = now.getHours();
     const minutes = now.getMinutes();
@@ -31,13 +29,13 @@ function updateClock() {
     setDigitPair(secTens, secOnes, seconds);
 
     if (hours < 12) {
-        clockGreeting.textContent = "Chào buổi sáng";
+        clockGreeting.textContent = "Chào buổi sáng!";
     } else if (hours < 18) {
-        clockGreeting.textContent = "Chào buổi chiều";
+        clockGreeting.textContent = "Chào buổi chiều!";
     } else {
-        clockGreeting.textContent = "Chào buổi tối";
+        clockGreeting.textContent = "Chào buổi tối!";
     }
-}
+};
 
 updateClock();
 setInterval(updateClock, 1000);
