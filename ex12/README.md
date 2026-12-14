@@ -4,14 +4,18 @@
 
 Bài thực hành số 12 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng ứng dụng mô phỏng **tờ lịch bloc truyền thống** kết hợp biểu mẫu tra cứu Ngày – Tháng – Năm bằng JavaScript, tự động tính chính xác thứ trong tuần và hiển thị lời chào theo giờ hệ thống.
 
+## Minh họa giao diện
+
+![Giao diện Ứng dụng In lịch tờ](images/preview.png)
+
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `form`, `label`, `input[type="number"]`, `aria-live`).
-- **CSS3:** Biến CSS (`:root`), ảnh nền lặp `Nen.gif`, bố cục Flexbox và responsive `@media (max-width: 440px)`.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `form`, `label`, `input[type="number"]`, `aria-live`, `<script defer>`).
+- **CSS3:** Biến CSS (`:root`), hỗ trợ chế độ tối `@media (prefers-color-scheme: dark)`, trạng thái `:focus-visible`, ảnh nền lặp `Nen.gif`, bố cục Flexbox và responsive `@media (max-width: 440px)`.
 - **JavaScript (ES6+):**
   - Khởi tạo và kiểm tra ngày hợp lệ với `new Date(year, monthIndex, day)`.
   - Định dạng thứ tiếng Việt chuẩn bằng `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`.
-  - Lời chào tự động theo giờ thực tế `new Date().getHours()`.
+  - Lời chào tự động theo giờ thực tế `new Date().getHours()` và làm mới định kỳ mỗi phút (`setInterval`).
   - Xử lý sự kiện `submit` và chặn tải lại trang bằng `event.preventDefault()`.
 
 ## Cấu trúc thư mục
@@ -25,7 +29,8 @@ ex12/
 ├── js/
 │   └── script.js
 └── images/
-    └── Nen.gif
+    ├── Nen.gif
+    └── preview.png
 ```
 
 ## Hướng dẫn cài đặt & cách chạy
