@@ -61,6 +61,7 @@ form.addEventListener("submit", (event) => {
 });
 
 updateGreeting();
+setInterval(updateGreeting, 60000);
 renderCalendar(
     Number.parseInt(dayInput.value, 10),
     Number.parseInt(monthInput.value, 10),

@@ -110,30 +110,42 @@ body {
     padding: 6px 8px;
     font-size: 15px;
     text-align: center;
+    background-color: var(--color-sheet-bg);
+    color: var(--color-text);
     border: 1px solid var(--color-input-border);
     border-radius: 5px;
 }
 
-.field-group input:focus {
+.field-group input:focus,
+.field-group input:focus-visible {
     outline: none;
     border-color: var(--color-blue);
+    box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.2);
 }
 
 .btn-print {
-    width: 58px;
-    padding: 8px 10px;
+    min-width: 72px;
+    padding: 8px 12px;
     font-size: 14px;
     line-height: 1.25;
+    white-space: nowrap;
+    flex-shrink: 0;
     color: #ffffff;
     background-color: var(--color-btn-bg);
     border: none;
     border-radius: 6px;
     cursor: pointer;
-    transition: background-color 0.15s ease;
+    transition: background-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .btn-print:hover {
     background-color: var(--color-btn-hover);
+}
+
+.btn-print:focus-visible {
+    outline: 2px solid var(--color-blue);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 3px rgba(21, 101, 192, 0.25);
 }
 
 .error-msg {
@@ -155,5 +167,25 @@ body {
     .btn-print {
         width: 100%;
         padding: 10px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-red: #f87171;
+        --color-blue: #60a5fa;
+        --color-card-bg: rgba(15, 23, 42, 0.94);
+        --color-sheet-bg: #1e293b;
+        --color-sheet-border: #334155;
+        --color-input-border: #475569;
+        --color-btn-bg: #3b82f6;
+        --color-btn-hover: #2563eb;
+        --color-text: #f1f5f9;
+        --shadow-app: 0 12px 32px rgba(0, 0, 0, 0.45);
+    }
+
+    body {
+        background-color: #0f172a;
+        background-image: none;
     }
 }
