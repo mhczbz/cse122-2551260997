@@ -2,16 +2,20 @@
 
 ## Giới thiệu bài tập
 
-Bài thực hành số 16 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng ứng dụng **Quản lý danh sách việc cần làm (To-do List)** hoàn toàn bằng JavaScript: thêm công việc mới, đánh dấu hoàn thành (gạch ngang văn bản), xoá từng mục hoặc dọn các việc đã xong và tự động đếm số việc chưa hoàn thành.
+Bài thực hành số 16 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng ứng dụng **Quản lý danh sách việc cần làm (To-do List)** hoàn toàn bằng JavaScript: thêm công việc mới, đánh dấu hoàn thành (`.o-kiem`, gạch ngang màu `#9ca3af`), xoá từng mục hoặc dọn các việc đã xong và tự động đếm số việc chưa hoàn thành ở chân trang (`.chan-trang`).
+
+## Minh họa giao diện
+
+![Giao diện Ứng dụng To-do List](images/preview.png)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `header`, `form`, `ul`, `li`, `footer`, `aria-live`).
-- **CSS3:** Biến CSS (`:root`), giao diện thẻ tím hiện đại (`#6320ee`), Flexbox, trạng thái hoàn thành gạch ngang và responsive cho màn hình di động.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `header`, `form`, `ul`, `li`, `footer.chan-trang`, `aria-live`, `<script defer>`).
+- **CSS3:** Biến CSS (`:root`), giao diện thẻ tím chủ đạo `#6d28d9`, nút Xoá nền hồng nhạt `#fde2e2` chữ đỏ `#b91c1c`, trạng thái hoàn thành gạch ngang `#9ca3af`, chế độ tối `prefers-color-scheme: dark` và responsive di động.
 - **JavaScript (ES6+):**
-  - Quản lý mảng trạng thái đối tượng công việc (`tasks`).
+  - Quản lý mảng trạng thái đối tượng công việc (`tasks = []` khởi tạo rỗng).
   - Thao tác DOM an toàn bằng `document.createElement` & Event Delegation trên danh sách.
-  - Tự động tính toán và cập nhật bộ đếm công việc chưa hoàn thành.
+  - Bộ đếm luôn chuẩn hóa theo mẫu `"Còn X việc chưa hoàn thành"`.
 
 ## Cấu trúc thư mục
 
@@ -21,8 +25,10 @@ ex16/
 ├── README.md
 ├── css/
 │   └── style.css
-└── js/
-    └── script.js
+├── js/
+│   └── script.js
+└── images/
+    └── preview.png
 ```
 
 ## Hướng dẫn cài đặt & cách chạy
