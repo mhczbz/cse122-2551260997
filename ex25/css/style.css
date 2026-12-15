@@ -1,22 +1,26 @@
-body {
-  background-color: #f8f9fa;
-}
-
-.hero-banner {
-  border: 1px solid rgba(0, 0, 0, 0.08);
+:root {
+    --card-img-height: 180px;
 }
 
 .card-img-top {
-  width: 100%;
-  height: auto;
+    height: var(--card-img-height);
+    object-fit: cover;
 }
 
-.card-title {
-  font-size: 1.15rem;
-  font-weight: 600;
+.card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
 }
 
-.card-text {
-  font-size: 0.9rem;
-  color: #333333;
+.card:hover {
+    transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .card {
+        transition: none;
+    }
+
+    .card:hover {
+        transform: none;
+    }
 }
