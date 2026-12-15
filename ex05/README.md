@@ -6,6 +6,11 @@ Bài thực hành số 05 học phần **Nền tảng Phát triển Web (CSE122)
 
 ![Hoa tươi Nhân Ái](images/Rose.gif)
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 05: Công ty Hoa tươi Nhân Ái](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Thẻ ngữ nghĩa (`main`, `h1`, `h2`, `ul`, `li`, `img`, `p`).

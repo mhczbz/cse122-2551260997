@@ -6,6 +6,11 @@ Bài thực hành số 06 học phần **Nền tảng Phát triển Web (CSE122)
 
 ![Các món ngon Hà Nội](images/Bat.gif)
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 06: Các món ngon Hà Nội](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Bảng dữ liệu chuẩn ngữ nghĩa (`table`, `thead`, `tbody`, `tr`, `th`, `td`) kết hợp `main`, `h1`, `img`.

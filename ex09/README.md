@@ -4,6 +4,11 @@
 
 Bài thực hành số 09 học phần **Nền tảng Phát triển Web (CSE122)** — thiết kế thẻ **Hồ sơ cá nhân (CV)** hiện đại theo bố cục 2 cột: cột trái hiển thị ảnh đại diện chữ viết tắt, họ tên, chức danh và thông tin liên hệ; cột phải trình bày giới thiệu bản thân, thẻ chip kỹ năng, học vấn và các liên kết mạng xã hội.
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 09: Hồ sơ cá nhân (CV) – Nguyễn Văn An](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Thẻ ngữ nghĩa (`article`, `aside`, `section`, `h1`, `h3`, `ul`, `li`, `a`).

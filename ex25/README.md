@@ -6,6 +6,11 @@ Bài thực hành số 25 học phần **Nền tảng Phát triển Web (CSE122)
 
 ![Vịnh Hạ Long](images/1-vinh-ha-long.jpg)
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 25: CSE.TLU Travel (Bootstrap 5)](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Cấu trúc trang ngữ nghĩa (`nav`, `main`, `section`, `footer`).

@@ -4,6 +4,11 @@
 
 Bài thực hành số 10 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng giao diện biểu mẫu **Liên hệ với chúng tôi** với phần đầu trang nổi bật, các trường nhập liệu chuẩn HTML5 Form, đánh dấu trường bắt buộc và nhóm nút thao tác gửi/nhập lại.
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 10: Biểu mẫu 'Liên hệ với chúng tôi'](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Thẻ ngữ nghĩa và điều khiển biểu mẫu (`main`, `header`, `form`, `label`, `input`, `select`, `textarea`, `button`).

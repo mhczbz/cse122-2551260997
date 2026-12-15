@@ -6,6 +6,11 @@ Bài thực hành số 07 học phần **Nền tảng Phát triển Web (CSE122)
 
 ![Dầu gội Double Rich](images/DoubleRich.jpg)
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 07: Khuyến mãi dầu gội Double Rich](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Thẻ ngữ nghĩa (`article`, `header`, `section`, `h1`, `h2`, `ul`, `li`, `strong`, `img`).

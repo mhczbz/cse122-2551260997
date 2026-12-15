@@ -6,6 +6,11 @@ Bài thực hành số 03 học phần **Nền tảng Phát triển Web (CSE122)
 
 ![Minh họa Vịnh Hạ Long](images/vinh-ha-long.jpg)
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 03: Vịnh Hạ Long – Kỳ quan thiên nhiên thế giới](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Thẻ ngữ nghĩa (`article`, `h1`, `p`, `img` khai báo rõ `width`/`height` chống lệch bố cục CLS).

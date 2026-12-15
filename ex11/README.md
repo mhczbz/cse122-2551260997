@@ -6,6 +6,11 @@ Bài thực hành số 11 học phần **Nền tảng Phát triển Web (CSE122)
 
 ![Vịnh Hạ Long](images/1-vinh-ha-long.jpg)
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 11: Thư viện ảnh danh thắng Việt Nam](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Minh họa cặp thẻ ngữ nghĩa `<figure>` và `<figcaption>` kết hợp `main`, `header`, `img`.

@@ -4,6 +4,11 @@
 
 Bài thực hành số 08 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng trang tổng hợp tin tức đa chuyên mục **"Ai? Cái gì? Ở đâu? ..."** với thanh menu điều hướng bên trái và liên kết neo nội trang (*anchor links* `#tinh-yeu`, `#suc-khoe`, `#am-thuc`, `#am-nhac`, `#top`).
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 08: Chuyên mục 'Ai? Cái gì? Ở đâu?'](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Cấu trúc bố cục trang tin (`header`, `nav`, `main`, `section`, `article`, liên kết neo `<a href="#...">`).
