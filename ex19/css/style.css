@@ -1,0 +1,109 @@
+:root {
+    --color-page-bg: #ffffff;
+    --color-surface: #ffffff;
+    --color-gold: #c9a227;
+    --color-gold-shadow: #8a6d14;
+    --color-dashed: #e07b00;
+    --color-keyword: #c62828;
+    --color-text: #1e293b;
+    --shadow-img: 0 8px 20px rgba(0, 0, 0, 0.16);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: "Times New Roman", Georgia, Times, serif;
+    background-color: var(--color-page-bg);
+    color: var(--color-text);
+    line-height: 1.65;
+    padding: 32px 16px;
+}
+
+.page-wrapper {
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: var(--color-surface);
+    padding: 12px 16px;
+}
+
+.muine-layout {
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 24px;
+    align-items: start;
+}
+
+.media-col img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: var(--shadow-img);
+    object-fit: cover;
+}
+
+.content-col h1 {
+    color: var(--color-gold);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.25;
+    margin-bottom: 14px;
+    text-shadow:
+        1px 1px 0 var(--color-gold-shadow),
+        2px 3px 6px rgba(0, 0, 0, 0.2);
+}
+
+.content-box {
+    border: 2px dashed var(--color-dashed);
+    border-radius: 8px;
+    padding: 18px 20px;
+    background-color: var(--color-surface);
+}
+
+.content-box p {
+    font-size: 16px;
+    text-align: justify;
+    margin-bottom: 14px;
+}
+
+.content-box p:last-child {
+    margin-bottom: 0;
+}
+
+.keyword {
+    color: var(--color-keyword);
+    font-weight: 700;
+}
+
+@media (max-width: 720px) {
+    .page-wrapper {
+        padding: 20px 18px;
+    }
+
+    .muine-layout {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .content-col h1 {
+        font-size: 24px;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-gold: #eab308;
+        --color-gold-shadow: #713f12;
+        --color-dashed: #f59e0b;
+        --color-keyword: #f87171;
+        --color-text: #e2e8f0;
+        --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
+        --shadow-img: 0 8px 22px rgba(0, 0, 0, 0.5);
+    }
+}
