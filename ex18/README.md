@@ -31,21 +31,6 @@ ex18/
     └── preview.png
 ```
 
-## Hướng dẫn cài đặt & cách chạy
+## Hướng dẫn chạy
 
-1. Clone repository về máy:
-   ```bash
-   git clone https://github.com/mhczbz/cse122-2551260997.git
-   cd cse122-2551260997
-   ```
-2. Mở trực tiếp `ex18/index.html` trên trình duyệt hoặc chạy qua HTTP server cục bộ:
-   ```bash
-   python -m http.server 8000
-   ```
-   rồi truy cập `http://localhost:8000/ex18/`.
-
-## Thông tin tác giả
-
-- **Họ và tên:** Nguyễn Mạnh Cường
-- **Lớp:** 67ANM2
-- **Mã sinh viên:** 2551260997
+Mở trực tiếp `ex18/index.html` trên trình duyệt hoặc xem hướng dẫn cài đặt & thông tin tác giả đầy đủ tại [README gốc của repository](../README.md).
