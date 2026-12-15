@@ -13,7 +13,7 @@ Repository lưu trữ toàn bộ bài tập thực hành môn **Nền tảng Ph�
 
 ## Cấu trúc thư mục
 
-Mỗi bài tập đã hoàn thành trong repository (`ex01`–`ex18` và `ex25`; các bài `ex19`–`ex24` sẽ được bổ sung theo tiến độ học phần) được tổ chức trong một thư mục riêng theo chuẩn `exNN/`:
+Mỗi bài tập trong repository (`ex01`–`ex25`) được tổ chức trong một thư mục riêng theo chuẩn `exNN/`:
 
 ```text
 cse122-2551260997/
@@ -38,6 +38,12 @@ cse122-2551260997/
 ├── ex16/               # Bài 16: Ứng dụng Quản lý danh sách việc cần làm (To-do List)
 ├── ex17/               # Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript (Form Validation)
 ├── ex18/               # Bài 18: Bài viết "Bông điên điển" & Danh sách ẩm thực 2 cột
+├── ex19/               # Bài 19: Trang địa danh "Mũi Né – Huyền bí và quyến rũ"
+├── ex20/               # Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 & SVG Filter
+├── ex21/               # Bài 21: Bố cục cổng thông tin 4 vùng với CSS Grid Areas
+├── ex22/               # Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
+├── ex23/               # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
+├── ex24/               # Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
 └── ex25/               # Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 5)
 ```
 
