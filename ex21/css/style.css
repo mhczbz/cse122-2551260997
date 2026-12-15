@@ -1,0 +1,178 @@
+:root {
+    --color-red-primary: #c62828;
+    --color-red-dark: #8e0000;
+    --color-page-bg: #f1f5f9;
+    --color-surface: #ffffff;
+    --color-topic-bg: #ffe082;
+    --color-topic-text: #1e293b;
+    --color-border: #e2e8f0;
+    --color-text: #1e293b;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    min-height: 100vh;
+}
+
+.portal-grid {
+    display: grid;
+    grid-template-columns: 200px 1fr 180px;
+    grid-template-rows: auto 1fr;
+    grid-template-areas:
+        "banner banner banner"
+        "menu main qc";
+    min-height: 100vh;
+    width: 100%;
+    background-color: var(--color-surface);
+}
+
+.portal-banner {
+    grid-area: banner;
+    background-color: var(--color-red-primary);
+    background-image: url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    padding: 16px 24px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.banner-logo {
+    max-height: 48px;
+    width: auto;
+    display: block;
+}
+
+.portal-banner h1 {
+    font-size: 22px;
+    font-weight: 700;
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+}
+
+.portal-menu {
+    grid-area: menu;
+    background: linear-gradient(180deg, var(--color-red-primary), var(--color-red-dark));
+    padding: 16px 0;
+}
+
+.portal-menu ul {
+    list-style: none;
+}
+
+.portal-menu a {
+    display: block;
+    padding: 12px 18px;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.4;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+    transition: background-color 0.2s ease;
+}
+
+.portal-menu a:hover,
+.portal-menu a.is-active {
+    background-color: rgba(255, 255, 255, 0.18);
+    font-weight: 700;
+}
+
+.portal-main {
+    grid-area: main;
+    padding: 24px 28px;
+    background-color: var(--color-surface);
+}
+
+.portal-main h2 {
+    color: var(--color-red-primary);
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.topic-bar {
+    background-color: var(--color-topic-bg);
+    color: var(--color-topic-text);
+    border-radius: 6px;
+    padding: 10px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    font-size: 14.5px;
+    margin-bottom: 14px;
+    text-align: left;
+}
+
+.sample-box {
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    padding: 20px 22px;
+    line-height: 1.8;
+    font-size: 15px;
+}
+
+.sample-center {
+    text-align: center;
+}
+
+.portal-qc {
+    grid-area: qc;
+    padding: 16px 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+    background-color: var(--color-surface);
+}
+
+.portal-qc img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+@media (max-width: 768px) {
+    .portal-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .portal-qc {
+        border-left: none;
+        border-top: 1px solid var(--color-border);
+        flex-direction: row;
+        justify-content: center;
+        flex-wrap: wrap;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-surface: #1e293b;
+        --color-topic-bg: rgba(250, 204, 21, 0.14);
+        --color-topic-text: #fde047;
+        --color-border: #334155;
+        --color-text: #e2e8f0;
+    }
+}
