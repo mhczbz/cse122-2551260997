@@ -1,0 +1,120 @@
+:root {
+    --color-page-bg: linear-gradient(180deg, #f8fafc 0%, #eef2f6 100%);
+    --color-text: #0f172a;
+    --color-muted: #64748b;
+    --shadow-item: 0 8px 20px rgba(15, 23, 42, 0.12);
+    --shadow-item-hover: 0 14px 28px rgba(15, 23, 42, 0.2);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    background: var(--color-page-bg);
+    color: var(--color-text);
+    min-height: 100vh;
+    padding: 32px 16px;
+}
+
+.gallery-wrapper {
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.gallery-header {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.gallery-header h1 {
+    font-size: 26px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.gallery-header p {
+    font-size: 14px;
+    color: var(--color-muted);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.o-anh {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: var(--shadow-item);
+    cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+.o-anh:hover {
+    box-shadow: var(--shadow-item-hover);
+}
+
+.o-anh img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease;
+}
+
+.o-anh:hover img {
+    transform: scale(1.12);
+}
+
+.lop-phu {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 44px 14px 12px;
+    background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.78) 100%);
+    color: #ffffff;
+    font-size: 14px;
+    font-weight: 600;
+    transition: background 0.3s ease;
+}
+
+.o-anh:hover .lop-phu {
+    background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.9) 100%);
+}
+
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o-anh,
+    .o-anh img,
+    .lop-phu {
+        transition: none;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    :root {
+        --color-page-bg: #0f172a;
+        --color-text: #f1f5f9;
+        --color-muted: #94a3b8;
+        --shadow-item: 0 8px 20px rgba(0, 0, 0, 0.4);
+        --shadow-item-hover: 0 14px 28px rgba(0, 0, 0, 0.55);
+    }
+}
