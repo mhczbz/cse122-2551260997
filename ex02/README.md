@@ -37,3 +37,7 @@ ex02/
 - **Họ và tên:** Nguyễn Mạnh Cường
 - **Lớp:** 67ANM2
 - **Mã sinh viên:** 2551260997
+
+## Minh họa giao diện
+
+![Giao diện Bài 02: Quảng cáo tour 'Hành trình Trung Hoa'](images/preview.png)

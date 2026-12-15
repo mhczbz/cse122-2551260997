@@ -4,6 +4,11 @@
 
 Bài thực hành số 01 học phần **Nền tảng Phát triển Web (CSE122)** — trình bày bài thơ *"Bốn mùa"* với định dạng văn bản HTML5 và CSS3 cơ bản, phân tách các khổ thơ bằng đường kẻ ngang `<hr>` và phối màu riêng cho từng khổ thơ.
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 01: Định dạng văn bản thơ 'Bốn mùa'](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Thẻ ngữ nghĩa (`article`, `h1`, `p`, `br`, `hr`).

@@ -6,6 +6,11 @@ Bài thực hành số 04 học phần **Nền tảng Phát triển Web (CSE122)
 
 ![Toàn cảnh Đà Nẵng](images/da-nang.jpg)
 
+
+## Minh họa giao diện
+
+![Giao diện Bài 04: Đà Nẵng – Thành phố đáng sống](images/preview.png)
+
 ## Công nghệ sử dụng
 
 - **HTML5:** Cấu trúc bài viết ngữ nghĩa (`article`, `h1`, `span`, `h2`, `p`, `strong`, `img`).
