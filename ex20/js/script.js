@@ -24,4 +24,26 @@ controls.addEventListener("click", (event) => {
     applyEffect(button.dataset.effect);
 });
 
+controls.addEventListener("keydown", (event) => {
+    const currentIndex = effectButtons.indexOf(event.target);
+    if (currentIndex === -1) {
+        return;
+    }
+
+    if (event.key === "ArrowRight" || event.key === "ArrowDown") {
+        event.preventDefault();
+        const nextBtn = effectButtons[(currentIndex + 1) % effectButtons.length];
+        nextBtn.focus();
+        applyEffect(nextBtn.dataset.effect);
+    } else if (event.key === "ArrowLeft" || event.key === "ArrowUp") {
+        event.preventDefault();
+        const prevBtn =
+            effectButtons[
+                (currentIndex - 1 + effectButtons.length) % effectButtons.length
+            ];
+        prevBtn.focus();
+        applyEffect(prevBtn.dataset.effect);
+    }
+});
+
 applyEffect("gray");
