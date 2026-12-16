@@ -160,6 +160,20 @@ body {
     outline-offset: 2px;
 }
 
+@media (max-width: 960px) {
+    .pricing-grid {
+        gap: 16px;
+    }
+
+    .plan {
+        padding: 24px 18px;
+    }
+
+    .plan-price strong {
+        font-size: 32px;
+    }
+}
+
 @media (max-width: 768px) {
     .pricing-grid {
         grid-template-columns: 1fr;
