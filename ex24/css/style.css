@@ -183,12 +183,16 @@ body {
     :root {
         --color-page-bg: #0f172a;
         --color-surface: #1e293b;
-        --color-badge-bg: rgba(79, 70, 229, 0.22);
+        --color-badge-bg: rgba(79, 70, 229, 0.25);
         --color-btn-bg: #334155;
         --color-btn-hover: #475569;
         --color-border: #334155;
         --color-text: #f1f5f9;
-        --color-muted: #94a3b8;
-        --shadow-plan: 0 8px 24px rgba(0, 0, 0, 0.35);
+        --color-muted: #cbd5e1;
+        --shadow-plan: 0 8px 24px rgba(0, 0, 0, 0.4);
+    }
+
+    .plan-badge {
+        color: #c7d2fe;
     }
 }
