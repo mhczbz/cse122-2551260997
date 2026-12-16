@@ -12,7 +12,7 @@ Bài thực hành số 22 học phần **Nền tảng Phát triển Web (CSE122)
 
 - **HTML5:** Cấu trúc ngữ nghĩa (`header.thanh-dau`, `button.cong-gat[role="switch"]`, `main`, `article`, `footer`, `<script defer>`).
 - **CSS3:** Hệ thống biến màu chuẩn đặc tả (`:root` và `body.toi`), hiệu ứng `transition` mượt và hỗ trợ `prefers-reduced-motion`.
-- **JavaScript (ES6+):** Thêm/bỏ class `.toi` trên `<body>`, đồng bộ `aria-checked` và dòng trạng thái giao diện.
+- **JavaScript (ES6+):** Thêm/bỏ class `.toi` trên `<body>`, đồng bộ `data-theme`, `aria-checked`, dòng trạng thái giao diện và lưu tuỳ chọn chế độ vào `localStorage`.
 
 ## Cấu trúc thư mục
 
