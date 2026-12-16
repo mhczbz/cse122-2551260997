@@ -47,6 +47,16 @@ controls.addEventListener("keydown", (event) => {
             ];
         prevBtn.focus();
         applyEffect(prevBtn.dataset.effect);
+    } else if (event.key === "Home") {
+        event.preventDefault();
+        const firstBtn = effectButtons[0];
+        firstBtn.focus();
+        applyEffect(firstBtn.dataset.effect);
+    } else if (event.key === "End") {
+        event.preventDefault();
+        const lastBtn = effectButtons[effectButtons.length - 1];
+        lastBtn.focus();
+        applyEffect(lastBtn.dataset.effect);
     }
 });
 
