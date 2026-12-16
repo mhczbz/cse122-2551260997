@@ -31,10 +31,4 @@ ex21/
 
 ## Hướng dẫn cài đặt & cách chạy
 
-1. Mở trực tiếp `ex21/index.html` trên trình duyệt hoặc chạy `python -m http.server 8000` rồi truy cập `http://localhost:8000/ex21/`.
-
-## Thông tin tác giả
-
-- **Họ và tên:** Nguyễn Mạnh Cường
-- **Lớp:** 67ANM2
-- **Mã sinh viên:** 2551260997
+1. Mở trực tiếp `ex21/index.html` trên trình duyệt (hỗ trợ breakpoint `960px` cho tablet và `768px` gộp 1 cột trên di động), hoặc xem hướng dẫn chung & thông tin tác giả tại [README gốc của repository](../README.md).
