@@ -1,5 +1,22 @@
 const toggleBtn = document.getElementById("theme-toggle");
 const statusText = document.getElementById("status-text");
+const STORAGE_KEY = "cse122-ex22-theme";
+
+const saveTheme = (isDark) => {
+    try {
+        localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light");
+    } catch {
+        // Ignore storage errors in restricted environments
+    }
+};
+
+const loadSavedTheme = () => {
+    try {
+        return localStorage.getItem(STORAGE_KEY);
+    } catch {
+        return null;
+    }
+};
 
 const updateThemeUI = (isDark) => {
     document.body.classList.toggle("toi", isDark);
@@ -12,6 +29,12 @@ const updateThemeUI = (isDark) => {
 toggleBtn.addEventListener("click", () => {
     const nextIsDark = !document.body.classList.contains("toi");
     updateThemeUI(nextIsDark);
+    saveTheme(nextIsDark);
 });
 
-updateThemeUI(document.body.classList.contains("toi"));
+const savedTheme = loadSavedTheme();
+const initialIsDark =
+    savedTheme !== null
+        ? savedTheme === "dark"
+        : document.body.classList.contains("toi");
+updateThemeUI(initialIsDark);
