@@ -166,6 +166,7 @@ body {
 .effect-btn:focus-visible {
     outline: 2px solid var(--color-active);
     outline-offset: 2px;
+    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.25);
 }
 
 .effect-btn.is-active {
@@ -176,6 +177,16 @@ body {
 
 .effect-btn.is-active:hover {
     background-color: var(--color-active-hover);
+}
+
+@media (max-width: 768px) {
+    .lab-wrapper {
+        gap: 18px;
+    }
+
+    .thanh-nut {
+        gap: 8px;
+    }
 }
 
 @media (max-width: 480px) {
