@@ -160,6 +160,10 @@ body {
     outline-offset: 2px;
 }
 
+.plan-btn:active {
+    transform: scale(0.98);
+}
+
 @media (max-width: 960px) {
     .pricing-grid {
         gap: 16px;
