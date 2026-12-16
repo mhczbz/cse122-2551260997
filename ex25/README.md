@@ -15,10 +15,10 @@ Bài thực hành số 25 học phần **Nền tảng Phát triển Web (CSE122)
 
 - **HTML5:** Cấu trúc trang ngữ nghĩa (`nav`, `main`, `section`, `footer`).
 - **Bootstrap 5.3 (CDN):**
-  - Thanh điều hướng `.navbar.navbar-expand-lg.navbar-dark.bg-primary` kèm `.navbar-toggler` cho thiết bị di động.
-  - Khối Hero Banner căn giữa với nút kêu gọi hành động `.btn.btn-primary`.
-  - Hệ thống lưới 12 cột `.row.g-4` chia 3 cột `.col-md-4` chứa thành phần `.card.shadow-sm`.
-- **CSS3 (`css/style.css`):** Tùy chỉnh nền trang, khung Hero Banner và kiểu chữ tiêu đề/nội dung thẻ địa danh.
+  - Thanh điều hướng `.navbar.navbar-expand-lg.navbar-dark.bg-primary` gồm 3 mục (`Trang chủ`, `Điểm đến`, `Liên hệ`) kèm `.navbar-toggler`.
+  - Khối Hero Banner `.p-4.mb-4.bg-white.rounded-3.shadow-sm` với tiêu đề `h1.display-6.fw-bold`.
+  - Hệ thống lưới 12 cột `.row.g-4` chia 3 cột `.col-md-4` chứa `.card.h-100.shadow-sm` (`Vịnh Hạ Long`, `Thác Bản Giốc`, `Đỉnh Fansipan`).
+- **CSS3 (`css/style.css`):** Tùy chỉnh chiều cao ảnh thẻ (`180px`, `160px` trên di động), `:focus-visible` và `prefers-reduced-motion`.
 
 ## Cấu trúc thư mục
 
@@ -34,21 +34,6 @@ ex25/
     └── 4-fansipan.jpg
 ```
 
-## Hướng dẫn cài đặt & cách chạy
+## Hướng dẫn chạy
 
-1. Clone repository về máy:
-   ```bash
-   git clone https://github.com/mhczbz/cse122-2551260997.git
-   cd cse122-2551260997
-   ```
-2. Mở trực tiếp tệp `ex25/index.html` trên trình duyệt web (cần có kết nối Internet để tải CDN Bootstrap 5.3), hoặc chạy máy chủ cục bộ:
-   ```bash
-   python -m http.server 8000
-   ```
-   rồi truy cập `http://localhost:8000/ex25/`.
-
-## Thông tin tác giả
-
-- **Họ và tên:** Nguyễn Mạnh Cường
-- **Lớp:** 67ANM2
-- **Mã sinh viên:** 2551260997
+Mở trực tiếp `ex25/index.html` trên trình duyệt (cần kết nối Internet để tải CDN Bootstrap 5.3), hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
