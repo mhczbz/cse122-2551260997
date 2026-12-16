@@ -1,5 +1,6 @@
 const demoImage = document.getElementById("demo-image");
 const controls = document.getElementById("effect-controls");
+const effectStatus = document.getElementById("effect-status");
 const effectButtons = Array.from(controls.querySelectorAll(".effect-btn"));
 
 const EFFECT_CLASSES = effectButtons.map((btn) => `fx-${btn.dataset.effect}`);
@@ -12,6 +13,9 @@ const applyEffect = (effectName) => {
         const isSelected = btn.dataset.effect === effectName;
         btn.classList.toggle("is-active", isSelected);
         btn.setAttribute("aria-pressed", String(isSelected));
+        if (isSelected && effectStatus) {
+            effectStatus.textContent = `Hiệu ứng: ${btn.textContent.trim()}`;
+        }
     });
 };
 
