@@ -56,8 +56,14 @@ body {
     transition: box-shadow 0.3s ease;
 }
 
-.o-anh:hover {
+.o-anh:hover,
+.o-anh:focus-visible {
     box-shadow: var(--shadow-item-hover);
+}
+
+.o-anh:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 2px;
 }
 
 .o-anh img {
@@ -68,7 +74,8 @@ body {
     transition: transform 0.4s ease;
 }
 
-.o-anh:hover img {
+.o-anh:hover img,
+.o-anh:focus-visible img {
     transform: scale(1.12);
 }
 
