@@ -203,3 +203,16 @@ body {
         --color-text: #e2e8f0;
     }
 }
+
+@media print {
+    .portal-qc {
+        display: none;
+    }
+
+    .portal-grid {
+        grid-template-columns: 180px 1fr;
+        grid-template-areas:
+            "banner banner"
+            "menu main";
+    }
+}
