@@ -15,7 +15,7 @@ Bài thực hành số 20 học phần **Nền tảng Phát triển Web (CSE122)
   - Chữ nghệ thuật **“Special For You”** ánh kim chuyển sắc bằng `linear-gradient` và `background-clip: text`.
   - Đủ 13 hiệu ứng `filter` (`grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`, `url(#song)`) và `transform` (`scaleX(-1)`, `scaleY(-1)`) với `transition` mượt.
   - Hỗ trợ `:focus-visible`, `prefers-reduced-motion`, `prefers-color-scheme: light` và Responsive.
-- **JavaScript (ES6+):** Event Delegation trên `.thanh-nut`, cập nhật trạng thái active màu xanh `#0d6efd` và thuộc tính `aria-pressed`.
+- **JavaScript (ES6+):** Event Delegation trên `.thanh-nut`, cập nhật trạng thái active màu xanh `#0d6efd`, nhãn trạng thái hiệu ứng đang bật (`#effect-status`), thuộc tính `aria-pressed` và điều hướng bàn phím (`Arrow`, `Home`, `End`).
 
 ## Cấu trúc thư mục
 
