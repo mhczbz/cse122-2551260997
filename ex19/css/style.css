@@ -114,6 +114,16 @@ body {
     }
 }
 
+@media (prefers-reduced-motion: reduce) {
+    .media-col img {
+        transition: none;
+    }
+
+    .media-col img:hover {
+        transform: none;
+    }
+}
+
 @media (prefers-color-scheme: dark) {
     :root {
         --color-page-bg: #0f172a;
