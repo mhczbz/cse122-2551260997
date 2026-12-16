@@ -214,3 +214,17 @@ body {
         color: #c7d2fe;
     }
 }
+
+@media print {
+    body {
+        background-color: #ffffff;
+        padding: 0;
+    }
+
+    .plan,
+    .plan.hot {
+        box-shadow: none;
+        transform: none;
+        break-inside: avoid;
+    }
+}
