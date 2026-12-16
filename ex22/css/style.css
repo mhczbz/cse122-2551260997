@@ -120,6 +120,20 @@ body.toi .nut-tron {
     opacity: 0.85;
 }
 
+@media (max-width: 480px) {
+    body {
+        padding: 20px 12px;
+    }
+
+    .thanh-dau h1 {
+        font-size: 20px;
+    }
+
+    .info-card {
+        padding: 14px 16px;
+    }
+}
+
 @media (prefers-reduced-motion: reduce) {
     body,
     .cong-gat,
