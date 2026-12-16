@@ -92,8 +92,10 @@ body {
     transition: background 0.3s ease;
 }
 
-.o-anh:hover .lop-phu {
+.o-anh:hover .lop-phu,
+.o-anh:focus-visible .lop-phu {
     background: linear-gradient(to bottom, transparent 0%, rgba(0, 0, 0, 0.9) 100%);
+    padding-bottom: 14px;
 }
 
 @media (max-width: 768px) {
