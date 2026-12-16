@@ -44,6 +44,11 @@ body {
     border-radius: 8px;
     box-shadow: var(--shadow-img);
     object-fit: cover;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.media-col img:hover {
+    transform: translateY(-2px);
 }
 
 .media-caption {
@@ -85,6 +90,13 @@ body {
 .keyword {
     color: var(--color-keyword);
     font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .muine-layout {
+        grid-template-columns: 260px 1fr;
+        gap: 20px;
+    }
 }
 
 @media (max-width: 720px) {
