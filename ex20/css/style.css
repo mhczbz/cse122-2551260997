@@ -163,6 +163,7 @@ body {
 
 .effect-btn:hover {
     background-color: var(--color-btn-hover);
+    border-color: var(--color-active);
 }
 
 .effect-btn:active {
