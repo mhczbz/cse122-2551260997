@@ -10,7 +10,7 @@ Bài thực hành số 23 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`header`, `main`, `figure.o-anh`, `figcaption.lop-phu`).
+- **HTML5:** Cấu trúc ngữ nghĩa (`header`, `main`, `figure.o-anh`, `figcaption.lop-phu`), tối ưu `loading="lazy" decoding="async"` và hỗ trợ `tabindex="0"` cho bàn phím.
 - **CSS3:** CSS Grid 3 cột (`repeat(3, 1fr)`), `object-fit: cover`, hiệu ứng phóng to `transform: scale(1.12)`, lớp phủ `linear-gradient`, Responsive (`768px` / `480px`), `prefers-reduced-motion` và Dark Mode.
 
 ## Cấu trúc thư mục
