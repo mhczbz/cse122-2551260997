@@ -13,6 +13,7 @@
 
 .card:hover {
     transform: translateY(-4px);
+    box-shadow: 0 0.75rem 1.5rem rgba(15, 23, 42, 0.12) !important;
 }
 
 .navbar .nav-link:focus-visible,
