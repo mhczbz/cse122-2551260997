@@ -98,6 +98,7 @@ body {
     border-radius: 999px;
     margin-bottom: 12px;
     user-select: none;
+    transition: background-color 0.2s ease, color 0.2s ease;
 }
 
 .plan h2 {
