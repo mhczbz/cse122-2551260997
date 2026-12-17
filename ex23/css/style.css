@@ -63,7 +63,7 @@ body {
 
 .o-anh:focus-visible {
     outline: 3px solid #2563eb;
-    outline-offset: 2px;
+    outline-offset: 3px;
 }
 
 .o-anh img {
