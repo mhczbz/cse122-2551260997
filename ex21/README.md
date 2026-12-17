@@ -12,7 +12,7 @@ Bài thực hành số 21 học phần **Nền tảng Phát triển Web (CSE122)
 
 - **HTML5:** Cấu trúc ngữ nghĩa (`header[role="banner"]`, `nav`, `main#html`, `aside`, `section`), hỗ trợ `aria-current="page"` và `loading="lazy" decoding="async"`.
 - **CSS3:** `grid-template-areas: "banner banner banner" "menu main qc"`, menu chuyển sắc đỏ `#C62828 → #8E0000`, Responsive (`960px` / `768px`), `:focus-visible`, `@media print`, `prefers-reduced-motion` và Dark Mode.
-- **4 vùng bố cục:** `banner` (tiêu đề & logo), `menu` (điều hướng dọc 200px), `main` (nội dung bài tập), `qc` (cột quảng cáo phải).
+- **4 vùng bố cục:** `banner` (tiêu đề & logo), `menu` (điều hướng dọc 200px, viền nhấn mục đang chọn & tương phản `:focus-visible` trên cả nền tối), `main` (nội dung bài tập), `qc` (cột quảng cáo phải).
 
 ## Cấu trúc thư mục
 
