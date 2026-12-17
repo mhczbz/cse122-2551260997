@@ -30,10 +30,4 @@ ex22/
 
 ## Hướng dẫn cài đặt & cách chạy
 
-1. Mở trực tiếp `ex22/index.html` trên trình duyệt hoặc chạy `python -m http.server 8000` rồi truy cập `http://localhost:8000/ex22/`.
-
-## Thông tin tác giả
-
-- **Họ và tên:** Nguyễn Mạnh Cường
-- **Lớp:** 67ANM2
-- **Mã sinh viên:** 2551260997
+1. Mở trực tiếp `ex22/index.html` trên trình duyệt hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
