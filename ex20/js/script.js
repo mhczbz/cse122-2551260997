@@ -8,6 +8,7 @@ const EFFECT_CLASSES = effectButtons.map((btn) => `fx-${btn.dataset.effect}`);
 const applyEffect = (effectName) => {
     demoImage.classList.remove(...EFFECT_CLASSES);
     demoImage.classList.add(`fx-${effectName}`);
+    demoImage.dataset.activeEffect = effectName;
 
     effectButtons.forEach((btn) => {
         const isSelected = btn.dataset.effect === effectName;
