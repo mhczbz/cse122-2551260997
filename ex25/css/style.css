@@ -41,3 +41,14 @@
         transform: none;
     }
 }
+
+@media print {
+    .navbar-toggler {
+        display: none;
+    }
+
+    .card {
+        box-shadow: none !important;
+        break-inside: avoid;
+    }
+}
