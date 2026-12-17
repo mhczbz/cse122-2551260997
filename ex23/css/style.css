@@ -139,3 +139,15 @@ body {
         --shadow-item-hover: 0 14px 28px rgba(0, 0, 0, 0.55);
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .o-anh {
+        box-shadow: none;
+        break-inside: avoid;
+    }
+}
