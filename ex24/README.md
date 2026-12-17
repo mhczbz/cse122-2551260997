@@ -2,7 +2,7 @@
 
 ## Giới thiệu bài tập
 
-Bài thực hành số 24 học phần **Nền tảng Phát triển Web (CSE122)** — thiết kế **Bảng giá khoá học** 3 gói (`Starter`, `Pro`, `Team`) hoàn toàn bằng CSS thuần (không dùng Bootstrap), nổi bật gói giữa `.plan.hot` bằng viền `#4f46e5`, `transform: translateY(-10px)` và đổ bóng `rgba(79, 70, 229, 0.22)`.
+Bài thực hành số 24 học phần **Nền tảng Phát triển Web (CSE122)** — thiết kế **Bảng giá khoá học** 3 gói (`Starter` 0 đ, `Pro` 499 k/tháng kèm Bootstrap 6, `Team` 1.2 tr/tháng) hoàn toàn bằng CSS thuần (không dùng Bootstrap), nổi bật gói giữa `.plan.hot` bằng viền `#4f46e5`, `transform: translateY(-10px)` và đổ bóng `rgba(79, 70, 229, 0.22)`.
 
 ## Minh họa giao diện
 
