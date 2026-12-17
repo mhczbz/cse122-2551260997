@@ -203,6 +203,10 @@ body {
         --color-border: #334155;
         --color-text: #e2e8f0;
     }
+
+    .portal-menu a:focus-visible {
+        outline-color: #fde047;
+    }
 }
 
 @media print {
