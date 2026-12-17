@@ -105,6 +105,7 @@ body {
     grid-area: main;
     padding: 24px 28px;
     background-color: var(--color-surface);
+    overflow-wrap: break-word;
 }
 
 .portal-main h2 {
