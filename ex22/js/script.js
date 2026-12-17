@@ -18,6 +18,10 @@ const loadSavedTheme = () => {
     }
 };
 
+/**
+ * Sync body .toi class, document data-theme attribute, switch ARIA state, and status label.
+ * @param {boolean} isDark
+ */
 const updateThemeUI = (isDark) => {
     document.body.classList.toggle("toi", isDark);
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
