@@ -22,6 +22,7 @@ const updateThemeUI = (isDark) => {
     document.body.classList.toggle("toi", isDark);
     document.documentElement.dataset.theme = isDark ? "dark" : "light";
     toggleBtn.setAttribute("aria-checked", String(isDark));
+    toggleBtn.title = isDark ? "Chuyển sang chế độ Sáng" : "Chuyển sang chế độ Tối";
     statusText.textContent = isDark
         ? "Đây là giao diện ở chế độ TỐI (đang bật)."
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
