@@ -2,7 +2,7 @@
 
 ## Giới thiệu bài tập
 
-Bài thực hành số 23 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng **Thư viện ảnh — Hiệu ứng Hover** gồm 6 danh thắng Việt Nam trên lưới 3 cột, cắt tràn khung bằng `overflow: hidden`, phóng to mượt mà khi rê chuột (`.o-anh:hover img { transform: scale(1.12); }`) và lớp phủ tên địa danh `.lop-phu` bằng `position: absolute` + `linear-gradient`.
+Bài thực hành số 23 học phần **Nền tảng Phát triển Web (CSE122)** — xây dựng **Thư viện ảnh — Hiệu ứng Hover** gồm 6 danh thắng Việt Nam (`Vịnh Hạ Long`, `Hang Sơn Đoòng`, `Thác Bản Giốc`, `Fansipan`, `Đồng bằng sông Cửu Long`, `Động Phong Nha`) trên lưới 3 cột, cắt tràn khung bằng `overflow: hidden`, phóng to mượt mà khi rê chuột (`.o-anh:hover img { transform: scale(1.12); }`) và lớp phủ tên địa danh `.lop-phu` bằng `position: absolute` + `linear-gradient`.
 
 ## Minh họa giao diện
 
