@@ -2,7 +2,7 @@
 
 ## Giới thiệu bài tập
 
-Bài thực hành số 25 học phần **Nền tảng Phát triển Web (CSE122)** — thiết kế trang chủ du lịch **CSE.TLU Travel** đáp ứng đa thiết bị bằng **Bootstrap 5.3**, bao gồm thanh điều hướng thu gọn (Responsive Navbar), khối mở đầu (Hero Banner), danh sách 3 địa danh trên hệ thống lưới 12 cột và chân trang (Footer).
+Bài thực hành số 25 học phần **Nền tảng Phát triển Web (CSE122)** — thiết kế trang chủ du lịch **CSE.TLU Travel** đáp ứng đa thiết bị bằng **Bootstrap 5.3**, bao gồm thanh điều hướng thu gọn (Responsive Navbar), khối mở đầu (Hero Banner), danh sách 3 địa danh nổi bật (`Vịnh Hạ Long`, `Thác Bản Giốc`, `Đỉnh Fansipan`) trên hệ thống lưới 12 cột và chân trang (Footer).
 
 ![Vịnh Hạ Long](images/1-vinh-ha-long.jpg)
 
