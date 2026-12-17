@@ -32,4 +32,4 @@ ex21/
 
 ## Hướng dẫn cài đặt & cách chạy
 
-1. Mở trực tiếp `ex21/index.html` trên trình duyệt (hỗ trợ breakpoint `960px` cho tablet và `768px` gộp 1 cột trên di động), hoặc xem hướng dẫn chung & thông tin tác giả tại [README gốc của repository](../README.md).
+1. Mở trực tiếp `ex21/index.html` trên trình duyệt (hỗ trợ breakpoint `960px` cho tablet và `768px` xếp chồng 1 cột theo thứ tự `banner → menu → main → qc` trên di động), hoặc xem hướng dẫn chung & thông tin tác giả tại [README gốc của repository](../README.md).
