@@ -10,7 +10,7 @@ Bài thực hành số 20 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5 & SVG:** Khung trưng bày `.khung-anh`, thanh điều khiển `.thanh-nut` gồm 13 nút hiệu ứng, bộ lọc `<svg><filter id="song">` (`feTurbulence` + `feDisplacementMap`) tạo hiệu ứng gợn sóng Wave, và `<script src="js/script.js" defer>`.
+- **HTML5 & SVG:** Khung trưng bày `.khung-anh` (`aria-describedby="effect-status"`), thanh điều khiển `.thanh-nut` (`role="toolbar"`) gồm 13 nút hiệu ứng, bộ lọc `<svg><filter id="song">` (`feTurbulence` + `feDisplacementMap`) tạo hiệu ứng gợn sóng Wave, và `<script src="js/script.js" defer>`.
 - **CSS3:**
   - Chữ nghệ thuật **“Special For You”** ánh kim chuyển sắc bằng `linear-gradient` và `background-clip: text`.
   - Đủ 13 hiệu ứng `filter` (`grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`, `url(#song)`) và `transform` (`scaleX(-1)`, `scaleY(-1)`) với `transition` mượt.
