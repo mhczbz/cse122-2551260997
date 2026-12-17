@@ -18,7 +18,7 @@ Bài thực hành số 25 học phần **Nền tảng Phát triển Web (CSE122)
   - Thanh điều hướng `.navbar.navbar-expand-lg.navbar-dark.bg-primary` gồm 3 mục (`Trang chủ`, `Điểm đến`, `Liên hệ`) kèm `.navbar-toggler`.
   - Khối Hero Banner `.p-4.mb-4.bg-white.rounded-3.shadow-sm` với tiêu đề `h1.display-6.fw-bold`.
   - Hệ thống lưới 12 cột `.row.g-4` chia 3 cột `.col-md-4` chứa `.card.h-100.shadow-sm` (`Vịnh Hạ Long`, `Thác Bản Giốc`, `Đỉnh Fansipan`).
-- **CSS3 (`css/style.css`):** Tùy chỉnh chiều cao ảnh thẻ (`180px`, `160px` trên di động), hiệu ứng đổ bóng `:hover`, `:focus-visible`, `@media print` và `prefers-reduced-motion`.
+- **CSS3 (`css/style.css`):** Tùy chỉnh chiều cao ảnh thẻ (`180px`, `160px` trên di động), hiệu ứng đổ bóng `:hover`, chuyển động mượt `.nav-link`, `:focus-visible`, `@media print` (ẩn `.navbar-toggler` & tránh ngắt thẻ khi in) và `prefers-reduced-motion`.
 
 ## Cấu trúc thư mục
 
