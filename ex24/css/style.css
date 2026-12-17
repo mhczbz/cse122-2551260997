@@ -96,6 +96,7 @@ body {
     padding: 4px 12px;
     border-radius: 999px;
     margin-bottom: 12px;
+    user-select: none;
 }
 
 .plan h2 {
@@ -139,6 +140,7 @@ body {
     font-weight: 700;
     color: var(--color-text);
     background-color: var(--color-btn-bg);
+    user-select: none;
     transition: background-color 0.2s ease, color 0.2s ease;
 }
 
