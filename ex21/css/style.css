@@ -90,6 +90,11 @@ body {
     font-weight: 700;
 }
 
+.portal-menu a.is-active {
+    border-left: 3px solid #ffe082;
+    padding-left: 15px;
+}
+
 .portal-menu a:focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: -2px;
