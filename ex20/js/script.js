@@ -29,6 +29,9 @@ controls.addEventListener("click", (event) => {
     applyEffect(button.dataset.effect);
 });
 
+/**
+ * Keyboard navigation for the 13-button filter toolbar (Arrow keys, Home, End).
+ */
 controls.addEventListener("keydown", (event) => {
     const currentIndex = effectButtons.indexOf(event.target);
     if (currentIndex === -1) {
