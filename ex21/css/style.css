@@ -142,6 +142,10 @@ body {
     transition: border-color 0.2s ease;
 }
 
+.sample-box:hover {
+    border-color: var(--color-red-primary);
+}
+
 .sample-center {
     text-align: center;
 }
