@@ -124,6 +124,7 @@ body.toi .nut-tron {
     margin-top: 18px;
     font-size: 13px;
     opacity: 0.85;
+    transition: opacity 0.25s ease, color 0.3s ease;
 }
 
 @media (max-width: 480px) {
