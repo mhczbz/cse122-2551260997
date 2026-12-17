@@ -138,6 +138,10 @@ body {
         --shadow-item: 0 8px 20px rgba(0, 0, 0, 0.4);
         --shadow-item-hover: 0 14px 28px rgba(0, 0, 0, 0.55);
     }
+
+    .o-anh {
+        border: 1px solid rgba(148, 163, 184, 0.16);
+    }
 }
 
 @media print {
