@@ -13,8 +13,8 @@ Bài thực hành số 20 học phần **Nền tảng Phát triển Web (CSE122)
 - **HTML5 & SVG:** Khung trưng bày `.khung-anh` (`aria-describedby="effect-status"`), thanh điều khiển `.thanh-nut` (`role="toolbar"`) gồm 13 nút hiệu ứng, bộ lọc `<svg><filter id="song">` (`feTurbulence` + `feDisplacementMap`) tạo hiệu ứng gợn sóng Wave, và `<script src="js/script.js" defer>`.
 - **CSS3:**
   - Chữ nghệ thuật **“Special For You”** ánh kim chuyển sắc bằng `linear-gradient` và `background-clip: text`.
-  - Đủ 13 hiệu ứng `filter` (`grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`, `url(#song)`) và `transform` (`scaleX(-1)`, `scaleY(-1)`) với `transition` mượt.
-  - Hỗ trợ `:focus-visible`, `prefers-reduced-motion`, `prefers-color-scheme: light` và Responsive.
+  - Đủ 13 hiệu ứng `filter` (`grayscale`, `invert`, `drop-shadow`, `blur`, `opacity`, `url(#song)`) và `transform` (`scaleX(-1)`, `scaleY(-1)`) với `transition` mượt, mặc định chọn `Gray`.
+  - Hỗ trợ `:focus-visible`, `prefers-reduced-motion`, `prefers-color-scheme: light` và Responsive (`768px` / `480px`).
 - **JavaScript (ES6+):** Event Delegation trên `.thanh-nut`, cập nhật trạng thái active màu xanh `#0d6efd`, nhãn trạng thái hiệu ứng đang bật (`#effect-status`), thuộc tính `aria-pressed` và điều hướng bàn phím (`Arrow`, `Home`, `End`).
 
 ## Cấu trúc thư mục
