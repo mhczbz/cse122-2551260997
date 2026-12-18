@@ -222,6 +222,10 @@ body {
     .plan-badge {
         color: #c7d2fe;
     }
+
+    .plan-btn:focus-visible {
+        outline-color: #a5b4fc;
+    }
 }
 
 @media print {
