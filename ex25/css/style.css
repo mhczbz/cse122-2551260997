@@ -2,6 +2,10 @@
     --card-img-height: 180px;
 }
 
+html {
+    scroll-behavior: smooth;
+}
+
 .card-img-top {
     height: var(--card-img-height);
     object-fit: cover;
@@ -42,6 +46,10 @@
 }
 
 @media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+
     .card {
         transition: none;
     }
