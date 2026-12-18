@@ -2,6 +2,7 @@ const toggleBtn = document.getElementById("theme-toggle");
 const statusText = document.getElementById("status-text");
 const STORAGE_KEY = "cse122-ex22-theme";
 
+/** Persist theme choice ("dark" | "light") in localStorage safely. */
 const saveTheme = (isDark) => {
     try {
         localStorage.setItem(STORAGE_KEY, isDark ? "dark" : "light");
@@ -10,6 +11,7 @@ const saveTheme = (isDark) => {
     }
 };
 
+/** Read previously saved theme choice from localStorage safely. */
 const loadSavedTheme = () => {
     try {
         return localStorage.getItem(STORAGE_KEY);
