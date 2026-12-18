@@ -143,3 +143,14 @@ aside li {
         --color-text: #e2e8f0;
     }
 }
+
+@media print {
+    body {
+        background-color: #ffffff;
+        padding: 0;
+    }
+
+    aside {
+        break-inside: avoid;
+    }
+}
