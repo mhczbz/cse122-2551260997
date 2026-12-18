@@ -5,6 +5,10 @@ const effectButtons = Array.from(controls.querySelectorAll(".effect-btn"));
 
 const EFFECT_CLASSES = effectButtons.map((btn) => `fx-${btn.dataset.effect}`);
 
+/**
+ * Apply the selected CSS3/SVG filter class to the showcase image and sync toolbar state.
+ * @param {string} effectName
+ */
 const applyEffect = (effectName) => {
     demoImage.classList.remove(...EFFECT_CLASSES);
     demoImage.classList.add(`fx-${effectName}`);
