@@ -150,3 +150,19 @@ body.toi .nut-tron {
         transition: none;
     }
 }
+
+@media print {
+    body,
+    body.toi {
+        --nen: #ffffff;
+        --chu: #0f172a;
+        --the: #ffffff;
+        --vien: #cbd5e1;
+        --nhan: #1d4ed8;
+        padding: 0;
+    }
+
+    .cong-gat {
+        display: none;
+    }
+}
