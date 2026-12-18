@@ -52,7 +52,7 @@ body {
     border-radius: 12px;
     overflow: hidden;
     box-shadow: var(--shadow-item);
-    cursor: pointer;
+    cursor: zoom-in;
     transition: box-shadow 0.3s ease;
 }
 
