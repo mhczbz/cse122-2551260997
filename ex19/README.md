@@ -16,7 +16,7 @@ Bài thực hành số 19 học phần **Nền tảng Phát triển Web (CSE122)
   - Ảnh đồi cát bo góc `8px` kết hợp đổ bóng `box-shadow`.
   - Tiêu đề màu vàng đồng `#C9A227`, cỡ `28px`, đổ bóng kép nổi khối `text-shadow`.
   - Khung nội dung viền nét đứt `2px dashed #E07B00`, bo góc `8px` và từ khóa nổi bật (`Phan Thiết`, `Hòn Rơm`).
-  - Hỗ trợ giao diện Responsive (`max-width: 720px`) và chế độ tối `@media (prefers-color-scheme: dark)`.
+  - Hỗ trợ giao diện Responsive (`900px` / `720px`), `prefers-reduced-motion`, `@media print` và chế độ tối `@media (prefers-color-scheme: dark)`.
 
 ## Cấu trúc thư mục
 
