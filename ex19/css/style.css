@@ -132,3 +132,14 @@ body {
         --shadow-img: 0 8px 22px rgba(0, 0, 0, 0.5);
     }
 }
+
+@media print {
+    body {
+        background-color: #ffffff;
+        padding: 0;
+    }
+
+    .media-col img {
+        box-shadow: none;
+    }
+}
