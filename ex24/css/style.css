@@ -133,6 +133,10 @@ body {
     color: var(--color-muted);
 }
 
+.plan-features li {
+    line-height: 1.5;
+}
+
 .plan-btn {
     display: block;
     width: 100%;
