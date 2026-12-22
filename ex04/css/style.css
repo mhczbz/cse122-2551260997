@@ -21,6 +21,7 @@ h1 {
     font-size: 26px;
     text-transform: uppercase;
     text-align: center;
+    text-wrap: balance;
     line-height: 1.35;
 }
 
@@ -62,4 +63,18 @@ p::first-letter {
     font-weight: normal;
     padding: 8px 14px;
     margin: 18px 0;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    h1 {
+        font-size: 21px;
+    }
+
+    .anh-banner {
+        max-height: 200px;
+    }
 }
