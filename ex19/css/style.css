@@ -50,6 +50,7 @@ body {
   color: #c9a227;
   font-size: 28px;
   line-height: 1.25;
+  text-wrap: balance;
   margin-bottom: 14px;
   text-shadow:
     1px 1px 0 #8a6d14,
@@ -84,5 +85,15 @@ body {
 
   .content-col h1 {
     font-size: 24px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .media-col img {
+    transition: none;
+  }
+
+  .media-col img:hover {
+    transform: none;
   }
 }
