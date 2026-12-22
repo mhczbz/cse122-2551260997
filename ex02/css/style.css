@@ -40,11 +40,13 @@ body {
   color: var(--color-text-light);
   text-align: center;
   text-shadow: var(--shadow-heading);
+  text-wrap: balance;
   margin-bottom: 20px;
 }
 
 .anh-noi {
   width: 260px;
+  max-width: 100%;
   height: auto;
   float: right;
   margin: 0 0 14px 18px;
