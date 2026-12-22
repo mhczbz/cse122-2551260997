@@ -3,17 +3,18 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng máy tính bỏ túi đơn giản hỗ trợ các phép toán cơ bản bằng HTML5, CSS3 và JavaScript.">
     <title>Bài 15: Máy tính bỏ túi đơn giản</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="calculator">
-        <section class="man-hinh">
+    <main class="calculator" aria-label="Máy tính bỏ túi đơn giản">
+        <section class="man-hinh" aria-label="Màn hình hiển thị kết quả">
             <div class="phep-tinh" id="calc-expression">&nbsp;</div>
-            <div class="ket-qua" id="calc-result">0</div>
+            <div class="ket-qua" id="calc-result" aria-live="polite">0</div>
         </section>
 
-        <div class="calc-keypad">
+        <div class="calc-keypad" role="group" aria-label="Bàn phím máy tính">
             <button type="button" class="calc-btn btn-clear" data-action="clear">C</button>
             <button type="button" class="calc-btn btn-operator" data-value="(">(</button>
             <button type="button" class="calc-btn btn-operator" data-value=")">)</button>
@@ -41,6 +42,6 @@
         </div>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
