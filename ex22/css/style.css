@@ -21,7 +21,7 @@ body.toi {
 }
 
 body {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
     background-color: var(--nen);
     color: var(--chu);
     min-height: 100vh;
@@ -38,17 +38,14 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    gap: 16px;
     margin-bottom: 24px;
 }
 
 .thanh-dau h1 {
     font-size: 24px;
-    font-weight: 700;
 }
 
 .cong-gat {
-    position: relative;
     width: 64px;
     height: 32px;
     border: none;
@@ -56,18 +53,11 @@ body {
     background-color: var(--vien);
     cursor: pointer;
     padding: 3px;
-    flex-shrink: 0;
-    user-select: none;
     transition: background-color 0.3s ease;
 }
 
 body.toi .cong-gat {
     background-color: var(--nhan);
-}
-
-.cong-gat:focus-visible {
-    outline: 2px solid var(--nhan);
-    outline-offset: 3px;
 }
 
 .nut-tron {
@@ -95,19 +85,17 @@ body.toi .nut-tron {
     border: 1px solid var(--vien);
     border-radius: 10px;
     padding: 18px 20px;
-    transition: background-color 0.3s ease, border-color 0.3s ease, box-shadow 0.25s ease;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .info-card:hover {
     border-color: var(--nhan);
-    box-shadow: 0 6px 18px rgba(15, 23, 42, 0.08);
 }
 
 .info-card h2 {
     color: var(--nhan);
     font-size: 16px;
     margin-bottom: 6px;
-    transition: color 0.3s ease;
 }
 
 .info-card p {
@@ -124,45 +112,4 @@ body.toi .nut-tron {
     margin-top: 18px;
     font-size: 13px;
     opacity: 0.85;
-    transition: opacity 0.25s ease, color 0.3s ease;
-}
-
-@media (max-width: 480px) {
-    body {
-        padding: 20px 12px;
-    }
-
-    .thanh-dau h1 {
-        font-size: 20px;
-    }
-
-    .info-card {
-        padding: 14px 16px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    body,
-    .cong-gat,
-    .nut-tron,
-    .info-card,
-    .info-card h2 {
-        transition: none;
-    }
-}
-
-@media print {
-    body,
-    body.toi {
-        --nen: #ffffff;
-        --chu: #0f172a;
-        --the: #ffffff;
-        --vien: #cbd5e1;
-        --nhan: #1d4ed8;
-        padding: 0;
-    }
-
-    .cong-gat {
-        display: none;
-    }
 }
