@@ -1,158 +1,121 @@
-:root {
-    --color-page-bg: #1e293b;
-    --color-shell-bg: #111827;
-    --color-screen-bg: #022c22;
-    --color-screen-text: #4ade80;
-    --color-screen-sub: #86efac;
-    --color-btn-num: #25313f;
-    --color-btn-num-hover: #334155;
-    --color-btn-num-text: #ffffff;
-    --color-btn-op: #0d6efd;
-    --color-btn-op-hover: #0b5ed7;
-    --color-btn-clear: #dc2626;
-    --color-btn-clear-hover: #b91c1c;
-    --color-btn-equal: #16a34a;
-    --color-btn-equal-hover: #15803d;
-    --color-btn-text: #ffffff;
-    --shadow-shell: 0 20px 50px rgba(0, 0, 0, 0.5);
-}
-
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: Arial, Helvetica, sans-serif;
-    background-color: var(--color-page-bg);
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 24px 16px;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #1e293b;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
 }
 
 .calculator {
-    width: 100%;
-    max-width: 320px;
-    background-color: var(--color-shell-bg);
-    border-radius: 16px;
-    padding: 20px;
-    box-shadow: var(--shadow-shell);
+  width: 100%;
+  max-width: 320px;
+  background-color: #111827;
+  border-radius: 16px;
+  padding: 20px;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
 }
 
 .man-hinh {
-    background-color: var(--color-screen-bg);
-    color: var(--color-screen-text);
-    font-family: "Courier New", Consolas, monospace;
-    text-align: right;
-    border-radius: 10px;
-    padding: 14px 16px;
-    margin-bottom: 16px;
-    overflow: hidden;
+  background-color: #022c22;
+  color: #4ade80;
+  font-family: "Courier New", Consolas, monospace;
+  text-align: right;
+  border-radius: 10px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  overflow: hidden;
 }
 
 .phep-tinh {
-    color: var(--color-screen-sub);
-    font-size: 14px;
-    min-height: 20px;
-    margin-bottom: 4px;
-    white-space: nowrap;
-    overflow-x: auto;
+  color: #86efac;
+  font-size: 14px;
+  min-height: 20px;
+  margin-bottom: 4px;
+  white-space: nowrap;
+  overflow-x: auto;
 }
 
 .ket-qua {
-    font-size: 34px;
-    font-weight: bold;
-    line-height: 1.2;
-    word-break: break-all;
+  font-size: 34px;
+  font-weight: bold;
+  line-height: 1.2;
+  word-break: break-all;
 }
 
 .calc-keypad {
-    display: grid;
-    grid-template-columns: repeat(4, 1fr);
-    gap: 10px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
 }
 
 .calc-btn {
-    height: 52px;
-    border: none;
-    border-radius: 10px;
-    color: var(--color-btn-text);
-    font-size: 18px;
-    font-weight: bold;
-    cursor: pointer;
-    transition: background-color 0.15s ease, transform 0.08s ease;
+  height: 52px;
+  border: none;
+  border-radius: 10px;
+  color: #ffffff;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition:
+    background-color 0.15s ease,
+    transform 0.08s ease;
 }
 
 .calc-btn:active {
-    transform: scale(0.96);
-}
-
-.calc-btn:focus-visible {
-    outline: 2px solid var(--color-screen-text);
-    outline-offset: 2px;
+  transform: scale(0.96);
 }
 
 .btn-number {
-    background-color: var(--color-btn-num);
-    color: var(--color-btn-num-text);
+  background-color: #25313f;
 }
 
 .btn-number:hover {
-    background-color: var(--color-btn-num-hover);
+  background-color: #334155;
 }
 
 .btn-operator {
-    background-color: var(--color-btn-op);
+  background-color: #0d6efd;
 }
 
 .btn-operator:hover {
-    background-color: var(--color-btn-op-hover);
+  background-color: #0b5ed7;
 }
 
 .btn-clear {
-    background-color: var(--color-btn-clear);
+  background-color: #dc2626;
 }
 
 .btn-clear:hover {
-    background-color: var(--color-btn-clear-hover);
+  background-color: #b91c1c;
 }
 
 .btn-equal {
-    background-color: var(--color-btn-equal);
+  background-color: #16a34a;
 }
 
 .btn-equal:hover {
-    background-color: var(--color-btn-equal-hover);
+  background-color: #15803d;
 }
 
 @media (max-width: 360px) {
-    .calculator {
-        padding: 16px;
-    }
+  .calculator {
+    padding: 16px;
+  }
 
-    .calc-btn {
-        height: 46px;
-        font-size: 16px;
-    }
+  .calc-btn {
+    height: 46px;
+    font-size: 16px;
+  }
 
-    .ket-qua {
-        font-size: 28px;
-    }
-}
-
-@media (prefers-color-scheme: light) {
-    :root {
-        --color-page-bg: #f1f5f9;
-        --color-shell-bg: #ffffff;
-        --color-screen-bg: #ecfdf5;
-        --color-screen-text: #065f46;
-        --color-screen-sub: #047857;
-        --color-btn-num: #e2e8f0;
-        --color-btn-num-hover: #cbd5e1;
-        --color-btn-num-text: #0f172a;
-        --shadow-shell: 0 16px 40px rgba(15, 23, 42, 0.12);
-    }
+  .ket-qua {
+    font-size: 28px;
+  }
 }

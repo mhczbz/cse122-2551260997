@@ -3,44 +3,37 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Bài 15: Ứng dụng Máy tính bỏ túi đơn giản (Calculator)</title>
+    <title>Bài 15: Máy tính bỏ túi đơn giản</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="calculator" aria-label="Máy tính bỏ túi">
-        <!-- 1. Màn hình hiển thị 2 dòng -->
-        <section class="man-hinh" aria-live="polite">
+    <main class="calculator">
+        <section class="man-hinh">
             <div class="phep-tinh" id="calc-expression">&nbsp;</div>
             <div class="ket-qua" id="calc-result">0</div>
         </section>
 
-        <!-- 2. Bàn phím lưới 4 cột x 5 hàng (20 nút) -->
-        <div class="calc-keypad" role="group" aria-label="Bàn phím máy tính">
-            <!-- Hàng 1 -->
+        <div class="calc-keypad">
             <button type="button" class="calc-btn btn-clear" data-action="clear">C</button>
             <button type="button" class="calc-btn btn-operator" data-value="(">(</button>
             <button type="button" class="calc-btn btn-operator" data-value=")">)</button>
             <button type="button" class="calc-btn btn-operator" data-value="÷">÷</button>
 
-            <!-- Hàng 2 -->
             <button type="button" class="calc-btn btn-number" data-value="7">7</button>
             <button type="button" class="calc-btn btn-number" data-value="8">8</button>
             <button type="button" class="calc-btn btn-number" data-value="9">9</button>
             <button type="button" class="calc-btn btn-operator" data-value="×">×</button>
 
-            <!-- Hàng 3 -->
             <button type="button" class="calc-btn btn-number" data-value="4">4</button>
             <button type="button" class="calc-btn btn-number" data-value="5">5</button>
             <button type="button" class="calc-btn btn-number" data-value="6">6</button>
             <button type="button" class="calc-btn btn-operator" data-value="−">−</button>
 
-            <!-- Hàng 4 -->
             <button type="button" class="calc-btn btn-number" data-value="1">1</button>
             <button type="button" class="calc-btn btn-number" data-value="2">2</button>
             <button type="button" class="calc-btn btn-number" data-value="3">3</button>
             <button type="button" class="calc-btn btn-operator" data-value="+">+</button>
 
-            <!-- Hàng 5 -->
             <button type="button" class="calc-btn btn-number" data-value="0">0</button>
             <button type="button" class="calc-btn btn-number" data-value=".">.</button>
             <button type="button" class="calc-btn btn-operator" data-value="%">%</button>
@@ -48,6 +41,6 @@
         </div>
     </main>
 
-    <script src="js/script.js" defer></script>
+    <script src="js/script.js"></script>
 </body>
 </html>
