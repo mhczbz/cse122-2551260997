@@ -150,3 +150,34 @@ body {
         border-top: 1px solid #e2e8f0;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .portal-menu a {
+        transition: none;
+    }
+}
+
+@media print {
+    .portal-grid {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "banner"
+            "main";
+        min-height: auto;
+    }
+
+    .portal-menu,
+    .portal-qc {
+        display: none;
+    }
+
+    .portal-banner {
+        background: #ffffff;
+        color: #111111;
+        border-bottom: 2px solid #c62828;
+    }
+
+    .portal-banner h1 {
+        text-shadow: none;
+    }
+}
