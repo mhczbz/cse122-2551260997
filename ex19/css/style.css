@@ -97,3 +97,17 @@ body {
     transform: none;
   }
 }
+
+@media print {
+  body {
+    padding: 0;
+  }
+
+  .media-col img {
+    box-shadow: none;
+  }
+
+  .content-col h1 {
+    text-shadow: none;
+  }
+}
