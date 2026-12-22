@@ -3,62 +3,45 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Phòng thí nghiệm 13 hiệu ứng ảnh bằng CSS3 Filter, Transform và SVG Filter">
     <title>Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <!-- Bộ lọc SVG tạo hiệu ứng gợn sóng (Wave) -->
-    <svg class="svg-filters" aria-hidden="true" focusable="false">
+    <!-- Bộ lọc SVG ẩn dùng cho hiệu ứng gợn sóng (Wave) -->
+    <svg class="svg-filters" aria-hidden="true">
         <defs>
             <filter id="song">
-                <feTurbulence
-                    type="turbulence"
-                    baseFrequency="0.02 0.05"
-                    numOctaves="2"
-                    result="noise"
-                />
-                <feDisplacementMap
-                    in="SourceGraphic"
-                    in2="noise"
-                    scale="14"
-                    xChannelSelector="R"
-                    yChannelSelector="G"
-                />
+                <!-- Tạo nhiễu dạng sóng nước -->
+                <feTurbulence type="turbulence" baseFrequency="0.02 0.05" numOctaves="2" result="noise" />
+                <!-- Bóp méo ảnh gốc theo lớp nhiễu vừa tạo -->
+                <feDisplacementMap in="SourceGraphic" in2="noise" scale="14" xChannelSelector="R" yChannelSelector="G" />
             </filter>
         </defs>
     </svg>
 
-    <main class="lab-wrapper" role="main">
-        <section class="khung-anh" aria-label="Khung trưng bày hiệu ứng ảnh" aria-describedby="effect-status" aria-live="polite">
-            <img
-                id="demo-image"
-                class="demo-image fx-gray"
-                src="images/hoahong.gif"
-                alt="Hoa hồng"
-                decoding="async"
-            >
+    <main class="lab-wrapper">
+        <section class="khung-anh">
+            <img id="demo-image" class="demo-image fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
             <p class="art-caption">Special For You</p>
             <span class="effect-status" id="effect-status">Hiệu ứng: Gray</span>
         </section>
-
-        <div class="thanh-nut" id="effect-controls" role="toolbar" aria-label="Thanh điều khiển 13 hiệu ứng ảnh">
-            <button type="button" class="effect-btn is-active" data-effect="gray" aria-pressed="true">Gray</button>
-            <button type="button" class="effect-btn" data-effect="xray" aria-pressed="false">Xray</button>
-            <button type="button" class="effect-btn" data-effect="invert" aria-pressed="false">Invert</button>
-            <button type="button" class="effect-btn" data-effect="fliph" aria-pressed="false">FlipH</button>
-            <button type="button" class="effect-btn" data-effect="flipv" aria-pressed="false">FlipV</button>
-            <button type="button" class="effect-btn" data-effect="glow" aria-pressed="false">Glow</button>
-            <button type="button" class="effect-btn" data-effect="shadow" aria-pressed="false">Shadow</button>
-            <button type="button" class="effect-btn" data-effect="bold-shadow" aria-pressed="false">Bold Shadow</button>
-            <button type="button" class="effect-btn" data-effect="drop-shadow" aria-pressed="false">DropShadow</button>
-            <button type="button" class="effect-btn" data-effect="blur" aria-pressed="false">Blur</button>
-            <button type="button" class="effect-btn" data-effect="wave" aria-pressed="false">Wave</button>
-            <button type="button" class="effect-btn" data-effect="mask" aria-pressed="false">Mask</button>
-            <button type="button" class="effect-btn" data-effect="alpha" aria-pressed="false">Alpha</button>
+        <div class="thanh-nut" id="effect-controls">
+            <button type="button" class="effect-btn is-active" data-effect="gray">Gray</button>
+            <button type="button" class="effect-btn" data-effect="xray">Xray</button>
+            <button type="button" class="effect-btn" data-effect="invert">Invert</button>
+            <button type="button" class="effect-btn" data-effect="fliph">FlipH</button>
+            <button type="button" class="effect-btn" data-effect="flipv">FlipV</button>
+            <button type="button" class="effect-btn" data-effect="glow">Glow</button>
+            <button type="button" class="effect-btn" data-effect="shadow">Shadow</button>
+            <button type="button" class="effect-btn" data-effect="bold-shadow">Bold Shadow</button>
+            <button type="button" class="effect-btn" data-effect="drop-shadow">DropShadow</button>
+            <button type="button" class="effect-btn" data-effect="blur">Blur</button>
+            <button type="button" class="effect-btn" data-effect="wave">Wave</button>
+            <button type="button" class="effect-btn" data-effect="mask">Mask</button>
+            <button type="button" class="effect-btn" data-effect="alpha">Alpha</button>
         </div>
     </main>
 
-    <script src="js/script.js" defer></script>
+    <script src="js/script.js"></script>
 </body>
 </html>

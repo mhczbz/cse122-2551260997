@@ -1,26 +1,15 @@
-:root {
-    --color-page-bg: #0d1114;
-    --color-stage-bg: #1c2226;
-    --color-stage-border: #2a3238;
-    --color-btn-bg: #262e34;
-    --color-btn-hover: #343f47;
-    --color-btn-border: #3a454e;
-    --color-btn-text: #e2e8f0;
-    --color-active: #0d6efd;
-    --color-active-hover: #0b5ed7;
-    --shadow-stage: 0 16px 40px rgba(0, 0, 0, 0.45);
-}
-
+/* Reset mặc định */
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
+/* Nền tối và căn giữa toàn bộ nội dung bằng Flexbox */
 body {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    background-color: var(--color-page-bg);
-    color: var(--color-btn-text);
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #0d1114;
+    color: #e2e8f0;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -28,11 +17,11 @@ body {
     padding: 28px 16px;
 }
 
+/* Ẩn thẻ SVG khỏi giao diện nhưng vẫn giữ filter hoạt động */
 .svg-filters {
     position: absolute;
     width: 0;
     height: 0;
-    overflow: hidden;
 }
 
 .lab-wrapper {
@@ -47,35 +36,30 @@ body {
 .khung-anh {
     width: 100%;
     max-width: 440px;
-    background-color: var(--color-stage-bg);
-    border: 1px solid var(--color-stage-border);
+    background-color: #1c2226;
+    border: 1px solid #2a3238;
     border-radius: 12px;
     padding: 28px 24px 22px;
-    box-shadow: var(--shadow-stage);
+    box-shadow: 0 16px 40px rgba(0, 0, 0, 0.45);
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 16px;
-    overflow: hidden;
-    transition: border-color 0.25s ease, box-shadow 0.25s ease;
 }
 
 .demo-image {
     max-width: 100%;
     max-height: 240px;
-    width: auto;
-    height: auto;
     display: block;
     border-radius: 8px;
-    transition: filter 0.35s ease, transform 0.35s ease, opacity 0.35s ease;
+    transition: filter 0.35s ease, transform 0.35s ease;
 }
 
+/* Chữ ánh kim chuyển sắc bằng gradient + cắt nền theo chữ */
 .art-caption {
-    font-family: inherit;
     font-size: 24px;
-    font-weight: 700;
+    font-weight: bold;
     font-style: italic;
-    letter-spacing: 0.5px;
     background: linear-gradient(90deg, #b45309, #facc15, #fef08a, #d97706);
     -webkit-background-clip: text;
     background-clip: text;
@@ -85,64 +69,24 @@ body {
 .effect-status {
     font-size: 12px;
     color: #94a3b8;
-    letter-spacing: 0.3px;
-    transition: color 0.2s ease;
 }
 
-/* 13 hiệu ứng CSS3 Filter & Transform + SVG Filter */
-.fx-gray {
-    filter: grayscale(1);
-}
+/* 13 hiệu ứng ảnh dùng CSS3 Filter, Transform và SVG Filter (#song) */
+.fx-gray        { filter: grayscale(1); }
+.fx-xray        { filter: grayscale(1) invert(1); }
+.fx-invert      { filter: invert(1); }
+.fx-fliph       { transform: scaleX(-1); } /* Lật ngang */
+.fx-flipv       { transform: scaleY(-1); } /* Lật dọc */
+.fx-glow        { filter: drop-shadow(0 0 12px #facc15) drop-shadow(0 0 24px #f59e0b); }
+.fx-shadow      { filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.8)); }
+.fx-bold-shadow { filter: drop-shadow(12px 12px 2px rgba(0, 0, 0, 0.95)); }
+.fx-drop-shadow { filter: drop-shadow(6px 10px 10px rgba(13, 110, 253, 0.7)); }
+.fx-blur        { filter: blur(4px); }
+.fx-wave        { filter: url("#song"); } /* Gọi bộ lọc SVG id="song" */
+.fx-mask        { filter: brightness(0.75) sepia(1) hue-rotate(175deg) saturate(4); }
+.fx-alpha       { filter: opacity(0.45); }
 
-.fx-xray {
-    filter: grayscale(1) invert(1);
-}
-
-.fx-invert {
-    filter: invert(1);
-}
-
-.fx-fliph {
-    transform: scaleX(-1);
-}
-
-.fx-flipv {
-    transform: scaleY(-1);
-}
-
-.fx-glow {
-    filter: drop-shadow(0 0 12px #facc15) drop-shadow(0 0 24px #f59e0b);
-}
-
-.fx-shadow {
-    filter: drop-shadow(8px 8px 6px rgba(0, 0, 0, 0.8));
-}
-
-.fx-bold-shadow {
-    filter: drop-shadow(12px 12px 2px rgba(0, 0, 0, 0.95));
-}
-
-.fx-drop-shadow {
-    filter: drop-shadow(6px 10px 10px rgba(13, 110, 253, 0.7));
-}
-
-.fx-blur {
-    filter: blur(4px);
-}
-
-.fx-wave {
-    filter: url("#song");
-}
-
-.fx-mask {
-    filter: brightness(0.75) sepia(1) hue-rotate(175deg) saturate(4);
-}
-
-.fx-alpha {
-    filter: opacity(0.45);
-}
-
-/* Thanh điều khiển 13 nút */
+/* Thanh nút bấm tự xuống dòng */
 .thanh-nut {
     display: flex;
     flex-wrap: wrap;
@@ -154,86 +98,31 @@ body {
 .effect-btn {
     padding: 8px 16px;
     font-size: 14px;
-    font-weight: 600;
-    color: var(--color-btn-text);
-    background-color: var(--color-btn-bg);
-    border: 1px solid var(--color-btn-border);
+    font-weight: bold;
+    color: #e2e8f0;
+    background-color: #262e34;
+    border: 1px solid #3a454e;
     border-radius: 8px;
     cursor: pointer;
-    user-select: none;
-    transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.1s ease;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .effect-btn:hover {
-    background-color: var(--color-btn-hover);
-    border-color: var(--color-active);
+    background-color: #343f47;
+    border-color: #0d6efd;
 }
 
-.effect-btn:active {
-    transform: scale(0.96);
-}
-
-.effect-btn:focus-visible {
-    outline: 2px solid var(--color-active);
-    outline-offset: 2px;
-    box-shadow: 0 0 0 4px rgba(13, 110, 253, 0.25);
-}
-
+/* Trạng thái nút đang được chọn */
 .effect-btn.is-active {
-    background-color: var(--color-active);
-    border-color: var(--color-active);
+    background-color: #0d6efd;
+    border-color: #0d6efd;
     color: #ffffff;
 }
 
-.effect-btn.is-active:hover {
-    background-color: var(--color-active-hover);
-}
-
-@media (max-width: 768px) {
-    .lab-wrapper {
-        gap: 18px;
-    }
-
-    .thanh-nut {
-        gap: 8px;
-    }
-}
-
+/* Thu gọn nút trên màn hình nhỏ */
 @media (max-width: 480px) {
-    .khung-anh {
-        padding: 20px 16px;
-    }
-
     .effect-btn {
         padding: 7px 12px;
         font-size: 13px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .demo-image,
-    .effect-btn {
-        transition: none;
-    }
-}
-
-@media (prefers-color-scheme: light) {
-    :root {
-        --color-page-bg: #f1f5f9;
-        --color-btn-bg: #e2e8f0;
-        --color-btn-hover: #cbd5e1;
-        --color-btn-border: #cbd5e1;
-        --color-btn-text: #1e293b;
-        --shadow-stage: 0 14px 32px rgba(15, 23, 42, 0.16);
-    }
-}
-
-@media print {
-    body {
-        background-color: #ffffff;
-    }
-
-    .thanh-nut {
-        display: none;
     }
 }
