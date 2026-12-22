@@ -125,6 +125,12 @@ body {
     text-decoration: underline;
 }
 
+.contact-list a:focus-visible {
+    outline: 2px solid var(--color-sidebar-text);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
 .cv-content {
     padding: 30px 34px;
 }
@@ -177,6 +183,12 @@ body {
 
 .social-links a:hover {
     text-decoration: underline;
+}
+
+.social-links a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: 2px;
 }
 
 @media (max-width: 680px) {
