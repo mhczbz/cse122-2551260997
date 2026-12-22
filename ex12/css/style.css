@@ -191,3 +191,23 @@ body {
         background-image: none;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        display: block;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .calendar-app {
+        background: #ffffff;
+        box-shadow: none;
+        margin: 0 auto;
+    }
+
+    .calendar-form,
+    .error-msg {
+        display: none;
+    }
+}
