@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng in lịch tờ theo ngày, tháng, năm bằng HTML5, CSS3 và JavaScript.">
     <title>Bài 12: Ứng dụng In lịch tờ theo Ngày – Tháng – Năm</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -17,20 +18,20 @@
 
         <p class="greeting" id="greeting-text">Chào buổi sáng!</p>
 
-        <form class="calendar-form" id="calendar-form">
+        <form class="calendar-form" id="calendar-form" aria-label="Nhập ngày tháng năm để in lịch">
             <div class="field-group">
                 <label for="day-input">Ngày</label>
-                <input type="number" id="day-input" name="day" min="1" max="31" value="24" required>
+                <input type="number" id="day-input" name="day" inputmode="numeric" min="1" max="31" value="24" required>
             </div>
 
             <div class="field-group">
                 <label for="month-input">Tháng</label>
-                <input type="number" id="month-input" name="month" min="1" max="12" value="12" required>
+                <input type="number" id="month-input" name="month" inputmode="numeric" min="1" max="12" value="12" required>
             </div>
 
             <div class="field-group">
                 <label for="year-input">Năm</label>
-                <input type="number" id="year-input" name="year" min="1000" max="9999" value="2026" required>
+                <input type="number" id="year-input" name="year" inputmode="numeric" min="1000" max="9999" value="2026" required>
             </div>
 
             <button type="submit" class="btn-print">In lịch</button>
