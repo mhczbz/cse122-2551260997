@@ -134,3 +134,20 @@ li {
         width: 110px;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .promo-card {
+        box-shadow: none;
+    }
+
+    .promo-header {
+        background: #ffffff;
+        color: #111111;
+        border-bottom: 2px solid #c8102e;
+    }
+}
