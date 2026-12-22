@@ -10,8 +10,8 @@ Bài thực hành số 13 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `img` khai báo rõ `width`/`height`, `aria-live`, `<script defer>`).
-- **CSS3:** Biến CSS (`:root`), màu lời chào chuẩn `#c62828`, khung nền đen `#000000`, hiệu ứng nhấp nháy `@keyframes` (hỗ trợ `prefers-reduced-motion`), chế độ tối `prefers-color-scheme: dark`, bố cục Flexbox và responsive `@media (max-width: 480px)`.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section` kèm `aria-label`, `img`, `aria-live`, `meta description`, `<script defer>`).
+- **CSS3:** Khung đồng hồ nền đen `#000000`, `user-select: none` chống bôi đen nhầm chữ số, hiệu ứng nhấp nháy `@keyframes` tôn trọng `prefers-reduced-motion`, bố cục Flexbox, responsive `@media (max-width: 480px)` và định dạng in ấn (`@media print`).
 - **JavaScript (ES6+):**
   - Sử dụng Arrow Functions hiện đại để tách chữ số hàng chục `Math.floor(n / 10)` và hàng đơn vị `n % 10`, gán ảnh `images/00.gif`…`images/09.gif`.
   - Cập nhật thời gian thực mỗi giây với `setInterval(updateClock, 1000)`.
