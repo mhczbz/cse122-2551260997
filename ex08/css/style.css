@@ -76,6 +76,7 @@ body {
 .sidebar a {
     color: var(--color-primary);
     text-decoration: none;
+    text-underline-offset: 2px;
     font-size: 14px;
     font-weight: bold;
 }
@@ -120,6 +121,7 @@ h2 {
     align-items: center;
     padding: 14px 0;
     border-bottom: 1px solid var(--color-post-border);
+    overflow-wrap: break-word;
 }
 
 .post--text-only {
