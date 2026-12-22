@@ -21,6 +21,7 @@ body {
 
 .khung-tho {
   width: 640px;
+  max-width: 100%;
   background-color: var(--mau-nen-khung);
   border: 1px solid var(--mau-vien);
   padding: 24px;
