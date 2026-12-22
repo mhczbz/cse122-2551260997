@@ -61,11 +61,13 @@ body {
     padding: 11px 14px;
     border: 1.5px solid #cbd5e1;
     border-radius: 8px;
+    transition: border-color 0.15s ease, box-shadow 0.15s ease;
 }
 
 .field-group input:focus {
     outline: none;
     border-color: #c2410c;
+    box-shadow: 0 0 0 3px rgba(194, 65, 12, 0.16);
 }
 
 .field-group input.is-invalid {
@@ -107,6 +109,11 @@ body {
 
 .btn-submit:hover {
     background-color: #9a3412;
+}
+
+.btn-submit:focus-visible {
+    outline: 2px solid #c2410c;
+    outline-offset: 2px;
 }
 
 .submit-success {
