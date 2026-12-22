@@ -10,8 +10,8 @@ Bài thực hành số 16 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `header`, `form`, `ul`, `li`, `footer.chan-trang`, `aria-live`, `<script defer>`).
-- **CSS3:** Biến CSS (`:root`), giao diện thẻ tím chủ đạo `#6d28d9`, nút Xoá nền hồng nhạt `#fde2e2` chữ đỏ `#b91c1c`, trạng thái hoàn thành gạch ngang `#9ca3af`, chế độ tối `prefers-color-scheme: dark` và responsive di động.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `header`, `form`, `ul`, `li`, `footer.chan-trang`, `aria-label`, `aria-live`, `meta description`, `<script defer>`).
+- **CSS3:** Giao diện thẻ tím chủ đạo `#6d28d9`, nút Xoá nền hồng nhạt `#fde2e2` chữ đỏ `#b91c1c`, viền `:focus-visible`, ngắt dòng `overflow-wrap: anywhere`, responsive di động và định dạng in checklist (`@media print`).
 - **JavaScript (ES6+):**
   - Quản lý mảng trạng thái đối tượng công việc (`tasks = []` khởi tạo rỗng).
   - Thao tác DOM an toàn bằng `document.createElement` & Event Delegation trên danh sách.
