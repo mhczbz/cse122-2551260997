@@ -38,6 +38,7 @@ body {
     color: var(--color-primary-dark);
     text-align: center;
     font-size: 26px;
+    text-wrap: balance;
     margin-bottom: 18px;
 }
 
@@ -54,6 +55,7 @@ body {
 .anh-minh-hoa {
     float: right;
     width: 280px;
+    max-width: 100%;
     height: auto;
     display: block;
     margin: 4px 0 12px 20px;
