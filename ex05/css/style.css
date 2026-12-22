@@ -29,6 +29,7 @@ h1 {
     color: var(--color-heading);
     font-size: 26px;
     text-align: center;
+    text-wrap: balance;
     margin: 0 0 22px;
 }
 
@@ -83,6 +84,14 @@ h1 {
 }
 
 @media (max-width: 640px) {
+    body {
+        padding: 18px 12px;
+    }
+
+    h1 {
+        font-size: 22px;
+    }
+
     .two-col-layout {
         grid-template-columns: 1fr;
     }
