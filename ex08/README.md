@@ -11,8 +11,8 @@ Bài thực hành số 08 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc bố cục trang tin (`header`, `nav`, `main`, `section`, `article`, liên kết neo `<a href="#...">`).
-- **CSS3:** Bố cục 2 cột gồm menu điều hướng bên trái và vùng nội dung bài viết bên phải, căn chỉnh thẻ bài viết kèm hình ảnh minh họa.
+- **HTML5:** Cấu trúc bố cục trang tin (`header`, `nav`, `main`, `section`, `article`, liên kết neo `<a href="#...">`), bổ sung `meta description` và `loading="lazy" decoding="async"` cho hình ảnh.
+- **CSS3:** Bố cục 2 cột responsive, cuộn mượt có tôn trọng `prefers-reduced-motion`, viền `:focus-visible` cho liên kết điều hướng và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
