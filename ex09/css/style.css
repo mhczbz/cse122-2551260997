@@ -204,3 +204,28 @@ body {
         padding: 22px 20px;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        color: #111111;
+        display: block;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .cv-card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+    }
+
+    .cv-sidebar {
+        background: #f1f5f9;
+        color: #111111;
+    }
+
+    .cv-sidebar a,
+    .role-title {
+        color: #111111;
+    }
+}
