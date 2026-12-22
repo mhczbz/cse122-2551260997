@@ -196,3 +196,30 @@ textarea {
         width: 100%;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    input:not([type="checkbox"]),
+    select,
+    textarea,
+    .btn {
+        transition: none;
+    }
+}
+
+@media print {
+    body {
+        background: #ffffff;
+        display: block;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .contact-card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+    }
+
+    .button-group {
+        display: none;
+    }
+}
