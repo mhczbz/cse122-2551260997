@@ -77,6 +77,11 @@ th:first-child,
 td:first-child {
     width: 60px;
     text-align: center;
+    font-variant-numeric: tabular-nums;
+}
+
+tbody tr {
+    transition: background-color 0.15s ease;
 }
 
 tbody tr:nth-child(odd) {
