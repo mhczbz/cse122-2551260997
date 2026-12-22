@@ -84,12 +84,20 @@ body {
     text-decoration: underline;
 }
 
+.sidebar a:focus-visible,
+.back-to-top a:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 2px;
+    border-radius: 2px;
+}
+
 .content {
     padding: 20px 24px;
 }
 
 section {
     margin-bottom: 24px;
+    scroll-margin-top: 16px;
 }
 
 section:last-child {
