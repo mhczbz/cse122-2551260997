@@ -127,3 +127,20 @@ body.toi .nut-tron {
         transition: none;
     }
 }
+
+@media print {
+    body,
+    body.toi {
+        --nen: #ffffff;
+        --chu: #111111;
+        --the: #ffffff;
+        --vien: #cbd5e1;
+        --nhan: #1d4ed8;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .cong-gat {
+        display: none;
+    }
+}
