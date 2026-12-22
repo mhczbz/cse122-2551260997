@@ -82,3 +82,22 @@ body {
     margin: 0 0 16px 0;
   }
 }
+
+@media print {
+  body {
+    background: #ffffff;
+    padding: 0;
+  }
+
+  .banner {
+    background: #ffffff;
+    color: #111111;
+    box-shadow: none;
+    padding: 0;
+  }
+
+  .banner h1 {
+    color: #111111;
+    text-shadow: none;
+  }
+}
