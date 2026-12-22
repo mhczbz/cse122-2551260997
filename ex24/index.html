@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bảng giá khoá học chuyên nghiệp 3 gói Starter, Pro và Team với CSS Grid và hiệu ứng tương tác.">
     <title>Bài 24: Bảng giá khoá học (Pricing Table)</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -13,8 +14,8 @@
             <p>Chọn gói phù hợp — hiệu ứng chuyển động và làm nổi bật gói phổ biến.</p>
         </header>
 
-        <main class="pricing-grid">
-            <article class="plan">
+        <main class="pricing-grid" aria-label="Bảng giá các gói khoá học">
+            <article class="plan" aria-label="Gói Starter">
                 <span class="plan-badge">Cơ bản</span>
                 <h2>Starter</h2>
                 <p class="plan-price"><strong>0</strong> <span>đ</span></p>
@@ -26,7 +27,7 @@
                 <a href="#starter" class="plan-btn">Bắt đầu</a>
             </article>
 
-            <article class="plan hot">
+            <article class="plan hot" aria-label="Gói Pro - Phổ biến nhất">
                 <span class="plan-badge">Phổ biến nhất</span>
                 <h2>Pro</h2>
                 <p class="plan-price"><strong>499</strong> <span>k/tháng</span></p>
@@ -39,7 +40,7 @@
                 <a href="#pro" class="plan-btn plan-btn-primary">Đăng ký ngay</a>
             </article>
 
-            <article class="plan">
+            <article class="plan" aria-label="Gói Team">
                 <span class="plan-badge">Nâng cao</span>
                 <h2>Team</h2>
                 <p class="plan-price"><strong>1.2</strong> <span>tr/tháng</span></p>
