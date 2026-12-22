@@ -51,6 +51,7 @@ header h1 {
 .table-wrapper {
     width: 100%;
     overflow-x: auto;
+    border-radius: 6px;
 }
 
 table {
@@ -111,6 +112,12 @@ tbody tr:hover {
     .dish-illustration {
         max-width: 180px;
         margin: 0 auto;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    tbody tr {
+        transition: none;
     }
 }
 
