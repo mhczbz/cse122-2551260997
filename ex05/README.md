@@ -13,8 +13,8 @@ Bài thực hành số 05 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Thẻ ngữ nghĩa (`main`, `h1`, `h2`, `ul`, `li`, `img`, `p`).
-- **CSS3:** Bố cục 2 cột (`.two-col-layout`), biến CSS (`:root`), tùy biến ký hiệu danh sách (`list-style-type` vuông `.list-square` và tròn `.list-circle`), định dạng tiêu đề mục nền hồng toàn chiều rộng và responsive `@media (max-width: 640px)`.
+- **HTML5:** Thẻ ngữ nghĩa (`main`, `header`, `section`, `footer`, `h1`, `h2`, `ul`, `li`, `img` với `decoding="async"`), bổ sung `meta description` và `aria-label`.
+- **CSS3:** Bố cục 2 cột (`.two-col-layout`), biến CSS (`:root`), tùy biến ký hiệu danh sách (`list-style-type` vuông `.list-square` và tròn `.list-circle`), `text-wrap: balance`, responsive `@media (max-width: 640px)` và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
