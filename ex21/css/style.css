@@ -1,29 +1,13 @@
-:root {
-    --color-red-primary: #c62828;
-    --color-red-dark: #8e0000;
-    --color-page-bg: #f1f5f9;
-    --color-surface: #ffffff;
-    --color-topic-bg: #ffe082;
-    --color-topic-text: #1e293b;
-    --color-border: #e2e8f0;
-    --color-text: #1e293b;
-}
-
 * {
     box-sizing: border-box;
     margin: 0;
     padding: 0;
 }
 
-html {
-    scroll-behavior: smooth;
-}
-
 body {
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    background-color: var(--color-surface);
-    color: var(--color-text);
-    min-height: 100vh;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
 }
 
 .portal-grid {
@@ -34,13 +18,11 @@ body {
         "banner banner banner"
         "menu main qc";
     min-height: 100vh;
-    width: 100%;
-    background-color: var(--color-surface);
 }
 
 .portal-banner {
     grid-area: banner;
-    background-color: var(--color-red-primary);
+    background-color: #c62828;
     background-image: url("../images/Nen_banner.jpg");
     background-size: cover;
     background-position: center;
@@ -53,20 +35,16 @@ body {
 
 .banner-logo {
     max-height: 48px;
-    width: auto;
-    display: block;
 }
 
 .portal-banner h1 {
     font-size: 22px;
-    font-weight: 700;
-    line-height: 1.3;
     text-shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
 }
 
 .portal-menu {
     grid-area: menu;
-    background: linear-gradient(180deg, var(--color-red-primary), var(--color-red-dark));
+    background: linear-gradient(180deg, #c62828, #8e0000);
     padding: 16px 0;
 }
 
@@ -80,16 +58,13 @@ body {
     color: #ffffff;
     text-decoration: none;
     font-size: 14px;
-    line-height: 1.4;
     border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-    user-select: none;
-    transition: background-color 0.2s ease;
 }
 
 .portal-menu a:hover,
 .portal-menu a.is-active {
     background-color: rgba(255, 255, 255, 0.18);
-    font-weight: 700;
+    font-weight: bold;
 }
 
 .portal-menu a.is-active {
@@ -97,32 +72,24 @@ body {
     padding-left: 15px;
 }
 
-.portal-menu a:focus-visible {
-    outline: 2px solid #ffffff;
-    outline-offset: -2px;
-    background-color: rgba(255, 255, 255, 0.24);
-}
-
 .portal-main {
     grid-area: main;
     padding: 24px 28px;
-    background-color: var(--color-surface);
-    overflow-wrap: break-word;
 }
 
 .portal-main h2 {
-    color: var(--color-red-primary);
+    color: #c62828;
     font-size: 22px;
     margin-bottom: 14px;
 }
 
 .topic-bar {
-    background-color: var(--color-topic-bg);
-    color: var(--color-topic-text);
+    background-color: #ffe082;
+    color: #1e293b;
     border-radius: 6px;
     padding: 10px 14px;
     font-size: 14px;
-    font-weight: 600;
+    font-weight: bold;
     display: flex;
     flex-wrap: wrap;
     gap: 14px;
@@ -132,21 +99,14 @@ body {
 .intro-text {
     font-size: 14.5px;
     margin-bottom: 14px;
-    text-align: left;
 }
 
 .sample-box {
-    border: 1px solid var(--color-border);
+    border: 1px solid #e2e8f0;
     border-radius: 8px;
     padding: 20px 22px;
     line-height: 1.8;
     font-size: 15px;
-    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.04);
-    transition: border-color 0.2s ease;
-}
-
-.sample-box:hover {
-    border-color: var(--color-red-primary);
 }
 
 .sample-center {
@@ -160,30 +120,16 @@ body {
     flex-direction: column;
     gap: 12px;
     align-items: center;
-    background-color: var(--color-surface);
 }
 
 .portal-qc img {
     max-width: 100%;
-    height: auto;
-    display: block;
     border-radius: 6px;
-}
-
-@media (max-width: 960px) {
-    .portal-grid {
-        grid-template-columns: 180px 1fr 150px;
-    }
-
-    .portal-main {
-        padding: 20px;
-    }
 }
 
 @media (max-width: 768px) {
     .portal-grid {
         grid-template-columns: 1fr;
-        grid-template-rows: auto;
         grid-template-areas:
             "banner"
             "menu"
@@ -192,44 +138,9 @@ body {
     }
 
     .portal-qc {
-        border-left: none;
-        border-top: 1px solid var(--color-border);
         flex-direction: row;
         justify-content: center;
         flex-wrap: wrap;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .portal-menu a {
-        transition: none;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        --color-page-bg: #0f172a;
-        --color-surface: #1e293b;
-        --color-topic-bg: rgba(250, 204, 21, 0.14);
-        --color-topic-text: #fde047;
-        --color-border: #334155;
-        --color-text: #e2e8f0;
-    }
-
-    .portal-menu a:focus-visible {
-        outline-color: #fde047;
-    }
-}
-
-@media print {
-    .portal-qc {
-        display: none;
-    }
-
-    .portal-grid {
-        grid-template-columns: 180px 1fr;
-        grid-template-areas:
-            "banner banner"
-            "menu main";
+        border-top: 1px solid #e2e8f0;
     }
 }
