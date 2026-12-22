@@ -13,8 +13,8 @@ Bài thực hành số 07 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Thẻ ngữ nghĩa (`article`, `header`, `section`, `h1`, `h2`, `ul`, `li`, `strong`, `img`).
-- **CSS3:** Bố cục 2 cột có vạch ngăn (`.promo-body`, `.divider`), biến CSS (`:root`), phối màu chủ đạo thương hiệu khuyến mãi và responsive `@media (max-width: 640px)`.
+- **HTML5:** Thẻ ngữ nghĩa (`article`, `header`, `section`, `h1`, `h2`, `ul`, `li`, `strong`, `img` với `decoding="async"`), bổ sung `meta description` và `aria-label`.
+- **CSS3:** Bố cục 2 cột có vạch ngăn (`.promo-body`, `.divider`), biến CSS (`:root`), `text-wrap: balance`, responsive `@media (max-width: 640px)` và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
