@@ -10,8 +10,8 @@ Bài thực hành số 24 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`header`, `main[aria-labelledby]`, `article.plan`, `ul.plan-features`), bổ sung `aria-label` chi tiết cho từng nút CTA.
-- **CSS3 thuần:** Lưới 3 cột `repeat(3, 1fr)`, Flexbox dọc trong mỗi thẻ với `flex: 1` giữ 3 nút thẳng hàng ở đáy, căn thẳng chữ số giá bằng `font-variant-numeric: tabular-nums`, hiệu ứng `:hover` / `:active` / `:focus-visible`, Responsive (`960px` / `768px`), `@media print`, `prefers-reduced-motion` và Dark Mode.
+- **HTML5:** Cấu trúc ngữ nghĩa (`header`, `main` kèm `aria-label`, `article.plan`, `ul.plan-features`), bổ sung `meta description` và `aria-label` cho từng gói dịch vụ.
+- **CSS3 thuần:** Lưới 3 cột `repeat(3, 1fr)`, Flexbox dọc trong mỗi thẻ với `flex: 1` giữ 3 nút thẳng hàng ở đáy, căn thẳng chữ số giá bằng `font-variant-numeric: tabular-nums`, `:hover` / `:focus-visible`, Responsive (`@media (max-width: 768px)`), `prefers-reduced-motion` và `@media print`.
 
 ## Cấu trúc thư mục
 
