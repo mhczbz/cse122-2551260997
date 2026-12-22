@@ -1,105 +1,80 @@
-:root {
-    --color-page-bg: #f1f5f9;
-    --color-clock-bg: #000000;
-    --color-panel-bg: #eef2f6;
-    --color-greeting-bg: #ffffff;
-    --color-greeting-text: #c62828;
-    --shadow-widget: 0 16px 36px rgba(15, 23, 42, 0.12);
-}
-
 * {
-    box-sizing: border-box;
-    margin: 0;
-    padding: 0;
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
 }
 
 body {
-    font-family: Georgia, "Times New Roman", Times, serif;
-    background-color: var(--color-page-bg);
-    min-height: 100vh;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    padding: 24px 16px;
+  font-family: Georgia, "Times New Roman", serif;
+  background-color: #f1f5f9;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 24px 16px;
 }
 
 .clock-widget {
-    width: 100%;
-    max-width: 520px;
-    background-color: var(--color-panel-bg);
-    border-radius: 16px;
-    overflow: hidden;
-    box-shadow: var(--shadow-widget);
+  width: 100%;
+  max-width: 520px;
+  background-color: #eef2f6;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 16px 36px rgba(15, 23, 42, 0.12);
 }
 
 .clock-display {
-    background-color: var(--color-clock-bg);
-    border-radius: 14px;
-    padding: 36px 24px;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
+  background-color: #000000;
+  border-radius: 14px;
+  padding: 36px 24px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
 }
 
 .clock-display img {
-    display: block;
-    width: 38px;
-    height: auto;
-    image-rendering: pixelated;
+  display: block;
+  width: 52px;
+  height: auto;
+  image-rendering: pixelated;
 }
 
 .colon-sep {
-    animation: blink 1s steps(2, start) infinite;
+  animation: blink 1s steps(2, start) infinite;
 }
 
 @keyframes blink {
-    to {
-        opacity: 0.25;
-    }
+  to {
+    opacity: 0.25;
+  }
 }
 
 .greeting-panel {
-    padding: 28px 24px;
+  padding: 28px 24px;
 }
 
 .greeting-box {
-    background-color: var(--color-greeting-bg);
-    color: var(--color-greeting-text);
-    font-size: 38px;
-    text-align: center;
-    padding: 18px 20px;
-    border-radius: 14px;
+  background-color: #ffffff;
+  color: #c62828;
+  font-size: 38px;
+  text-align: center;
+  padding: 18px 20px;
+  border-radius: 14px;
 }
 
 @media (max-width: 480px) {
-    .clock-display {
-        padding: 24px 12px;
-        gap: 6px;
-    }
+  .clock-display {
+    padding: 24px 12px;
+    gap: 6px;
+  }
 
-    .clock-display img {
-        width: 28px;
-    }
+  .clock-display img {
+    width: 28px;
+  }
 
-    .greeting-box {
-        font-size: 28px;
-        padding: 14px 16px;
-    }
-}
-
-@media (prefers-reduced-motion: reduce) {
-    .colon-sep {
-        animation: none;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        --color-page-bg: #0f172a;
-        --color-panel-bg: #1e293b;
-        --color-greeting-bg: #0f172a;
-        --color-greeting-text: #f87171;
-        --shadow-widget: 0 16px 36px rgba(0, 0, 0, 0.45);
-    }
+  .greeting-box {
+    font-size: 28px;
+    padding: 14px 16px;
+  }
 }
