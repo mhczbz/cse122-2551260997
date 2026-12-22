@@ -26,6 +26,7 @@ h1 {
     color: #e65100;
     font-size: 30px;
     line-height: 1.25;
+    text-wrap: balance;
 }
 
 h1 span {
@@ -97,6 +98,7 @@ aside ul {
 aside li {
     font-size: 15.5px;
     margin-bottom: 4px;
+    break-inside: avoid;
 }
 
 @media (max-width: 768px) {
