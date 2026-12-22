@@ -171,3 +171,24 @@ body {
         width: 100%;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        display: block;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .todo-card {
+        box-shadow: none;
+        border: 1px solid #cbd5e1;
+        margin: 0 auto;
+    }
+
+    .todo-form,
+    .btn-delete,
+    .btn-clear-done {
+        display: none;
+    }
+}
