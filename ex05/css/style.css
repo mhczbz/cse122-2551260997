@@ -44,6 +44,7 @@ h1 {
     width: 100%;
     height: auto;
     display: block;
+    border-radius: 6px;
 }
 
 .section-title {
@@ -80,6 +81,7 @@ h1 {
 .copyright {
     color: var(--color-copyright);
     text-decoration: underline;
+    text-underline-offset: 3px;
     text-align: center;
 }
 
