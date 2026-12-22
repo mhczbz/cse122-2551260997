@@ -110,3 +110,19 @@ aside li {
         columns: 1;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .page-wrapper {
+        padding: 0;
+    }
+
+    aside {
+        background: #ffffff;
+        break-inside: avoid;
+    }
+}
