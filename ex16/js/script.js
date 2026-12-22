@@ -4,31 +4,33 @@ const todoList = document.getElementById("todo-list");
 const todoCount = document.getElementById("todo-count");
 const btnClearDone = document.getElementById("btn-clear-done");
 
-let nextId = 1;
 let tasks = [];
+let nextId = 1;
 
 function updateCounter() {
-    const remaining = tasks.filter((task) => !task.completed).length;
-    const completedCount = tasks.length - remaining;
+    let remaining = 0;
+    let completed = 0;
 
-    todoCount.textContent = `Còn ${remaining} việc chưa hoàn thành`;
-    btnClearDone.hidden = completedCount === 0;
+    for (let i = 0; i < tasks.length; i++) {
+        if (tasks[i].completed) {
+            completed++;
+        } else {
+            remaining++;
+        }
+    }
+
+    todoCount.textContent = "Còn " + remaining + " việc chưa hoàn thành";
+    btnClearDone.hidden = completed === 0;
 }
 
 function renderTasks() {
-    todoList.textContent = "";
+    todoList.innerHTML = "";
 
-    if (tasks.length === 0) {
-        updateCounter();
-        return;
-    }
+    for (let i = 0; i < tasks.length; i++) {
+        const task = tasks[i];
 
-    const fragment = document.createDocumentFragment();
-
-    tasks.forEach((task) => {
         const li = document.createElement("li");
         li.className = task.completed ? "todo-item is-completed" : "todo-item";
-        li.dataset.id = String(task.id);
 
         const label = document.createElement("label");
         label.className = "todo-label";
@@ -37,89 +39,81 @@ function renderTasks() {
         checkbox.type = "checkbox";
         checkbox.className = "o-kiem";
         checkbox.checked = task.completed;
-        checkbox.dataset.action = "toggle";
+        checkbox.addEventListener("change", function () {
+            toggleTask(task.id);
+        });
 
         const span = document.createElement("span");
         span.className = "todo-text";
         span.textContent = task.title;
 
-        label.append(checkbox, span);
+        label.appendChild(checkbox);
+        label.appendChild(span);
 
         const deleteBtn = document.createElement("button");
         deleteBtn.type = "button";
         deleteBtn.className = "btn-delete";
-        deleteBtn.dataset.action = "delete";
-        deleteBtn.setAttribute("aria-label", `Xoá công việc: ${task.title}`);
         deleteBtn.textContent = "Xoá";
+        deleteBtn.addEventListener("click", function () {
+            deleteTask(task.id);
+        });
 
-        li.append(label, deleteBtn);
-        fragment.appendChild(li);
-    });
+        li.appendChild(label);
+        li.appendChild(deleteBtn);
+        todoList.appendChild(li);
+    }
 
-    todoList.appendChild(fragment);
     updateCounter();
 }
 
-function addTask(rawTitle) {
-    const title = rawTitle.trim();
-    if (!title) {
+function addTask() {
+    const title = todoInput.value.trim();
+    if (title === "") {
         todoInput.focus();
         return;
     }
 
     tasks.push({
         id: nextId,
-        title,
-        completed: false,
+        title: title,
+        completed: false
     });
-    nextId += 1;
+    nextId++;
 
     todoInput.value = "";
     todoInput.focus();
     renderTasks();
 }
 
-function toggleTask(taskId) {
-    tasks = tasks.map((task) =>
-        task.id === taskId ? { ...task, completed: !task.completed } : task
-    );
+function toggleTask(id) {
+    for (let i = 0; i < tasks.length; i++) {
+        if (tasks[i].id === id) {
+            tasks[i].completed = !tasks[i].completed;
+            break;
+        }
+    }
     renderTasks();
 }
 
-function deleteTask(taskId) {
-    tasks = tasks.filter((task) => task.id !== taskId);
+function deleteTask(id) {
+    tasks = tasks.filter(function (task) {
+        return task.id !== id;
+    });
     renderTasks();
 }
 
-todoForm.addEventListener("submit", (event) => {
+function clearDoneTasks() {
+    tasks = tasks.filter(function (task) {
+        return !task.completed;
+    });
+    renderTasks();
+}
+
+todoForm.addEventListener("submit", function (event) {
     event.preventDefault();
-    addTask(todoInput.value);
+    addTask();
 });
 
-todoList.addEventListener("change", (event) => {
-    if (event.target.dataset.action !== "toggle") {
-        return;
-    }
-    const item = event.target.closest(".todo-item");
-    if (item) {
-        toggleTask(Number(item.dataset.id));
-    }
-});
-
-todoList.addEventListener("click", (event) => {
-    const deleteBtn = event.target.closest('[data-action="delete"]');
-    if (!deleteBtn) {
-        return;
-    }
-    const item = deleteBtn.closest(".todo-item");
-    if (item) {
-        deleteTask(Number(item.dataset.id));
-    }
-});
-
-btnClearDone.addEventListener("click", () => {
-    tasks = tasks.filter((task) => !task.completed);
-    renderTasks();
-});
+btnClearDone.addEventListener("click", clearDoneTasks);
 
 renderTasks();
