@@ -10,8 +10,8 @@ Bài thực hành số 22 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`header.thanh-dau`, `button.cong-gat[role="switch"]`, `main`, `article`, `footer`, `<script defer>`).
-- **CSS3:** Hệ thống 5 biến màu chuẩn đặc tả (`--nen`, `--chu`, `--the`, `--vien`, `--nhan` ở `:root` và `body.toi`), hiệu ứng `transition` mượt, Responsive `480px`, hỗ trợ `prefers-reduced-motion` và `@media print` tự động chuyển về nền sáng độ tương phản cao khi in.
+- **HTML5:** Cấu trúc ngữ nghĩa (`header.thanh-dau`, `button.cong-gat` kèm `aria-label` và `aria-pressed`, `main`, `article`, `footer`, `aria-live="polite"`, `meta description`, `<script defer>`).
+- **CSS3:** Hệ thống 5 biến màu chuẩn đặc tả (`--nen`, `--chu`, `--the`, `--vien`, `--nhan` ở `:root` và `body.toi`), viền `:focus-visible`, hiệu ứng `transition` mượt, hỗ trợ `prefers-reduced-motion` và `@media print` tự động chuyển về nền sáng độ tương phản cao khi in.
 - **JavaScript (ES6+):** Thêm/bỏ class `.toi` trên `<body>`, đồng bộ `data-theme`, `aria-checked`, `title` gợi ý động trên nút gạt, dòng trạng thái giao diện và lưu tuỳ chọn chế độ vào `localStorage`.
 
 ## Cấu trúc thư mục
