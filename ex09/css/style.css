@@ -84,6 +84,7 @@ body {
     justify-content: center;
     font-size: 38px;
     font-weight: bold;
+    user-select: none;
     margin-bottom: 18px;
 }
 
@@ -119,6 +120,7 @@ body {
 .contact-list a {
     color: var(--color-sidebar-text);
     text-decoration: none;
+    text-underline-offset: 2px;
 }
 
 .contact-list a:hover {
@@ -179,6 +181,7 @@ body {
     color: var(--color-primary);
     font-weight: bold;
     text-decoration: none;
+    text-underline-offset: 2px;
 }
 
 .social-links a:hover {
