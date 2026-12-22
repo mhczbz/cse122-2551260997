@@ -13,8 +13,8 @@ Bài thực hành số 06 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Bảng dữ liệu chuẩn ngữ nghĩa (`table`, `thead`, `tbody`, `tr`, `th`, `td`) kết hợp `main`, `h1`, `img`.
-- **CSS3:** Bố cục 2 cột, gộp đường viền bảng (`border-collapse`), tô màu xen kẽ các hàng dữ liệu (`nth-child`) giúp dễ theo dõi.
+- **HTML5:** Bảng dữ liệu chuẩn ngữ nghĩa (`table`, `thead`, `tbody`, `tr`, `th scope="col"`, `td`) kết hợp `main`, `h1`, `img` (`decoding="async"`) và `meta description`.
+- **CSS3:** Bố cục 2 cột responsive, gộp đường viền bảng (`border-collapse`), căn thẳng số thứ tự bằng `tabular-nums`, tô màu xen kẽ (`nth-child`), hiệu ứng hover mượt và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
