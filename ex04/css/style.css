@@ -43,6 +43,7 @@ p {
     font-size: 16px;
     line-height: 1.7;
     text-align: justify;
+    hyphens: auto;
     margin-bottom: 16px;
 }
 
