@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Biểu mẫu đăng ký tài khoản kiểm tra dữ liệu đầu vào bằng JavaScript (Form Validation).">
     <title>Bài 17: Kiểm tra dữ liệu biểu mẫu bằng JavaScript</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -16,33 +17,33 @@
 
             <div class="field-group">
                 <label for="full-name">Họ và tên</label>
-                <input type="text" id="full-name" placeholder="Nguyễn Văn An">
-                <div class="feedback-msg" id="feedback-full-name"></div>
+                <input type="text" id="full-name" autocomplete="name" aria-describedby="feedback-full-name" placeholder="Nguyễn Văn An">
+                <div class="feedback-msg" id="feedback-full-name" aria-live="polite"></div>
             </div>
 
             <div class="field-group">
                 <label for="email">Email</label>
-                <input type="email" id="email" placeholder="an.nv@tlu.edu.vn">
-                <div class="feedback-msg" id="feedback-email"></div>
+                <input type="email" id="email" autocomplete="email" aria-describedby="feedback-email" placeholder="an.nv@tlu.edu.vn">
+                <div class="feedback-msg" id="feedback-email" aria-live="polite"></div>
             </div>
 
             <div class="field-group">
                 <label for="password">Mật khẩu</label>
-                <input type="password" id="password" placeholder="Nhập ít nhất 6 ký tự">
-                <div class="feedback-msg" id="feedback-password"></div>
+                <input type="password" id="password" autocomplete="new-password" aria-describedby="feedback-password" placeholder="Nhập ít nhất 6 ký tự">
+                <div class="feedback-msg" id="feedback-password" aria-live="polite"></div>
             </div>
 
             <div class="field-group">
                 <label for="confirm-password">Xác nhận mật khẩu</label>
-                <input type="password" id="confirm-password" placeholder="Nhập lại mật khẩu ở trên">
-                <div class="feedback-msg" id="feedback-confirm-password"></div>
+                <input type="password" id="confirm-password" autocomplete="new-password" aria-describedby="feedback-confirm-password" placeholder="Nhập lại mật khẩu ở trên">
+                <div class="feedback-msg" id="feedback-confirm-password" aria-live="polite"></div>
             </div>
 
             <button type="submit" class="btn-submit">Đăng ký</button>
-            <p class="submit-success" id="submit-success" hidden></p>
+            <p class="submit-success" id="submit-success" role="status" aria-live="polite" hidden></p>
         </form>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
