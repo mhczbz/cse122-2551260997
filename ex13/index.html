@@ -3,12 +3,13 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Đồng hồ số điện tử thời gian thực cập nhật từng giây bằng JavaScript setInterval.">
     <title>Bài 13: Đồng hồ số điện tử thời gian thực</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <main class="clock-widget">
-        <section class="clock-display">
+        <section class="clock-display" aria-label="Đồng hồ số thời gian thực">
             <img id="hour-tens" src="images/00.gif" alt="0">
             <img id="hour-ones" src="images/00.gif" alt="0">
             <img class="colon-sep" src="images/haicham.gif" alt=":">
@@ -20,10 +21,10 @@
         </section>
 
         <div class="greeting-panel">
-            <p class="greeting-box" id="clock-greeting">Chào buổi sáng!</p>
+            <p class="greeting-box" id="clock-greeting" aria-live="polite">Chào buổi sáng!</p>
         </div>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
