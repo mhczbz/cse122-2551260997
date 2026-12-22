@@ -3,19 +3,20 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bố cục cổng thông tin 4 vùng cho Hệ thống bài tập Lập trình Web bằng CSS Grid Areas.">
     <title>Bài 21: Hệ thống bài tập Lập trình Web</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <div class="portal-grid">
         <header class="portal-banner">
-            <img src="images/LogoTT.gif" alt="Logo Trung tâm Tin học" class="banner-logo">
+            <img src="images/LogoTT.gif" alt="Logo Trung tâm Tin học" class="banner-logo" decoding="async">
             <h1>Hệ thống bài tập Lập trình Web</h1>
         </header>
 
-        <nav class="portal-menu">
+        <nav class="portal-menu" aria-label="Danh mục bài tập">
             <ul>
-                <li><a href="#html" class="is-active">Ngôn ngữ HTML</a></li>
+                <li><a href="#html" class="is-active" aria-current="page">Ngôn ngữ HTML</a></li>
                 <li><a href="#js">Ngôn ngữ JavaScript</a></li>
                 <li><a href="#js-objects">Các đối tượng trong JavaScript</a></li>
                 <li><a href="#css-modern">CSS và bố cục hiện đại</a></li>
@@ -38,9 +39,9 @@
             </section>
         </main>
 
-        <aside class="portal-qc">
-            <img src="images/Qcao01.gif" alt="Quảng cáo 1">
-            <img src="images/Qcao02.gif" alt="Quảng cáo 2">
+        <aside class="portal-qc" aria-label="Quảng cáo">
+            <img src="images/Qcao01.gif" alt="Quảng cáo 1" loading="lazy" decoding="async">
+            <img src="images/Qcao02.gif" alt="Quảng cáo 2" loading="lazy" decoding="async">
         </aside>
     </div>
 </body>
