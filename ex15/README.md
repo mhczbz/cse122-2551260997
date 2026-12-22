@@ -10,8 +10,8 @@ Bài thực hành số 15 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section.man-hinh`, `button[type="button"]`, `aria-live`, `<script defer>`).
-- **CSS3:** Biến CSS (`:root`), hỗ trợ tự động chế độ sáng `@media (prefers-color-scheme: light)`, CSS Grid `grid-template-columns: repeat(4, 1fr)` (20 phím 4×5), đổ bóng sâu và responsive cho màn hình nhỏ.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section.man-hinh`, `role="group"`, `button[type="button"]`, `aria-live`, `meta description`, `<script defer>`).
+- **CSS3:** CSS Grid `repeat(4, 1fr)` (20 phím 4×5), căn thẳng chữ số kết quả với `tabular-nums`, viền `:focus-visible`, hỗ trợ `prefers-reduced-motion`, responsive màn hình nhỏ và định dạng in ấn (`@media print`).
 - **JavaScript (ES6+):**
   - Bộ phân tích cú pháp đệ quy (**Recursive-Descent Parser**) tính toán an toàn `+`, `−`, `×`, `÷`, `%`, dấu ngoặc `(` và `)` mà không sử dụng `eval()`.
   - Kiểm soát lỗi chia cho `0`, lỗi cú pháp và hỗ trợ nhập trực tiếp từ bàn phím máy tính.
