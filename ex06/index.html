@@ -3,11 +3,12 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Danh sách các món ngon truyền thống Hà Nội trình bày bằng bảng HTML5 và CSS3.">
     <title>Các món ngon Hà Nội</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
-    <main class="page-container">
+    <main class="page-container" aria-label="Danh sách các món ngon Hà Nội">
         <header>
             <h1>Các món ngon Hà Nội</h1>
         </header>
@@ -19,14 +20,15 @@
                 class="dish-illustration"
                 width="168"
                 height="163"
+                decoding="async"
             >
 
             <div class="table-wrapper">
                 <table>
                     <thead>
                         <tr>
-                            <th>STT</th>
-                            <th>Tên món ăn</th>
+                            <th scope="col">STT</th>
+                            <th scope="col">Tên món ăn</th>
                         </tr>
                     </thead>
                     <tbody>
