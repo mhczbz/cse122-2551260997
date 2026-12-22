@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Ứng dụng chuyển đổi giao diện Sáng / Tối sử dụng CSS Variables và JavaScript.">
     <title>Bài 22: Chuyển đổi giao diện Sáng / Tối</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -10,8 +11,8 @@
     <div class="container">
         <header class="thanh-dau">
             <h1>Chế độ Tối / Sáng</h1>
-            <button type="button" class="cong-gat" id="theme-toggle" title="Chuyển đổi giao diện Sáng / Tối">
-                <span class="nut-tron"></span>
+            <button type="button" class="cong-gat" id="theme-toggle" title="Chuyển đổi giao diện Sáng / Tối" aria-label="Chuyển đổi giao diện Sáng / Tối" aria-pressed="true">
+                <span class="nut-tron" aria-hidden="true"></span>
             </button>
         </header>
 
@@ -33,10 +34,10 @@
         </main>
 
         <footer class="theme-status">
-            <p id="status-text">Đây là giao diện ở chế độ TỐI (đang bật).</p>
+            <p id="status-text" aria-live="polite">Đây là giao diện ở chế độ TỐI (đang bật).</p>
         </footer>
     </div>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
