@@ -46,6 +46,7 @@ body {
 .ket-qua {
   font-size: 34px;
   font-weight: bold;
+  font-variant-numeric: tabular-nums;
   line-height: 1.2;
   word-break: break-all;
 }
@@ -64,9 +65,15 @@ body {
   font-size: 18px;
   font-weight: bold;
   cursor: pointer;
+  user-select: none;
   transition:
     background-color 0.15s ease,
     transform 0.08s ease;
+}
+
+.calc-btn:focus-visible {
+  outline: 2px solid #4ade80;
+  outline-offset: 2px;
 }
 
 .calc-btn:active {
