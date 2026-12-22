@@ -10,8 +10,8 @@ Bài thực hành số 12 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `form`, `label`, `input[type="number"]`, `aria-live`, `<script defer>`).
-- **CSS3:** Biến CSS (`:root`), hỗ trợ chế độ tối `@media (prefers-color-scheme: dark)`, trạng thái `:focus-visible`, ảnh nền lặp `Nen.gif`, bố cục Flexbox và responsive `@media (max-width: 440px)`.
+- **HTML5:** Cấu trúc ngữ nghĩa (`main`, `section`, `form`, `label`, `input[type="number"]` kèm `inputmode="numeric"`, `aria-live`, `meta description`, `<script defer>`).
+- **CSS3:** Biến CSS (`:root`), căn thẳng chữ số với `tabular-nums`, chế độ tối `@media (prefers-color-scheme: dark)`, `:focus-visible`, responsive `@media (max-width: 440px)` và định dạng in tờ lịch (`@media print`).
 - **JavaScript (ES6+):**
   - Khởi tạo và kiểm tra ngày hợp lệ với `new Date(year, monthIndex, day)`.
   - Định dạng thứ tiếng Việt chuẩn bằng `Intl.DateTimeFormat('vi-VN', { weekday: 'long' })`.
