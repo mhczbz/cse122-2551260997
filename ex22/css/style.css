@@ -60,6 +60,11 @@ body.toi .cong-gat {
     background-color: var(--nhan);
 }
 
+.cong-gat:focus-visible {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
 .nut-tron {
     display: block;
     width: 26px;
@@ -112,4 +117,13 @@ body.toi .nut-tron {
     margin-top: 18px;
     font-size: 13px;
     opacity: 0.85;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    body,
+    .cong-gat,
+    .nut-tron,
+    .info-card {
+        transition: none;
+    }
 }
