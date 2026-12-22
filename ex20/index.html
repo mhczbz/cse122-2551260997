@@ -3,6 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Phòng thí nghiệm hiệu ứng ảnh tương tác với 13 bộ lọc CSS3 và SVG Filter.">
     <title>Bài 20: Phòng thí nghiệm hiệu ứng ảnh với CSS3 &amp; SVG Filter</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -20,12 +21,12 @@
     </svg>
 
     <main class="lab-wrapper">
-        <section class="khung-anh">
-            <img id="demo-image" class="demo-image fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
+        <section class="khung-anh" aria-label="Khung hiển thị ảnh thử nghiệm">
+            <img id="demo-image" class="demo-image fx-gray" src="images/hoahong.gif" alt="Hoa hồng" decoding="async">
             <p class="art-caption">Special For You</p>
-            <span class="effect-status" id="effect-status">Hiệu ứng: Gray</span>
+            <span class="effect-status" id="effect-status" aria-live="polite">Hiệu ứng: Gray</span>
         </section>
-        <div class="thanh-nut" id="effect-controls">
+        <div class="thanh-nut" id="effect-controls" role="group" aria-label="Chọn hiệu ứng bộ lọc ảnh">
             <button type="button" class="effect-btn is-active" data-effect="gray">Gray</button>
             <button type="button" class="effect-btn" data-effect="xray">Xray</button>
             <button type="button" class="effect-btn" data-effect="invert">Invert</button>
@@ -42,6 +43,6 @@
         </div>
     </main>
 
-    <script src="js/script.js"></script>
+    <script src="js/script.js" defer></script>
 </body>
 </html>
