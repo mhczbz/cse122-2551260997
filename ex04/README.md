@@ -13,8 +13,8 @@ Bài thực hành số 04 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc bài viết ngữ nghĩa (`article`, `h1`, `span`, `h2`, `p`, `strong`, `img`).
-- **CSS3:** Định dạng khung bài viết, phân cấp kiểu chữ tiêu đề chính/phụ, bo góc và căn chỉnh ảnh banner.
+- **HTML5:** Cấu trúc bài viết ngữ nghĩa (`article`, `h1`, `span`, `h2`, `p`, `strong`, `img` với `decoding="async"`), bổ sung `meta description` và `aria-label`.
+- **CSS3:** Định dạng khung bài viết, chữ cái lớn đầu đoạn (`::first-letter`), phân cấp kiểu chữ cân bằng (`text-wrap: balance`), responsive mobile (`@media (max-width: 600px)`) và hỗ trợ in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
