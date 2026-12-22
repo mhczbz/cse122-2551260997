@@ -57,3 +57,17 @@ hr {
   border-top: 1px solid var(--mau-xanh);
   margin: 14px auto;
 }
+
+@media print {
+  body {
+    min-height: auto;
+    display: block;
+    background: #ffffff;
+  }
+
+  .khung-tho {
+    width: 100%;
+    border: none;
+    background: #ffffff;
+  }
+}
