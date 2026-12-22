@@ -11,8 +11,8 @@ Bài thực hành số 01 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Thẻ ngữ nghĩa (`article`, `h1`, `p`, `br`, `hr`).
-- **CSS3:** Định dạng phông chữ, căn lề văn bản, khoảng cách dòng (`line-height`), đổ bóng khung và phân lớp màu sắc theo class (`.kho.xanh`, `.kho.do`).
+- **HTML5:** Thẻ ngữ nghĩa (`article`, `h1`, `p`, `br`, `hr`), `meta description` và `aria-label` hỗ trợ trợ năng.
+- **CSS3:** Định dạng phông chữ, căn lề văn bản, khoảng cách dòng (`line-height`), giới hạn `max-width: 100%` trên màn hình nhỏ, hỗ trợ in ấn (`@media print`) và phân lớp màu sắc theo class (`.kho.xanh`, `.kho.do`).
 
 ## Cấu trúc thư mục
 
