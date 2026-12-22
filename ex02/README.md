@@ -6,9 +6,9 @@ Bài thực hành số 02 học phần **Nền tảng Phát triển Web (CSE122)
 
 Các kỹ thuật áp dụng trong bài:
 
-- Sử dụng thẻ ngữ nghĩa HTML5 (`article`, `h1`, `p`, `img` kèm `width`/`height` chống lệch bố cục CLS).
+- Sử dụng thẻ ngữ nghĩa HTML5 (`article`, `h1`, `p`, `img` kèm `width`/`height` và `decoding="async"` chống lệch bố cục CLS), bổ sung `meta description` và `aria-label`.
 - Quản lý bảng màu và đổ bóng bằng **CSS Custom Properties (`:root` variables)**.
-- Nền chuyển sắc tuyến tính `linear-gradient(160deg, #c9a227, #a8861b)`, đổ bóng khung (`box-shadow`) và chữ (`text-shadow`).
+- Nền chuyển sắc tuyến tính `linear-gradient(160deg, #c9a227, #a8861b)`, đổ bóng khung (`box-shadow`), cân bằng dòng tiêu đề (`text-wrap: balance`) và hỗ trợ in ấn (`@media print`).
 - Bố cục ảnh nổi bên phải văn bản (`float: right`) và tự động chuyển sang 1 cột trên thiết bị di động (`@media (max-width: 600px)`).
 
 ## Cấu trúc thư mục
