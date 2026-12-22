@@ -132,3 +132,31 @@ body {
         font-size: 13px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .demo-image,
+    .effect-btn {
+        transition: none;
+    }
+}
+
+@media print {
+    body {
+        background: #ffffff;
+        color: #111111;
+        display: block;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .khung-anh {
+        background: #ffffff;
+        border: 1px solid #cbd5e1;
+        box-shadow: none;
+        margin: 0 auto;
+    }
+
+    .thanh-nut {
+        display: none;
+    }
+}
