@@ -1,21 +1,3 @@
-:root {
-    --color-page-bg: #fff7ed;
-    --color-card-bg: #ffffff;
-    --color-card-border: #fed7aa;
-    --color-brand: #c2410c;
-    --color-brand-hover: #9a3412;
-    --color-text: #1e293b;
-    --color-label: #334155;
-    --color-muted: #64748b;
-    --color-input-border: #cbd5e1;
-    --color-valid: #16a34a;
-    --color-invalid: #dc2626;
-    --color-invalid-bg: #fef2f2;
-    --color-success-bg: #f0fdf4;
-    --color-success-border: #bbf7d0;
-    --shadow-card: 0 12px 32px rgba(194, 65, 12, 0.08);
-}
-
 * {
     box-sizing: border-box;
     margin: 0;
@@ -24,8 +6,8 @@
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: var(--color-page-bg);
-    color: var(--color-text);
+    background-color: #fff7ed;
+    color: #1e293b;
     min-height: 100vh;
     display: flex;
     justify-content: center;
@@ -39,12 +21,11 @@ body {
 }
 
 .register-form {
-    width: 100%;
-    background-color: var(--color-card-bg);
-    border: 1px solid var(--color-card-border);
+    background-color: #ffffff;
+    border: 1px solid #fed7aa;
     border-radius: 12px;
     padding: 28px 32px;
-    box-shadow: var(--shadow-card);
+    box-shadow: 0 12px 32px rgba(194, 65, 12, 0.08);
 }
 
 .form-header {
@@ -52,13 +33,13 @@ body {
 }
 
 .form-header h1 {
-    color: var(--color-brand);
+    color: #c2410c;
     font-size: 24px;
     margin-bottom: 6px;
 }
 
 .form-header p {
-    color: var(--color-muted);
+    color: #64748b;
     font-size: 14px;
 }
 
@@ -70,35 +51,31 @@ body {
     display: block;
     font-size: 14px;
     font-weight: bold;
-    color: var(--color-label);
+    color: #334155;
     margin-bottom: 6px;
 }
 
 .field-group input {
     width: 100%;
-    font-family: inherit;
     font-size: 15px;
     padding: 11px 14px;
-    border: 1.5px solid var(--color-input-border);
+    border: 1.5px solid #cbd5e1;
     border-radius: 8px;
-    background-color: var(--color-card-bg);
-    color: var(--color-text);
-    transition: border-color 0.15s ease, background-color 0.15s ease;
 }
 
 .field-group input:focus {
     outline: none;
-    border-color: var(--color-brand);
+    border-color: #c2410c;
 }
 
 .field-group input.is-invalid {
-    border: 2px solid var(--color-invalid);
-    background-color: var(--color-invalid-bg);
+    border: 2px solid #dc2626;
+    background-color: #fef2f2;
 }
 
 .field-group input.is-valid {
-    border: 2px solid var(--color-valid);
-    background-color: var(--color-success-bg);
+    border: 2px solid #16a34a;
+    background-color: #f0fdf4;
 }
 
 .feedback-msg {
@@ -108,11 +85,11 @@ body {
 }
 
 .feedback-msg.is-invalid {
-    color: var(--color-invalid);
+    color: #dc2626;
 }
 
 .feedback-msg.is-valid {
-    color: var(--color-valid);
+    color: #16a34a;
 }
 
 .btn-submit {
@@ -122,29 +99,23 @@ body {
     font-size: 15px;
     font-weight: bold;
     color: #ffffff;
-    background-color: var(--color-brand);
+    background-color: #c2410c;
     border: none;
     border-radius: 8px;
     cursor: pointer;
-    transition: background-color 0.15s ease;
 }
 
 .btn-submit:hover {
-    background-color: var(--color-brand-hover);
-}
-
-.btn-submit:focus-visible {
-    outline: 2px solid var(--color-brand);
-    outline-offset: 2px;
+    background-color: #9a3412;
 }
 
 .submit-success {
     margin-top: 16px;
     padding: 12px 14px;
     border-radius: 8px;
-    background-color: var(--color-success-bg);
-    border: 1px solid var(--color-success-border);
-    color: var(--color-valid);
+    background-color: #f0fdf4;
+    border: 1px solid #bbf7d0;
+    color: #16a34a;
     font-size: 14px;
     font-weight: bold;
     text-align: center;
@@ -153,29 +124,5 @@ body {
 @media (max-width: 480px) {
     .register-form {
         padding: 22px 18px;
-    }
-
-    .form-header h1 {
-        font-size: 21px;
-    }
-}
-
-@media (prefers-color-scheme: dark) {
-    :root {
-        --color-page-bg: #0f172a;
-        --color-card-bg: #1e293b;
-        --color-card-border: #334155;
-        --color-brand: #fb923c;
-        --color-brand-hover: #f97316;
-        --color-text: #f1f5f9;
-        --color-label: #e2e8f0;
-        --color-muted: #94a3b8;
-        --color-input-border: #475569;
-        --color-valid: #4ade80;
-        --color-invalid: #f87171;
-        --color-invalid-bg: rgba(248, 113, 113, 0.12);
-        --color-success-bg: rgba(74, 222, 128, 0.12);
-        --color-success-border: rgba(74, 222, 128, 0.35);
-        --shadow-card: 0 12px 32px rgba(0, 0, 0, 0.45);
     }
 }
