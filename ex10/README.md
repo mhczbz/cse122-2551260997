@@ -11,8 +11,8 @@ Bài thực hành số 10 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Thẻ ngữ nghĩa và điều khiển biểu mẫu (`main`, `header`, `form`, `label`, `input`, `select`, `textarea`, `button`).
-- **CSS3:** Căn giữa khung biểu mẫu bằng Flexbox, chia hàng 2 cột bằng CSS Grid (`grid-template-columns: 1fr 1fr`), hiệu ứng `:focus` trên ô nhập liệu và định dạng nút bấm.
+- **HTML5:** Thẻ ngữ nghĩa và điều khiển biểu mẫu (`main`, `header`, `form`, `label`, `input` kèm `autocomplete`, `select`, `textarea`, `button`), bổ sung `meta description` và `aria-required`.
+- **CSS3:** Căn giữa khung biểu mẫu bằng Flexbox, chia hàng 2 cột bằng CSS Grid, `resize: vertical` cho `textarea`, viền `:focus-visible`, hỗ trợ `prefers-reduced-motion` và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
