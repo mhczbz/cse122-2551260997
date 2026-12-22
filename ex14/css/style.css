@@ -105,3 +105,28 @@ body {
         padding: 16px;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .wonder-card {
+        transition: none;
+    }
+
+    .wonder-card:hover {
+        transform: none;
+    }
+}
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .page-container {
+        box-shadow: none;
+    }
+
+    .wonder-card {
+        break-inside: avoid;
+    }
+}
