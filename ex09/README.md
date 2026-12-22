@@ -11,8 +11,8 @@ Bài thực hành số 09 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Thẻ ngữ nghĩa (`article`, `aside`, `section`, `h1`, `h3`, `ul`, `li`, `a`).
-- **CSS3:** Bố cục 2 cột (Flexbox / CSS Grid), tạo avatar hình tròn, thiết kế huy hiệu kỹ năng dạng chip (`.chip`) và đổ bóng thẻ CV.
+- **HTML5:** Thẻ ngữ nghĩa (`article`, `aside`, `section`, `footer`, `nav`, `h1`, `h2`, `ul`, `li`, `a`), bổ sung `meta description` và `aria-label` cho các vùng nội dung.
+- **CSS3:** Bố cục 2 cột responsive (CSS Grid), hỗ trợ Dark Mode (`prefers-color-scheme: dark`), viền `:focus-visible`, huy hiệu kỹ năng dạng chip (`.chip`) và định dạng in CV (`@media print`).
 
 ## Cấu trúc thư mục
 
