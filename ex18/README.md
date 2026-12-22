@@ -10,13 +10,13 @@ Bài thực hành số 18 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc ngữ nghĩa (`header`, `main`, `article`, `figure`, `figcaption`, `aside`, `ul`, `li`), tối ưu `loading="lazy" decoding="async"`.
+- **HTML5:** Cấu trúc ngữ nghĩa (`header`, `main`, `article`, `figure`, `figcaption`, `aside` kèm `aria-label`, `ul`, `li`), bổ sung `meta description` và `loading="lazy" decoding="async"`.
 - **CSS3:**
-  - Tiêu đề 2 dòng với `h1` (`30px`, `#e65100`) và `h1 span` (`display: block; font-size: 0.6em; font-weight: 400`).
+  - Tiêu đề 2 dòng cân bằng (`text-wrap: balance`) với `h1` (`30px`, `#e65100`) và `h1 span`.
   - Bố cục bài viết 2 cột bằng CSS Grid (`grid-template-columns: 2fr 1fr; gap: 24px`) trên `.cot-bai`.
-  - Hiệu ứng **Drop Cap** đoạn đầu tiên `.cot-bai p:first-of-type::first-letter` (`3rem`, `#e65100`).
-  - Hộp `<aside>` viền `2px solid #2e7d32`, nền `#f4fbf4`, chia danh sách `<ul>` thành 2 cột bằng `columns: 2`.
-  - Hỗ trợ giao diện Responsive (`768px` / `640px`), `@media print` và chế độ tối `@media (prefers-color-scheme: dark)`.
+  - Hiệu ứng **Drop Cap** đoạn đầu tiên `.cot-bai p:first-of-type::first-letter` (`48px`, `#e65100`).
+  - Hộp `<aside>` viền `2px solid #2e7d32`, nền `#f4fbf4`, chia danh sách `<ul>` thành 2 cột bằng `columns: 2` kèm `break-inside: avoid` chống tách mục.
+  - Hỗ trợ giao diện Responsive (`@media (max-width: 768px)`) và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
