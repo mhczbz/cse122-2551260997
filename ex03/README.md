@@ -13,11 +13,11 @@ Bài thực hành số 03 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Thẻ ngữ nghĩa (`article`, `h1`, `p`, `img` khai báo rõ `width`/`height` chống lệch bố cục CLS).
+- **HTML5:** Thẻ ngữ nghĩa (`article`, `h1`, `p`, `img` khai báo rõ `width`/`height` và `decoding="async"` chống lệch bố cục CLS), bổ sung `meta description` và `aria-label`.
 - **CSS3:**
   - Biến CSS (`:root` Custom Properties) quản lý bảng màu biển – trời (`#0b3d5c`, `#7ec8e3`, `#0a5c8a`).
-  - Hiệu ứng nền chuyển sắc `linear-gradient`, đổ bóng `box-shadow`, pseudo-element `::first-letter` tạo Drop Cap.
-  - Thiết kế đáp ứng (**Responsive Design**) với `@media (max-width: 600px)` tự động xếp ảnh full-width trên màn hình nhỏ.
+  - Hiệu ứng nền chuyển sắc `linear-gradient`, đổ bóng `box-shadow`, `text-wrap: balance` và pseudo-element `::first-letter` tạo Drop Cap.
+  - Thiết kế đáp ứng (**Responsive Design**) với `@media (max-width: 600px)` và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
