@@ -13,8 +13,8 @@ Bài thực hành số 11 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Minh họa cặp thẻ ngữ nghĩa `<figure>` và `<figcaption>` kết hợp `main`, `header`, `img`.
-- **CSS3:** Lưới ảnh 3 cột bằng CSS Grid (`grid-template-columns: repeat(3, 1fr)`), đồng bộ khung ảnh với `object-fit: cover` và bo góc thẻ ảnh.
+- **HTML5:** Minh họa cặp thẻ ngữ nghĩa `<figure>` và `<figcaption>` kết hợp `main`, `header`, `img` (`loading="lazy" decoding="async"`) và `meta description`.
+- **CSS3:** Lưới ảnh 3 cột responsive bằng CSS Grid (`repeat(3, 1fr)`), đồng bộ khung ảnh với `object-fit: cover`, hỗ trợ `prefers-reduced-motion` và định dạng in ấn (`@media print`).
 
 ## Cấu trúc thư mục
 
