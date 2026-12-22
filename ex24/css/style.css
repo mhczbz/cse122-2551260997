@@ -161,3 +161,19 @@ body {
         transform: none;
     }
 }
+
+@media print {
+    body {
+        background: #ffffff;
+        display: block;
+        min-height: auto;
+        padding: 0;
+    }
+
+    .plan,
+    .plan.hot {
+        box-shadow: none;
+        transform: none;
+        break-inside: avoid;
+    }
+}
