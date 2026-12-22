@@ -68,8 +68,13 @@ html {
 }
 
 @media print {
-    .navbar-toggler {
+    .navbar-toggler,
+    .btn {
         display: none;
+    }
+
+    body {
+        background: #ffffff !important;
     }
 
     .card {
