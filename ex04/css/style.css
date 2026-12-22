@@ -78,3 +78,17 @@ p::first-letter {
         max-height: 200px;
     }
 }
+
+@media print {
+    body {
+        padding: 0;
+    }
+
+    .tieu-de-phu {
+        background-color: transparent;
+        color: #1565C0;
+        border-bottom: 1px solid #1565C0;
+        padding-left: 0;
+        padding-right: 0;
+    }
+}
