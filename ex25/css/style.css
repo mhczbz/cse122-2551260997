@@ -6,6 +6,11 @@ html {
     scroll-behavior: smooth;
 }
 
+#diem-den,
+#lien-he {
+    scroll-margin-top: 16px;
+}
+
 .card-img-top {
     height: var(--card-img-height);
     object-fit: cover;
@@ -51,7 +56,9 @@ html {
         scroll-behavior: auto;
     }
 
-    .card {
+    .card,
+    .navbar .nav-link,
+    .btn {
         transition: none;
     }
 
