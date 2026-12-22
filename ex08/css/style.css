@@ -200,3 +200,29 @@ h2 {
         justify-self: start;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+        scroll-behavior: auto;
+    }
+}
+
+@media print {
+    body {
+        background: #ffffff;
+        padding: 0;
+    }
+
+    .page {
+        box-shadow: none;
+    }
+
+    .sidebar,
+    .back-to-top {
+        display: none;
+    }
+
+    .layout {
+        grid-template-columns: 1fr;
+    }
+}
