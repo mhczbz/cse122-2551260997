@@ -10,8 +10,8 @@ Bài thực hành số 17 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Biểu mẫu ngữ nghĩa (`main`, `form[novalidate]`, `header`, `label`, `input`, `aria-describedby`, `aria-live`, `<script defer>`).
-- **CSS3:** Biến CSS (`:root`), tông nền kem cam `#fff7ed`, viền thẻ `#fed7aa`, trạng thái hợp lệ (`#16a34a` trên nền `#f0fdf4`) / lỗi (`#dc2626` trên nền `#fef2f2`), chế độ tối `prefers-color-scheme: dark` và responsive cho màn hình nhỏ.
+- **HTML5:** Biểu mẫu ngữ nghĩa (`main`, `form[novalidate]`, `header`, `label`, `input` kèm `autocomplete`, `aria-describedby`, `aria-live`, `meta description`, `<script defer>`).
+- **CSS3:** Tông nền kem cam `#fff7ed`, viền thẻ `#fed7aa`, trạng thái hợp lệ/lỗi trực quan, hiệu ứng `:focus` / `:focus-visible`, hỗ trợ `prefers-reduced-motion`, responsive màn hình nhỏ và định dạng in ấn (`@media print`).
 - **JavaScript (ES6+):**
   - Tổ chức cấu hình trường bằng mảng đối tượng kết hợp `forEach`, `map`, `every` gọn gàng.
   - Kiểm tra Họ và tên tối thiểu 2 ký tự.
