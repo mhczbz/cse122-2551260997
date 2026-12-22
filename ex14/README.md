@@ -10,8 +10,8 @@ Bài thực hành số 14 học phần **Nền tảng Phát triển Web (CSE122)
 
 ## Công nghệ sử dụng
 
-- **HTML5:** Cấu trúc trang ngữ nghĩa (`header` cấp trang tách ngoài `main`, `section`, `article`, nội dung dự phòng `<noscript>`, `<script defer>`).
-- **CSS3:** Biến CSS (`:root`), chế độ tối `prefers-color-scheme: dark`, lưới CSS Grid 3 cột (`repeat(3, 1fr)`), viền nhấn dưới chân ảnh `3px solid #2e7d32`, `object-fit: cover` và responsive `768px` / `480px`.
+- **HTML5:** Cấu trúc trang ngữ nghĩa (`header` cấp trang tách ngoài `main`, `section` kèm `aria-label`, `article`, `meta description`, `<script defer>`).
+- **CSS3:** Lưới CSS Grid 3 cột (`repeat(3, 1fr)`), viền nhấn dưới chân ảnh `3px solid #2e7d32`, `object-fit: cover`, `text-wrap: balance`, responsive `768px` / `480px`, hỗ trợ `prefers-reduced-motion` và định dạng in ấn (`@media print`).
 - **JavaScript (ES6+):** Tổ chức dữ liệu bằng mảng đối tượng (`wonders`), tách hàm `createWonderCard(item)` tái sử dụng và kết xuất DOM an toàn qua `DocumentFragment`.
 
 ## Cấu trúc thư mục
