@@ -228,3 +228,9 @@ h2 {
         grid-template-columns: 1fr;
     }
 }
+
+
+::selection {
+    background-color: #1668c1;
+    color: #ffffff;
+}
