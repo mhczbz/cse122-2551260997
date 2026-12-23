@@ -160,3 +160,9 @@ body {
         display: none;
     }
 }
+
+
+::selection {
+    background-color: #facc15;
+    color: #0d1114;
+}
