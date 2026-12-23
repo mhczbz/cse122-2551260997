@@ -82,3 +82,9 @@ html {
         break-inside: avoid;
     }
 }
+
+
+::selection {
+    background-color: #0d6efd;
+    color: #ffffff;
+}
