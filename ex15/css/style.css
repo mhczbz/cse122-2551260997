@@ -151,3 +151,9 @@ body {
     margin: 0 auto;
   }
 }
+
+
+::selection {
+    background-color: #4ade80;
+    color: #022c22;
+}
