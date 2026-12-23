@@ -116,3 +116,9 @@ body {
         break-inside: avoid;
     }
 }
+
+
+::selection {
+    background-color: #0f172a;
+    color: #ffffff;
+}
