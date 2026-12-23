@@ -228,3 +228,9 @@ textarea {
         display: none;
     }
 }
+
+
+::selection {
+    background-color: #0f766e;
+    color: #ffffff;
+}
