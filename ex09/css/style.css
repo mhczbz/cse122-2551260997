@@ -232,3 +232,9 @@ body {
         color: #111111;
     }
 }
+
+
+::selection {
+    background-color: #1565c0;
+    color: #ffffff;
+}
