@@ -153,3 +153,9 @@ li {
         border-bottom: 2px solid #c8102e;
     }
 }
+
+
+::selection {
+    background-color: #c8102e;
+    color: #ffffff;
+}
