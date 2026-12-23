@@ -211,3 +211,9 @@ body {
         display: none;
     }
 }
+
+
+::selection {
+    background-color: #1565c0;
+    color: #ffffff;
+}
