@@ -72,3 +72,9 @@ hr {
     background: #ffffff;
   }
 }
+
+
+::selection {
+    background-color: #ffd9e6;
+    color: #d40000;
+}
