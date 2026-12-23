@@ -137,3 +137,9 @@ tbody tr:hover {
         border-bottom: 2px solid #222222;
     }
 }
+
+
+::selection {
+    background-color: #e65100;
+    color: #ffffff;
+}
