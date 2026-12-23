@@ -126,3 +126,9 @@ aside li {
         break-inside: avoid;
     }
 }
+
+
+::selection {
+    background-color: #e65100;
+    color: #ffffff;
+}
