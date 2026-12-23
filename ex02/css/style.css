@@ -102,3 +102,9 @@ body {
     text-shadow: none;
   }
 }
+
+
+::selection {
+    background-color: #ffffff;
+    color: #a8861b;
+}
