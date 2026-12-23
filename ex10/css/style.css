@@ -151,7 +151,12 @@ textarea {
     border: none;
     border-radius: 6px;
     cursor: pointer;
+    user-select: none;
     transition: background-color 0.15s ease, transform 0.1s ease;
+}
+
+.btn:active {
+    transform: translateY(1px);
 }
 
 .btn:focus-visible {
