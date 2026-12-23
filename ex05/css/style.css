@@ -116,3 +116,9 @@ h1 {
         padding-left: 0;
     }
 }
+
+
+::selection {
+    background-color: #ffc0cb;
+    color: #222222;
+}
