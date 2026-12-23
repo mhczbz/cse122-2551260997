@@ -157,3 +157,9 @@ body {
         display: none;
     }
 }
+
+
+::selection {
+    background-color: #c2410c;
+    color: #ffffff;
+}
