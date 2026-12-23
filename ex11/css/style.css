@@ -116,3 +116,9 @@ figcaption {
         break-inside: avoid;
     }
 }
+
+
+::selection {
+    background-color: #38bdf8;
+    color: #0f172a;
+}
