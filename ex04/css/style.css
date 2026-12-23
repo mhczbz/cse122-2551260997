@@ -93,3 +93,9 @@ p::first-letter {
         padding-right: 0;
     }
 }
+
+
+::selection {
+    background-color: #1565c0;
+    color: #ffffff;
+}
