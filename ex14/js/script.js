@@ -46,7 +46,7 @@ function renderWonders() {
     const item = wonders[i];
     html += `
             <article class="wonder-card">
-                <img src="${item.image}" alt="${item.name}">
+                <img src="${item.image}" alt="${item.name}" loading="lazy" decoding="async">
                 <div class="wonder-body">
                     <h2>${item.id}. ${item.name}</h2>
                     <p>${item.description}</p>
