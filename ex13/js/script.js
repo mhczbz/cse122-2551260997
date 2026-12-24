@@ -12,8 +12,13 @@ function setDigits(tensId, onesId, value) {
   const tens = Math.floor(value / 10);
   const ones = value % 10;
 
-  document.getElementById(tensId).src = "images/0" + tens + ".gif";
-  document.getElementById(onesId).src = "images/0" + ones + ".gif";
+  const tensEl = document.getElementById(tensId);
+  const onesEl = document.getElementById(onesId);
+
+  tensEl.src = "images/0" + tens + ".gif";
+  tensEl.alt = String(tens);
+  onesEl.src = "images/0" + ones + ".gif";
+  onesEl.alt = String(ones);
 }
 
 function updateClock() {
