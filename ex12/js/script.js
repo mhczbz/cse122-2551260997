@@ -27,6 +27,12 @@ function updateGreeting() {
 }
 
 function renderCalendar(day, month, year) {
+    if (Number.isNaN(day) || Number.isNaN(month) || Number.isNaN(year)) {
+        dateError.textContent = "Vui lòng nhập đầy đủ Ngày, Tháng và Năm hợp lệ!";
+        dateError.hidden = false;
+        return;
+    }
+
     const date = new Date(year, month - 1, day);
     const isValidDate =
         !Number.isNaN(date.getTime()) &&
