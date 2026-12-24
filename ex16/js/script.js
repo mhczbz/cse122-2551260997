@@ -54,6 +54,7 @@ function renderTasks() {
         deleteBtn.type = "button";
         deleteBtn.className = "btn-delete";
         deleteBtn.textContent = "Xoá";
+        deleteBtn.setAttribute("aria-label", "Xoá việc: " + task.title);
         deleteBtn.addEventListener("click", function () {
             deleteTask(task.id);
         });
