@@ -81,6 +81,7 @@ body {
 .portal-main {
     grid-area: main;
     padding: 24px 28px;
+    overflow-wrap: break-word;
 }
 
 .portal-main h2 {
@@ -113,6 +114,11 @@ body {
     padding: 20px 22px;
     line-height: 1.8;
     font-size: 15px;
+    transition: border-color 0.2s ease;
+}
+
+.sample-box:hover {
+    border-color: #c62828;
 }
 
 .sample-center {
