@@ -11,11 +11,9 @@ function applyEffect(effectName, labelText) {
 
     // Cập nhật trạng thái active cho nút tương ứng
     buttons.forEach(function (btn) {
-        if (btn.dataset.effect === effectName) {
-            btn.classList.add("is-active");
-        } else {
-            btn.classList.remove("is-active");
-        }
+        const isCurrent = btn.dataset.effect === effectName;
+        btn.classList.toggle("is-active", isCurrent);
+        btn.setAttribute("aria-pressed", String(isCurrent));
     });
 }
 
