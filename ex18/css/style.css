@@ -64,6 +64,7 @@ h1 span {
     height: auto;
     display: block;
     border-radius: 8px;
+    box-shadow: 0 6px 16px rgba(28, 25, 23, 0.12);
 }
 
 .media-caption {
