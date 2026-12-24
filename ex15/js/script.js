@@ -88,3 +88,27 @@ buttons.forEach(function (btn) {
     }
   });
 });
+
+document.addEventListener("keydown", function (event) {
+  const key = event.key;
+  if (/^[0-9.()%]$/.test(key)) {
+    appendValue(key);
+  } else if (key === "+") {
+    appendValue("+");
+  } else if (key === "-") {
+    appendValue("−");
+  } else if (key === "*") {
+    appendValue("×");
+  } else if (key === "/") {
+    event.preventDefault();
+    appendValue("÷");
+  } else if (key === "Enter" || key === "=") {
+    event.preventDefault();
+    calculateResult();
+  } else if (key === "Escape") {
+    clearAll();
+  } else if (key === "Backspace") {
+    expression = expression.slice(0, -1);
+    updateScreen();
+  }
+});
