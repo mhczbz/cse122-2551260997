@@ -13,6 +13,7 @@ const submitSuccess = document.getElementById("submit-success");
 function showError(input, feedback, message) {
     input.classList.remove("is-valid");
     input.classList.add("is-invalid");
+    input.setAttribute("aria-invalid", "true");
     feedback.classList.remove("is-valid");
     feedback.classList.add("is-invalid");
     feedback.textContent = "✗ " + message;
@@ -22,6 +23,7 @@ function showError(input, feedback, message) {
 function showSuccess(input, feedback) {
     input.classList.remove("is-invalid");
     input.classList.add("is-valid");
+    input.setAttribute("aria-invalid", "false");
     feedback.classList.remove("is-invalid");
     feedback.classList.add("is-valid");
     feedback.textContent = "✓ Hợp lệ";
