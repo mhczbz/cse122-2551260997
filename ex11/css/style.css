@@ -71,6 +71,8 @@ figure img {
 figcaption {
     padding: 12px 14px;
     font-size: 14px;
+    font-weight: 500;
+    border-top: 1px solid rgba(148, 163, 184, 0.12);
 }
 
 @media (max-width: 768px) {
