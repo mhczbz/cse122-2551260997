@@ -81,6 +81,11 @@ td:first-child {
     font-variant-numeric: tabular-nums;
 }
 
+tbody td:first-child {
+    font-weight: bold;
+    color: var(--color-primary);
+}
+
 tbody tr {
     transition: background-color 0.15s ease;
 }
