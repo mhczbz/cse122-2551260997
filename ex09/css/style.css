@@ -171,6 +171,11 @@ body {
     font-weight: bold;
     padding: 6px 14px;
     border-radius: 999px;
+    transition: transform 0.15s ease;
+}
+
+.chip:hover {
+    transform: translateY(-1px);
 }
 
 .social-links {
