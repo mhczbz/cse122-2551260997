@@ -74,6 +74,11 @@ h1 {
     list-style-type: circle;
 }
 
+.list-square li,
+.list-circle li {
+    margin-bottom: 4px;
+}
+
 .page-footer {
     margin-top: 22px;
 }
