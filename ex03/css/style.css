@@ -60,6 +60,7 @@ body {
     display: block;
     margin: 4px 0 12px 20px;
     border-radius: 8px;
+    box-shadow: 0 4px 14px rgba(11, 61, 92, 0.18);
 }
 
 p.than-bai {
