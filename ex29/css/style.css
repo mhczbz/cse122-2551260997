@@ -1,0 +1,19 @@
+.table td:nth-child(1),
+.table td:nth-child(2),
+.table td:nth-child(5) {
+    font-variant-numeric: tabular-nums;
+}
+
+@media print {
+    body {
+        background: #ffffff !important;
+    }
+
+    .card {
+        box-shadow: none !important;
+    }
+
+    nav {
+        display: none;
+    }
+}
