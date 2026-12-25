@@ -33,3 +33,8 @@ Mở trực tiếp `ex29/index.html` trên trình duyệt (cần kết nối Int
 - Bảng dữ liệu căn thẳng số liệu bằng ont-variant-numeric: tabular-nums.
 - Thanh phân trang tương tác đồng bộ ctive, ria-current="page", ria-disabled và 	abindex.
 - Hỗ trợ cuộn ngang trên di động với .table-responsive và ẩn thanh phân trang khi in.
+
+## Khả năng truy cập
+
+- Bổ sung <caption class="visually-hidden"> mô tả bảng cho trình đọc màn hình.
+- Đồng bộ 	abindex và ria-disabled cho nút Trước / Sau khi ở trang đầu hoặc cuối.
