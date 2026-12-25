@@ -28,3 +28,10 @@ ex26/
 ## Hướng dẫn chạy
 
 Mở trực tiếp `ex26/index.html` trên trình duyệt (cần kết nối Internet để tải CDN Bootstrap 6), hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
+
+
+## Tính năng nổi bật
+
+- Xác thực biểu mẫu HTML5 kết hợp data-bs-validate của Bootstrap 6.
+- Hiển thị tóm tắt thông tin đăng ký (họ tên, mã SV, lớp, email, kỹ năng) trong vùng ria-live="polite".
+- Hỗ trợ trạng thái ocus-visible, bố cục di động và kiểu in ấn (@media print).
