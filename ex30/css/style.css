@@ -75,3 +75,10 @@ main .card:hover {
 main .card {
     border-radius: 0.75rem;
 }
+
+@media (max-width: 576px) {
+    .list-group-item {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+}
