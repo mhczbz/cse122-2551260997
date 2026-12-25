@@ -28,3 +28,12 @@
 .table th:nth-child(5) {
     text-align: right;
 }
+
+.table tbody tr {
+    transition: background-color 0.15s ease;
+}
+
+.table .badge {
+    min-width: 4.25rem;
+    text-align: center;
+}
