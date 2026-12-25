@@ -62,3 +62,7 @@ main .card:hover {
         transform: none;
     }
 }
+
+.sidebar h5 {
+    letter-spacing: 0.02em;
+}
