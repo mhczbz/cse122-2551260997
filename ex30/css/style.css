@@ -82,3 +82,7 @@ main .card {
         gap: 0.5rem;
     }
 }
+
+.list-group-item {
+    transition: background-color 0.15s ease;
+}
