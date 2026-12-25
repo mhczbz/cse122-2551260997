@@ -72,3 +72,7 @@
 .table-responsive {
     border-radius: 0.5rem;
 }
+
+.pagination .page-item.disabled .page-link {
+    cursor: not-allowed;
+}
