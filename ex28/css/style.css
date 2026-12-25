@@ -42,3 +42,7 @@
         display: none;
     }
 }
+
+.tab-content {
+    line-height: 1.65;
+}
