@@ -1,59 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="vi">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Bảng giá khoá học chuyên nghiệp 3 gói Starter, Pro và Team với CSS Grid và hiệu ứng tương tác.">
-    <meta name="author" content="Nguyễn Mạnh Cường">
-    <meta name="theme-color" content="#4f46e5">
-    <title>Bài 24: Bảng giá khoá học (Pricing Table)</title>
-    <link rel="stylesheet" href="css/style.css">
-</head>
-<body>
-    <div class="pricing-wrapper">
-        <header class="pricing-header">
-            <h1>Bảng giá khoá học</h1>
-            <p>Chọn gói phù hợp — hiệu ứng chuyển động và làm nổi bật gói phổ biến.</p>
-        </header>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bài 24: Bảng giá khoá học</title>
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="khung">
+      <header class="tieu-de">
+        <h1>Bảng giá khoá học</h1>
+        <p>
+          Chọn gói phù hợp — hiệu ứng chuyển động và làm nổi bật gói phổ biến.
+        </p>
+      </header>
 
-        <main class="pricing-grid" aria-label="Bảng giá các gói khoá học">
-            <article class="plan" aria-label="Gói Starter">
-                <span class="plan-badge">Cơ bản</span>
-                <h2>Starter</h2>
-                <p class="plan-price"><strong>0</strong> <span>đ</span></p>
-                <ul class="plan-features">
-                    <li>12 bài HTML/CSS</li>
-                    <li>Video hướng dẫn</li>
-                    <li>Hỗ trợ qua email</li>
-                </ul>
-                <a href="#starter" class="plan-btn">Bắt đầu</a>
-            </article>
+      <main class="bang-gia">
+        <div class="goi">
+          <span class="nhan">Cơ bản</span>
+          <h2>Starter</h2>
+          <p class="gia"><strong>0</strong> <span>đ</span></p>
+          <ul class="tinh-nang">
+            <li>12 bài HTML/CSS</li>
+            <li>Video hướng dẫn</li>
+            <li>Hỗ trợ qua email</li>
+          </ul>
+          <a href="#" class="nut">Bắt đầu</a>
+        </div>
 
-            <article class="plan hot" aria-label="Gói Pro - Phổ biến nhất">
-                <span class="plan-badge">Phổ biến nhất</span>
-                <h2>Pro</h2>
-                <p class="plan-price"><strong>499</strong> <span>k/tháng</span></p>
-                <ul class="plan-features">
-                    <li>30 bài HTML/CSS/JS</li>
-                    <li>Bootstrap 6</li>
-                    <li>Chấm bài + phản hồi</li>
-                    <li>Hỗ trợ 1-1</li>
-                </ul>
-                <a href="#pro" class="plan-btn plan-btn-primary">Đăng ký ngay</a>
-            </article>
+        <div class="goi noi-bat">
+          <span class="nhan">Phổ biến nhất</span>
+          <h2>Pro</h2>
+          <p class="gia"><strong>499</strong> <span>k/tháng</span></p>
+          <ul class="tinh-nang">
+            <li>30 bài HTML/CSS/JS</li>
+            <li>Bootstrap 6</li>
+            <li>Chấm bài + phản hồi</li>
+            <li>Hỗ trợ 1-1</li>
+          </ul>
+          <a href="#" class="nut nut-chinh">Đăng ký ngay</a>
+        </div>
 
-            <article class="plan" aria-label="Gói Team">
-                <span class="plan-badge">Nâng cao</span>
-                <h2>Team</h2>
-                <p class="plan-price"><strong>1.2</strong> <span>tr/tháng</span></p>
-                <ul class="plan-features">
-                    <li>Mọi quyền lợi gói Pro</li>
-                    <li>Dự án nhóm</li>
-                    <li>Mentor riêng</li>
-                </ul>
-                <a href="#team" class="plan-btn">Liên hệ</a>
-            </article>
-        </main>
+        <div class="goi">
+          <span class="nhan">Nâng cao</span>
+          <h2>Team</h2>
+          <p class="gia"><strong>1.2</strong> <span>tr/tháng</span></p>
+          <ul class="tinh-nang">
+            <li>Mọi quyền lợi gói Chuyên nghiệp</li>
+            <li>Dự án nhóm</li>
+            <li>Mentor riêng</li>
+          </ul>
+          <a href="#" class="nut">Liên hệ</a>
+        </div>
+      </main>
     </div>
-</body>
+  </body>
 </html>
