@@ -68,3 +68,7 @@
         transition: none;
     }
 }
+
+.table-responsive {
+    border-radius: 0.5rem;
+}
