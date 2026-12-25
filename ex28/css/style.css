@@ -5,6 +5,7 @@
 .carousel-item img {
     height: 360px;
     object-fit: cover;
+    user-select: none;
 }
 
 @media (max-width: 576px) {
