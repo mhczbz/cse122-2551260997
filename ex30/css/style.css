@@ -94,3 +94,7 @@ main .card {
 .kpi-value {
     letter-spacing: -0.02em;
 }
+
+.list-group-item:hover {
+    background-color: rgba(13, 110, 253, 0.03);
+}
