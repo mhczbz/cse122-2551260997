@@ -96,3 +96,8 @@
 .dialog-body {
     line-height: 1.65;
 }
+
+.card-body {
+    display: flex;
+    flex-direction: column;
+}
