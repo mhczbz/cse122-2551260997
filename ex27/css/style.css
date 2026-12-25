@@ -92,3 +92,7 @@
 .dialog {
     max-width: 540px;
 }
+
+.dialog-body {
+    line-height: 1.65;
+}
