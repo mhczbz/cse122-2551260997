@@ -92,3 +92,7 @@
         display: none;
     }
 }
+
+.tab-content {
+    min-height: 5.25rem;
+}
