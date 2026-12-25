@@ -74,3 +74,7 @@
 .dialog::backdrop {
     backdrop-filter: blur(2px);
 }
+
+.card-text {
+    line-height: 1.55;
+}
