@@ -76,3 +76,8 @@
 .pagination .page-item.disabled .page-link {
     cursor: not-allowed;
 }
+
+.table th,
+.table td {
+    vertical-align: middle;
+}
