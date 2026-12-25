@@ -28,3 +28,10 @@ ex28/
 ## Hướng dẫn chạy
 
 Mở trực tiếp `ex28/index.html` trên trình duyệt (cần kết nối Internet để tải CDN Bootstrap 6), hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
+
+
+## Tính năng nổi bật
+
+- Carousel tự động chuyển ảnh kèm chú thích nền mờ (ackdrop-filter) và nhãn ARIA tiếng Việt.
+- Chuyển đổi nội dung mượt mà giữa 3 tab **Giới thiệu**, **Lịch trình**, **Chi phí**.
+- Tự động điều chỉnh chiều cao ảnh và đệm chú thích trên màn hình di động (<= 576px).
