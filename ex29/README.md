@@ -26,3 +26,10 @@ ex29/
 ## Hướng dẫn chạy
 
 Mở trực tiếp `ex29/index.html` trên trình duyệt (cần kết nối Internet để tải CDN Bootstrap 6), hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
+
+
+## Tính năng nổi bật
+
+- Bảng dữ liệu căn thẳng số liệu bằng ont-variant-numeric: tabular-nums.
+- Thanh phân trang tương tác đồng bộ ctive, ria-current="page", ria-disabled và 	abindex.
+- Hỗ trợ cuộn ngang trên di động với .table-responsive và ẩn thanh phân trang khi in.
