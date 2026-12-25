@@ -121,8 +121,14 @@
                 }
             });
 
-            prevItem.classList.toggle("disabled", currentPage === 1);
-            nextItem.classList.toggle("disabled", currentPage === pageItems.length);
+            const isFirst = currentPage === 1;
+            const isLast = currentPage === pageItems.length;
+            prevItem.classList.toggle("disabled", isFirst);
+            nextItem.classList.toggle("disabled", isLast);
+            prevItem.querySelector("a").setAttribute("aria-disabled", String(isFirst));
+            prevItem.querySelector("a").tabIndex = isFirst ? -1 : 0;
+            nextItem.querySelector("a").setAttribute("aria-disabled", String(isLast));
+            nextItem.querySelector("a").tabIndex = isLast ? -1 : 0;
         }
 
         pagination.addEventListener("click", (event) => {
