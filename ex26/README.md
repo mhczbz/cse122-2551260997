@@ -35,3 +35,8 @@ Mở trực tiếp `ex26/index.html` trên trình duyệt (cần kết nối Int
 - Xác thực biểu mẫu HTML5 kết hợp data-bs-validate của Bootstrap 6.
 - Hiển thị tóm tắt thông tin đăng ký (họ tên, mã SV, lớp, email, kỹ năng) trong vùng ria-live="polite".
 - Hỗ trợ trạng thái ocus-visible, bố cục di động và kiểu in ấn (@media print).
+
+## Khả năng truy cập
+
+- Tự động chuyển tiêu điểm (ocus()) sang thông báo kết quả sau khi đăng ký thành công.
+- Hỗ trợ điều hướng bàn phím đầy đủ với vòng viền ocus-visible.
