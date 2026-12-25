@@ -82,3 +82,9 @@
 .accordion-icon {
     flex-shrink: 0;
 }
+
+@media print {
+    .card button {
+        display: none;
+    }
+}
