@@ -11,11 +11,12 @@ form.addEventListener("submit", function (event) {
 
     const hoTen = document.getElementById("hoTen").value.trim();
     const maSv = document.getElementById("maSv").value.trim();
+    const email = document.getElementById("email").value.trim();
     const lop = document.getElementById("lop").value;
     const kyNangEl = form.querySelector('input[name="kn"]:checked');
     const kyNang = kyNangEl ? kyNangEl.value : "";
 
-    ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+    ketQua.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}, ${email}) | Kỹ năng: ${kyNang}`;
     ketQua.classList.remove("d-none");
 });
 
