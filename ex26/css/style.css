@@ -60,3 +60,9 @@
 .club-card .check {
     cursor: pointer;
 }
+
+@media print {
+    .club-card button {
+        display: none;
+    }
+}
