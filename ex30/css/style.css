@@ -90,3 +90,7 @@ main .card {
 .progress-bar {
     border-radius: 999px;
 }
+
+.kpi-value {
+    letter-spacing: -0.02em;
+}
