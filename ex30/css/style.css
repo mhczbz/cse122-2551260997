@@ -71,3 +71,7 @@ main .card:hover {
     outline: 2px solid #ffffff;
     outline-offset: 2px;
 }
+
+main .card {
+    border-radius: 0.75rem;
+}
