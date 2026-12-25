@@ -70,3 +70,7 @@
 .accordion-body {
     line-height: 1.6;
 }
+
+.dialog::backdrop {
+    backdrop-filter: blur(2px);
+}
