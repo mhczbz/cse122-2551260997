@@ -98,3 +98,9 @@ main .card {
 .list-group-item:hover {
     background-color: rgba(13, 110, 253, 0.03);
 }
+
+@media print {
+    main button {
+        display: none;
+    }
+}
