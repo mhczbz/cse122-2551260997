@@ -26,3 +26,10 @@ ex30/
 ## Hướng dẫn chạy
 
 Mở trực tiếp `ex30/index.html` trên trình duyệt (cần kết nối Internet để tải CDN Bootstrap 6), hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
+
+
+## Tính năng nổi bật
+
+- Bố cục Admin Dashboard toàn màn hình gồm thanh bên cố định (230px) và vùng nội dung chính.
+- 4 thẻ KPI kèm thanh tiến độ bo tròn (progress-bar) và danh sách tiến độ theo từng chương.
+- Tối ưu hiển thị di động, trạng thái ocus-visible, prefers-reduced-motion và chế độ in.
