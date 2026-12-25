@@ -55,3 +55,8 @@
     outline: 2px solid var(--bs-danger, #dc3545);
     outline-offset: 2px;
 }
+
+.accordion {
+    border-radius: 0.75rem;
+    overflow: hidden;
+}
