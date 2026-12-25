@@ -30,3 +30,14 @@
 .accordion-header {
     cursor: pointer;
 }
+
+@media print {
+    body {
+        background: #ffffff !important;
+    }
+
+    .card,
+    .accordion {
+        box-shadow: none !important;
+    }
+}
