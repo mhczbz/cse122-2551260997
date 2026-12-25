@@ -29,3 +29,10 @@ ex27/
 ## Hướng dẫn chạy
 
 Mở trực tiếp `ex27/index.html` trên trình duyệt (cần kết nối Internet để tải CDN Bootstrap 6), hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
+
+
+## Tính năng nổi bật
+
+- Lưới 3 thẻ danh lam thắng cảnh đáp ứng theo breakpoint sm:col-6 lg:col-4.
+- Hộp thoại <dialog> nạp nội dung động từ data-title và data-info.
+- Accordion thuần HTML <details name="ac"> hỗ trợ bàn phím và prefers-reduced-motion.
