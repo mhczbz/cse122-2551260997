@@ -33,3 +33,8 @@ Mở trực tiếp `ex30/index.html` trên trình duyệt (cần kết nối Int
 - Bố cục Admin Dashboard toàn màn hình gồm thanh bên cố định (230px) và vùng nội dung chính.
 - 4 thẻ KPI kèm thanh tiến độ bo tròn (progress-bar) và danh sách tiến độ theo từng chương.
 - Tối ưu hiển thị di động, trạng thái ocus-visible, prefers-reduced-motion và chế độ in.
+
+## Khả năng truy cập
+
+- Phân tách rõ vùng điều hướng <aside aria-label> và vùng nội dung <main aria-label>.
+- Đảm bảo độ tương phản cao cho vòng viền ocus-visible trên thanh bên tối màu.
