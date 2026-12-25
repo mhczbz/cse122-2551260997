@@ -97,3 +97,7 @@
 .tab-content {
     min-height: 5.25rem;
 }
+
+.carousel-overlay-controls button {
+    cursor: pointer;
+}
