@@ -108,3 +108,8 @@ main .card {
 .sidebar .nav-item + .nav-item {
     margin-top: 0.125rem;
 }
+
+.list-group-item .badge {
+    min-width: 7.5rem;
+    text-align: center;
+}
