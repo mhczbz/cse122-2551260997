@@ -86,3 +86,9 @@
     outline: 2px solid #ffffff;
     outline-offset: 2px;
 }
+
+@media print {
+    .nav-pills {
+        display: none;
+    }
+}
