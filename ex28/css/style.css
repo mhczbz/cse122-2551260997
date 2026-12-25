@@ -67,3 +67,13 @@
 .nav-pills .nav-link {
     transition: background-color 0.2s ease, color 0.2s ease;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .tab-pane.active {
+        animation: none;
+    }
+
+    .nav-pills .nav-link {
+        transition: none;
+    }
+}
