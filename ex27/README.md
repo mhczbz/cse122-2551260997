@@ -36,3 +36,8 @@ Mở trực tiếp `ex27/index.html` trên trình duyệt (cần kết nối Int
 - Lưới 3 thẻ danh lam thắng cảnh đáp ứng theo breakpoint sm:col-6 lg:col-4.
 - Hộp thoại <dialog> nạp nội dung động từ data-title và data-info.
 - Accordion thuần HTML <details name="ac"> hỗ trợ bàn phím và prefers-reduced-motion.
+
+## Khả năng truy cập
+
+- Sử dụng tiêu đề <h1> duy nhất và liên kết ria-labelledby / ria-describedby cho <dialog>.
+- Tôn trọng tùy chọn giảm chuyển động (prefers-reduced-motion).
