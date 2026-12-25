@@ -37,3 +37,8 @@
     min-width: 4.25rem;
     text-align: center;
 }
+
+.table tbody td {
+    padding-top: 0.75rem;
+    padding-bottom: 0.75rem;
+}
