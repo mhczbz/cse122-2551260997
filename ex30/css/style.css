@@ -104,3 +104,7 @@ main .card {
         display: none;
     }
 }
+
+.sidebar .nav-item + .nav-item {
+    margin-top: 0.125rem;
+}
