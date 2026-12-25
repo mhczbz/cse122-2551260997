@@ -2,18 +2,18 @@
 
 ## Mô tả dự án
 
-Repository lưu trữ toàn bộ bài tập thực hành môn **Nền tảng Phát triển Web (CSE122)** — Trường Đại học Thủy lợi (TLU), bao gồm các bài thực hành HTML5, CSS3, Responsive Layout, Lập trình tương tác JavaScript và Bootstrap 5.
+Repository lưu trữ toàn bộ bài tập thực hành môn **Nền tảng Phát triển Web (CSE122)** — Trường Đại học Thủy lợi (TLU), bao gồm 30 bài thực hành HTML5, CSS3, Responsive Layout, Lập trình tương tác JavaScript, Bootstrap 5 và Bootstrap 6.
 
 ## Công nghệ sử dụng
 
-- **HTML5** (Semantic HTML, Tables, Forms, Figure/Figcaption, ARIA Accessibility)
+- **HTML5** (Semantic HTML, Tables, Forms, Figure/Figcaption, Dialog, Details/Summary, ARIA Accessibility)
 - **CSS3** (CSS Variables, Flexbox, CSS Grid, Float Layout, Pseudo-elements, Responsive `@media` queries)
 - **JavaScript (ES6+)** (DOM Manipulation, Event Handling, `Intl.DateTimeFormat`, `setInterval`, Safe Expression Parser, Client-side Form Validation)
-- **Bootstrap 5.3** (Responsive 12-Column Grid System, Navbar, Cards, Utility Classes)
+- **Bootstrap 5.3 & Bootstrap 6 (6.0.0-alpha.2)** (Responsive Grid, Navbar, Forms, Cards, Dialog, Accordion, Carousel, Tabs, Tables, Pagination, Admin Dashboard)
 
 ## Cấu trúc thư mục
 
-Mỗi bài tập trong repository (`ex01`–`ex25`) được tổ chức trong một thư mục riêng theo chuẩn `exNN/`:
+Mỗi bài tập trong repository (`ex01`–`ex30`) được tổ chức trong một thư mục riêng theo chuẩn `exNN/`:
 
 ```text
 cse122-2551260997/
@@ -44,7 +44,12 @@ cse122-2551260997/
 ├── ex22/               # Bài 22: Chuyển đổi giao diện Sáng / Tối với CSS Variables & JS
 ├── ex23/               # Bài 23: Thư viện ảnh nghệ thuật với hiệu ứng Hover Zoom
 ├── ex24/               # Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table)
-└── ex25/               # Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 5)
+├── ex25/               # Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 5)
+├── ex26/               # Bài 26: Form đăng ký CLB Lập trình Web (Bootstrap 6)
+├── ex27/               # Bài 27: Trang sản phẩm du lịch với Card, Dialog & Accordion (Bootstrap 6)
+├── ex28/               # Bài 28: Trình chiếu ảnh Carousel & Tabs (Bootstrap 6)
+├── ex29/               # Bài 29: Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6)
+└── ex30/               # Bài 30: Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6)
 ```
 
 Trong mỗi thư mục bài tập:
