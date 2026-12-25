@@ -81,3 +81,9 @@
 .table td {
     vertical-align: middle;
 }
+
+.table thead th:first-child,
+.table tbody td:first-child {
+    width: 3rem;
+    text-align: center;
+}
