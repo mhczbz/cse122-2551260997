@@ -29,3 +29,20 @@
         box-shadow: none !important;
     }
 }
+
+
+.sidebar .nav-link {
+    transition: background-color 0.2s ease, opacity 0.2s ease;
+}
+
+.sidebar .nav-link:hover {
+    opacity: 1 !important;
+}
+
+main .card {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+main .card:hover {
+    transform: translateY(-2px);
+}
