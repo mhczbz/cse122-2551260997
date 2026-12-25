@@ -57,7 +57,9 @@
 }
 
 .club-card .radio,
-.club-card .check {
+.club-card .check,
+.club-card .radio + label,
+.club-card .check + label {
     cursor: pointer;
 }
 
