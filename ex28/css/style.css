@@ -11,6 +11,11 @@
     .carousel-item img {
         height: 240px;
     }
+
+    .carousel-item .bg-black {
+        width: 85%;
+        padding: 0.5rem 0.75rem !important;
+    }
 }
 
 
