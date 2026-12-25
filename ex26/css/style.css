@@ -66,3 +66,8 @@
         display: none;
     }
 }
+
+#ketQua:focus {
+    outline: 2px solid var(--bs-success, #198754);
+    outline-offset: 2px;
+}
