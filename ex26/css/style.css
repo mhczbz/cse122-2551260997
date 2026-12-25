@@ -40,3 +40,8 @@
         padding: 1.25rem !important;
     }
 }
+
+.club-card textarea.form-control {
+    resize: vertical;
+    min-height: 5.5rem;
+}
