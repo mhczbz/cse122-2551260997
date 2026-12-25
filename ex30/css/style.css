@@ -86,3 +86,7 @@ main .card {
 .list-group-item {
     transition: background-color 0.15s ease;
 }
+
+.progress-bar {
+    border-radius: 999px;
+}
