@@ -1,0 +1,13 @@
+.club-card {
+    max-width: 720px;
+}
+
+@media print {
+    body {
+        background: #ffffff !important;
+    }
+
+    .club-card {
+        box-shadow: none !important;
+    }
+}
