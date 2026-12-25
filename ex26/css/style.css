@@ -45,3 +45,9 @@
     resize: vertical;
     min-height: 5.5rem;
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .club-card .form-control {
+        transition: none;
+    }
+}
