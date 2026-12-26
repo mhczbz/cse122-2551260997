@@ -91,7 +91,8 @@ main h1 {
         animation: none;
     }
 
-    .nav-pills .nav-link {
+    .nav-pills .nav-link,
+    .carousel-indicators button {
         transition: none;
     }
 }
