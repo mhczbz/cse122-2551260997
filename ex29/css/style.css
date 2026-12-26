@@ -81,6 +81,7 @@
     min-width: 2.25rem;
     min-height: 2.35rem;
     text-align: center;
+    font-weight: 500;
     transition: background-color 0.15s ease, color 0.15s ease;
     user-select: none;
 }
