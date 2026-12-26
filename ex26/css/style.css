@@ -70,6 +70,11 @@
 }
 
 .club-card .radio,
+.club-card .check {
+    accent-color: var(--bs-success, #198754);
+}
+
+.club-card .radio,
 .club-card .check,
 .club-card .radio + label,
 .club-card .check + label {
