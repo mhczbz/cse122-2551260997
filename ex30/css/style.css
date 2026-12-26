@@ -4,6 +4,8 @@
 
 .progress {
     --bs-progress-height: 6px;
+    border-radius: 999px;
+    overflow: hidden;
 }
 
 .kpi-value {
