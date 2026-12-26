@@ -2,6 +2,10 @@
     max-width: 900px;
 }
 
+main h1 {
+    letter-spacing: -0.015em;
+}
+
 .carousel-item img {
     height: 360px;
     object-fit: cover;
