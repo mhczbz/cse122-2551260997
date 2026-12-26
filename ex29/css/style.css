@@ -76,6 +76,10 @@
     overscroll-behavior-x: contain;
 }
 
+.table-responsive .table {
+    margin-bottom: 0;
+}
+
 .pagination .page-item.disabled .page-link {
     cursor: not-allowed;
 }
