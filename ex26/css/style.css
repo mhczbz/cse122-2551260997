@@ -49,6 +49,10 @@
     }
 }
 
+.club-card select.form-control {
+    cursor: pointer;
+}
+
 .club-card textarea.form-control {
     resize: vertical;
     min-height: 5.5rem;
