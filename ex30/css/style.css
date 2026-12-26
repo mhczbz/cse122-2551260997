@@ -101,6 +101,7 @@ main .card-header {
 
 .progress-bar {
     border-radius: 999px;
+    transition: width 0.3s ease;
 }
 
 .list-group-item:hover {
