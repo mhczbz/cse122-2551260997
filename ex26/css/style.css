@@ -75,6 +75,7 @@
 
 #ketQua {
     line-height: 1.5;
+    border-radius: 0.5rem;
 }
 
 #ketQua:focus {
