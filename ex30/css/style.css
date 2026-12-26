@@ -128,4 +128,5 @@ main button {
     min-width: 7.5rem;
     text-align: center;
     white-space: nowrap;
+    user-select: none;
 }
