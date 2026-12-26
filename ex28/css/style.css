@@ -65,6 +65,7 @@
 
 .carousel {
     border-radius: 0.75rem;
+    overflow: hidden;
 }
 
 .nav-pills .nav-link {
