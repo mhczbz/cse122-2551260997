@@ -1,6 +1,7 @@
 .card-img-top {
     height: 175px;
     object-fit: cover;
+    background-color: #e9ecef;
 }
 
 .card {
