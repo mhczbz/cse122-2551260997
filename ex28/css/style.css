@@ -80,6 +80,10 @@ main h1 {
     overflow: hidden;
 }
 
+.nav-pills {
+    gap: 0.5rem;
+}
+
 .nav-pills .nav-link {
     min-height: 2.5rem;
     padding-left: 1.125rem;
