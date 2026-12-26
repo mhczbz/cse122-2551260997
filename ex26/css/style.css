@@ -52,6 +52,7 @@
 .club-card textarea.form-control {
     resize: vertical;
     min-height: 5.5rem;
+    line-height: 1.5;
 }
 
 @media (prefers-reduced-motion: reduce) {
