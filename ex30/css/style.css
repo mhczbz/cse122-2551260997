@@ -88,6 +88,11 @@ main .card:hover {
     }
 }
 
+main .card-header {
+    padding-top: 0.9rem;
+    padding-bottom: 0.9rem;
+}
+
 .list-group-item {
     padding-top: 0.85rem;
     padding-bottom: 0.85rem;
