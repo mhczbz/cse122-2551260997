@@ -26,6 +26,7 @@
 }
 
 .club-card .form-control:focus {
+    border-color: var(--bs-success, #198754);
     box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.2);
 }
 
