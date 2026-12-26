@@ -63,7 +63,7 @@ main .card:hover {
     }
 }
 
-.sidebar h5 {
+.sidebar .sidebar-brand {
     letter-spacing: 0.02em;
 }
 
