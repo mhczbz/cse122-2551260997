@@ -39,6 +39,10 @@
     letter-spacing: 0.01em;
 }
 
+.badge-lg {
+    white-space: nowrap;
+}
+
 .table tbody td {
     padding-top: 0.75rem;
     padding-bottom: 0.75rem;
