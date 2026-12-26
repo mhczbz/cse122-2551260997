@@ -111,6 +111,7 @@ main h1 {
 }
 
 .dialog-body {
+    padding: 1rem 1.25rem;
     line-height: 1.65;
 }
 
