@@ -63,7 +63,9 @@ main .card:hover {
 
 @media (prefers-reduced-motion: reduce) {
     .sidebar .nav-link,
-    main .card {
+    main .card,
+    .list-group-item,
+    .progress-bar {
         transition: none;
     }
 
