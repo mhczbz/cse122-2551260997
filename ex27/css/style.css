@@ -1,3 +1,7 @@
+main h1 {
+    letter-spacing: -0.015em;
+}
+
 .card-img-top {
     height: 175px;
     object-fit: cover;
