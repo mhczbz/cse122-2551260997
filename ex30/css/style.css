@@ -102,6 +102,10 @@ main .card:hover {
     background-color: rgba(13, 110, 253, 0.03);
 }
 
+main button {
+    user-select: none;
+}
+
 .sidebar .nav-item + .nav-item {
     margin-top: 0.125rem;
 }
