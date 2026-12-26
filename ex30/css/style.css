@@ -127,6 +127,7 @@ main button {
 
 .list-group-item .badge {
     min-width: 7.5rem;
+    padding: 0.4rem 0.65rem;
     text-align: center;
     white-space: nowrap;
     user-select: none;
