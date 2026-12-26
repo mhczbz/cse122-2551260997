@@ -60,6 +60,7 @@
 
 .pagination .page-link {
     transition: background-color 0.15s ease, color 0.15s ease;
+    user-select: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
