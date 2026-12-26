@@ -34,6 +34,10 @@
     border-radius: 0.5rem;
 }
 
+.carousel-item .bg-black h2 {
+    letter-spacing: -0.01em;
+}
+
 .tab-pane.active {
     animation: tabFadeIn 0.2s ease;
 }
