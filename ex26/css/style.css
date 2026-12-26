@@ -41,6 +41,7 @@
 
 .club-card button {
     min-height: 2.5rem;
+    font-weight: 500;
     user-select: none;
     transition: opacity 0.15s ease;
 }
