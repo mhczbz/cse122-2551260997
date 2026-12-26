@@ -102,6 +102,10 @@ main .card:hover {
     background-color: rgba(13, 110, 253, 0.03);
 }
 
+main h1 {
+    letter-spacing: -0.015em;
+}
+
 main button {
     user-select: none;
 }
