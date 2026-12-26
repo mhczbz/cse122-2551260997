@@ -6,6 +6,7 @@
     height: 360px;
     object-fit: cover;
     user-select: none;
+    background-color: #1e293b;
 }
 
 @media (max-width: 576px) {
