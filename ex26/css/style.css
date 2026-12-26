@@ -1,5 +1,7 @@
 .club-card {
     max-width: 720px;
+    border-radius: 0.75rem;
+    overflow: hidden;
 }
 
 @media print {
@@ -28,11 +30,6 @@
 .club-card button:focus-visible {
     outline: 2px solid var(--bs-success, #198754);
     outline-offset: 2px;
-}
-
-.club-card {
-    border-radius: 0.75rem;
-    overflow: hidden;
 }
 
 @media (max-width: 576px) {
