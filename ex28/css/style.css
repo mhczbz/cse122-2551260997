@@ -67,6 +67,7 @@ main h1 {
     line-height: 1.65;
     min-height: 5.25rem;
     border-radius: 0.75rem;
+    border-color: rgba(15, 23, 42, 0.1) !important;
 }
 
 .nav-pills .nav-link:focus-visible {
