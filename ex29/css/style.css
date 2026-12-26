@@ -22,6 +22,7 @@
 .table thead th {
     letter-spacing: 0.02em;
     white-space: nowrap;
+    user-select: none;
 }
 
 .table td:nth-child(5),
