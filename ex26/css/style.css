@@ -12,6 +12,10 @@
     .club-card {
         box-shadow: none !important;
     }
+
+    .club-card button {
+        display: none;
+    }
 }
 
 
@@ -58,12 +62,6 @@
 .club-card .radio + label,
 .club-card .check + label {
     cursor: pointer;
-}
-
-@media print {
-    .club-card button {
-        display: none;
-    }
 }
 
 #ketQua {
