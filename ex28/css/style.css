@@ -39,7 +39,8 @@
         background: #ffffff !important;
     }
 
-    .carousel-overlay-controls {
+    .carousel-overlay-controls,
+    .nav-pills {
         display: none;
     }
 }
@@ -87,12 +88,6 @@
 .carousel-overlay-controls button:focus-visible {
     outline: 2px solid #ffffff;
     outline-offset: 2px;
-}
-
-@media print {
-    .nav-pills {
-        display: none;
-    }
 }
 
 .carousel-overlay-controls button {
