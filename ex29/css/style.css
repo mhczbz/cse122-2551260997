@@ -45,6 +45,7 @@
 
 .badge-lg {
     white-space: nowrap;
+    padding: 0.4rem 0.75rem;
 }
 
 .table tbody td {
