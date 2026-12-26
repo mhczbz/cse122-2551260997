@@ -103,6 +103,7 @@ main h1 {
 .dialog {
     width: calc(100% - 2rem);
     max-width: 540px;
+    border: 0;
     border-radius: 0.75rem;
     box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.2);
 }
