@@ -67,6 +67,8 @@
 
 .nav-pills .nav-link {
     transition: background-color 0.2s ease, color 0.2s ease;
+    cursor: pointer;
+    user-select: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
