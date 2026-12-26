@@ -20,6 +20,8 @@
 
 
 .table thead th {
+    padding-top: 0.85rem;
+    padding-bottom: 0.85rem;
     letter-spacing: 0.02em;
     white-space: nowrap;
     user-select: none;
