@@ -1,5 +1,6 @@
 .sidebar {
     width: 230px;
+    flex-shrink: 0;
 }
 
 .progress {
