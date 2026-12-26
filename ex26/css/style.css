@@ -21,6 +21,8 @@
 
 .club-card .card-header {
     letter-spacing: 0.01em;
+    padding-top: 1rem;
+    padding-bottom: 1rem;
 }
 
 .club-card .form-control:focus {
