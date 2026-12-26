@@ -71,6 +71,7 @@
 
 .table-responsive {
     border-radius: 0.5rem;
+    overscroll-behavior-x: contain;
 }
 
 .pagination .page-item.disabled .page-link {
