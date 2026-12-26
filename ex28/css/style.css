@@ -101,4 +101,5 @@
 
 .carousel-overlay-controls button {
     cursor: pointer;
+    user-select: none;
 }
