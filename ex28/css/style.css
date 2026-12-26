@@ -46,6 +46,7 @@
 
 .tab-content {
     line-height: 1.65;
+    min-height: 5.25rem;
 }
 
 .nav-pills .nav-link:focus-visible {
@@ -92,10 +93,6 @@
     .nav-pills {
         display: none;
     }
-}
-
-.tab-content {
-    min-height: 5.25rem;
 }
 
 .carousel-overlay-controls button {
