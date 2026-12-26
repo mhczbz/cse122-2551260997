@@ -87,6 +87,7 @@
 }
 
 .dialog {
+    width: calc(100% - 2rem);
     max-width: 540px;
 }
 
