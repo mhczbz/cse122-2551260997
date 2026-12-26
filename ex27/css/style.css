@@ -95,6 +95,7 @@ main h1 {
 
 .accordion-icon {
     flex-shrink: 0;
+    transition: transform 0.2s ease;
 }
 
 .dialog {
