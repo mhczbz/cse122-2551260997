@@ -89,6 +89,8 @@ main .card:hover {
 }
 
 .list-group-item {
+    padding-top: 0.85rem;
+    padding-bottom: 0.85rem;
     transition: background-color 0.15s ease;
 }
 
