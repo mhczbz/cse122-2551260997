@@ -118,6 +118,10 @@
     white-space: nowrap;
 }
 
+.table tbody td:nth-child(3) {
+    font-weight: 500;
+}
+
 .table td:nth-child(5) {
     font-weight: 600;
 }
