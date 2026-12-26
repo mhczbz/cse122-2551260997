@@ -37,6 +37,7 @@
 .club-card button {
     min-height: 2.5rem;
     user-select: none;
+    transition: opacity 0.15s ease;
 }
 
 .club-card button:focus-visible {
