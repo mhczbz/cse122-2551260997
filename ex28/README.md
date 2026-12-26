@@ -29,14 +29,13 @@ ex28/
 
 Mở trực tiếp `ex28/index.html` trên trình duyệt (cần kết nối Internet để tải CDN Bootstrap 6), hoặc xem hướng dẫn cài đặt chung & thông tin tác giả tại [README gốc của repository](../README.md).
 
-
 ## Tính năng nổi bật
 
-- Carousel tự động chuyển ảnh kèm chú thích nền mờ (ackdrop-filter) và nhãn ARIA tiếng Việt.
+- Carousel tự động chuyển ảnh kèm chú thích nền mờ (`backdrop-filter`) và nhãn ARIA tiếng Việt.
 - Chuyển đổi nội dung mượt mà giữa 3 tab **Giới thiệu**, **Lịch trình**, **Chi phí**.
-- Tự động điều chỉnh chiều cao ảnh và đệm chú thích trên màn hình di động (<= 576px).
+- Tự động điều chỉnh chiều cao ảnh và đệm chú thích trên màn hình di động (`<= 576px`).
 
 ## Khả năng truy cập
 
-- Khai báo ria-roledescription="carousel" cùng nhãn mô tả chi tiết cho từng slide.
-- Tắt hiệu ứng chuyển tab khi người dùng bật prefers-reduced-motion.
+- Khai báo `aria-roledescription="carousel"` cùng nhãn mô tả chi tiết cho từng slide.
+- Tắt hiệu ứng chuyển tab khi người dùng bật `prefers-reduced-motion`.
