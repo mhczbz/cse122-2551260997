@@ -17,6 +17,12 @@
         width: 85%;
         padding: 0.5rem 0.75rem !important;
     }
+
+    .nav-pills {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.35rem;
+    }
 }
 
 
@@ -57,14 +63,6 @@
 
 .carousel {
     border-radius: 0.75rem;
-}
-
-@media (max-width: 576px) {
-    .nav-pills {
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 0.35rem;
-    }
 }
 
 .nav-pills .nav-link {
