@@ -105,4 +105,5 @@ main .card:hover {
 .list-group-item .badge {
     min-width: 7.5rem;
     text-align: center;
+    white-space: nowrap;
 }
