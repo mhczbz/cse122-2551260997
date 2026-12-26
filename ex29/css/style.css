@@ -63,6 +63,10 @@
     overflow: hidden;
 }
 
+.card h1 {
+    letter-spacing: -0.01em;
+}
+
 @media (max-width: 576px) {
     .card-body {
         padding: 1.25rem !important;
