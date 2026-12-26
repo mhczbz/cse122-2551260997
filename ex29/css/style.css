@@ -36,6 +36,7 @@
 .table .badge {
     min-width: 4.25rem;
     text-align: center;
+    letter-spacing: 0.01em;
 }
 
 .table tbody td {
