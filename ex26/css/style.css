@@ -62,6 +62,7 @@
 .club-card .radio + label,
 .club-card .check + label {
     cursor: pointer;
+    user-select: none;
 }
 
 #ketQua {
