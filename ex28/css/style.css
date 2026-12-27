@@ -135,5 +135,6 @@ main h1 {
 
 .carousel-overlay-controls button {
     cursor: pointer;
+    border-radius: 999px;
     user-select: none;
 }
