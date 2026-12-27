@@ -36,6 +36,7 @@ main h1 {
 .accordion-header {
     cursor: pointer;
     user-select: none;
+    font-weight: 500;
     padding: 0.9rem 1.15rem;
 }
 
