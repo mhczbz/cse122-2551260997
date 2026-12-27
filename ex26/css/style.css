@@ -1,6 +1,7 @@
 .club-card {
     max-width: 720px;
     border-radius: 0.75rem;
+    border: 1px solid rgba(15, 23, 42, 0.08);
     overflow: hidden;
 }
 
