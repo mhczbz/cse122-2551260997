@@ -118,6 +118,7 @@ main h1 {
 
 .carousel-indicators button {
     cursor: pointer;
+    border-radius: 999px;
     transition: opacity 0.2s ease;
 }
 
