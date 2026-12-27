@@ -112,6 +112,10 @@ main h1 {
     box-shadow: 0 1rem 2.5rem rgba(0, 0, 0, 0.2);
 }
 
+.dialog-header {
+    padding: 0.9rem 1.25rem;
+}
+
 .dialog-body {
     padding: 1rem 1.25rem;
     line-height: 1.65;
