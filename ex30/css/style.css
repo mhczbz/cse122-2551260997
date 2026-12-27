@@ -81,6 +81,7 @@ main .card:hover {
 
 .sidebar .sidebar-brand {
     letter-spacing: 0.02em;
+    user-select: none;
 }
 
 .sidebar .nav-link:focus-visible {
