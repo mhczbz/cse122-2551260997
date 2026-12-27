@@ -40,6 +40,7 @@
 .table .badge {
     min-width: 4.25rem;
     padding: 0.35rem 0.6rem;
+    border-radius: 999px;
     text-align: center;
     letter-spacing: 0.01em;
     user-select: none;
