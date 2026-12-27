@@ -29,6 +29,7 @@
 
 .club-card .form-control {
     padding: 0.55rem 0.8rem;
+    font-size: 0.95rem;
     border-radius: 0.375rem;
     border-color: rgba(15, 23, 42, 0.18);
     transition: border-color 0.15s ease, box-shadow 0.15s ease;
