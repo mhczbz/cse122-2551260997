@@ -89,6 +89,7 @@ main h1 {
 
 .accordion-body {
     padding: 0.9rem 1.15rem;
+    font-size: 0.95rem;
     line-height: 1.6;
 }
 
