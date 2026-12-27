@@ -67,6 +67,7 @@ main h1 {
 .card button {
     min-height: 2.5rem;
     border-radius: 0.375rem;
+    font-size: 0.95rem;
     font-weight: 500;
     user-select: none;
 }
