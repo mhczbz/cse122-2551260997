@@ -43,6 +43,11 @@ main h1 {
     letter-spacing: -0.01em;
 }
 
+.carousel-item .bg-black p {
+    font-size: 0.9rem;
+    opacity: 0.95;
+}
+
 .tab-pane.active {
     animation: tabFadeIn 0.2s ease;
 }
