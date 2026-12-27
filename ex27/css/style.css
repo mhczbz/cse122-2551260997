@@ -129,4 +129,5 @@ main h1 {
 .card-body {
     display: flex;
     flex-direction: column;
+    padding: 1.15rem;
 }
