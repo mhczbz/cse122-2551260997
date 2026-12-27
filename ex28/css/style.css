@@ -76,6 +76,7 @@ main h1 {
     min-height: 5.25rem;
     border-radius: 0.75rem;
     border-color: rgba(15, 23, 42, 0.1) !important;
+    box-shadow: 0 0.35rem 1rem rgba(15, 23, 42, 0.06);
 }
 
 .nav-pills .nav-link:focus-visible {
